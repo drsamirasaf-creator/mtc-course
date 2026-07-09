@@ -1,0 +1,25 @@
+---
+title: "Chapter 5 — The Transformation Network"
+format: {revealjs: {theme: default, slide-number: true}}
+---
+
+## The map is the asset
+
+Six classes: Private, Sponsor-owned, Listed, Securitized, JV, Wound-down.
+
+## Four strata, one question each
+
+| Stratum | Reaches |
+|---|---|
+| ℜM engineer | all six |
+| ℜL lawyer | all but JV |
+| ℜV+ growth banker | all but JV |
+| ℜF− credit banker | all but JV, Securitized |
+
+## The viability gap
+
+$$\mathfrak{R}_V^+ \setminus \mathfrak{R}_F^- = \{\text{Securitized}\}$$
+
+Cost 13. Grounded capacity $3 + \tfrac12(18) = 12$: no. Optimistic $3 + \tfrac12(22) = 14$: yes.
+
+A doctrine shock removes the gap class with no change to any edge — Chapter 13's germ.

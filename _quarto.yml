@@ -1,0 +1,68 @@
+project:
+  type: website
+  render:
+    - "*.qmd"
+    - "chapters/*.qmd"
+  output-dir: _site
+
+website:
+  title: "Mathematical Theory of Capital"
+  description: "Course companion — labs, notebooks, and workbooks for MTC"
+  navbar:
+    background: "#0F1E3D"
+    foreground: "#F7F4ED"
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Schedule"
+        href: schedule.qmd
+      - text: "Syllabus"
+        href: syllabus.qmd
+      - text: "Labs"
+        href: labs.qmd
+      - text: "Slides"
+        href: slides.qmd
+    right:
+      - text: "Open the Laboratory"
+        href: "https://PLACEHOLDER"
+  sidebar:
+    style: "floating"
+    background: "#F7F4ED"
+    contents:
+      - section: "Part I — The Problem of Capital"
+        contents:
+          - chapters/ch01.qmd
+          - chapters/ch02.qmd
+          - chapters/ch03.qmd
+      - section: "Part II — Transformation"
+        contents:
+          - chapters/ch04.qmd
+          - chapters/ch05.qmd
+          - chapters/ch06.qmd
+          - chapters/ch07.qmd
+      - section: "Part III — Valuation"
+        contents:
+          - chapters/ch08.qmd
+          - chapters/ch09.qmd
+          - chapters/ch10.qmd
+      - section: "Part IV — Formation, Degeneration, Crisis"
+        contents:
+          - chapters/ch11.qmd
+          - chapters/ch12.qmd
+          - chapters/ch13.qmd
+      - section: "Part V — Institutions, Markets, Equilibrium"
+        contents:
+          - chapters/ch14.qmd
+          - chapters/ch15.qmd
+          - chapters/ch16.qmd
+
+format:
+  html:
+    theme: [cosmo, theme.scss]
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    number-sections: false
+    fontsize: 1.02em
+    linkcolor: "#B4884A"
+    html-math-method: mathjax

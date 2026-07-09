@@ -1,0 +1,14 @@
+---
+title: "Chapter 16 — Equilibrium and the Frontier Registry"
+subtitle: "Part V · The Cartographer's Commons · Week 15"
+---
+
+::: {.spine}
+<span class="node lit">K</span><span class="arrow">→</span><span class="node lit">𝒢</span><span class="arrow">→</span><span class="node lit">Q</span><span class="arrow">→</span><span class="node lit">Ξ</span>
+:::
+
+The competition of architectures: the equilibrium theorem, the architecture externality, and the dynamic frontier — fractals ($d_f=\log 3/\log 2\approx 1.585$), chaos, regime-switching, punctuation, and recursive equilibrium.
+
+::: {.callout-note}
+This chapter's companion module — notebook, workbook, slides, and live laboratory — is in preparation. Parts I and II are fully live; Parts III–V follow.
+:::

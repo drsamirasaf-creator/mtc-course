@@ -1,0 +1,14 @@
+---
+title: "Chapter 12 — Measurement and Degeneration"
+subtitle: "Part IV · The Observatory · Week 11"
+---
+
+::: {.spine}
+<span class="node lit">K</span><span class="arrow">→</span><span class="node lit">𝒢</span><span class="arrow">→</span><span class="node lit">Q</span><span class="arrow">→</span><span class="node lit">Ξ</span>
+:::
+
+Seeing the quadruple and watching it die: revealed transformation, gates from bunching, and the degeneration dashboard. The coverage ratio holds at ~2.1 through five quarters of collapse, then cliffs to 0.8.
+
+::: {.callout-note}
+This chapter's companion module — notebook, workbook, slides, and live laboratory — is in preparation. Parts I and II are fully live; Parts III–V follow.
+:::

@@ -1,0 +1,24 @@
+---
+title: "Chapter 3 — The Impossibility of a Scalar"
+format: {revealjs: {theme: default, slide-number: true}}
+---
+
+## The representation is forced
+
+No scalar $\varphi$ can be all of: monotone in state, sensitive to architecture, invariant under claim repackaging, consistent under composition.
+
+## The tie lemma
+
+Every open set contains a tie pair $p \sim p + (s, -\delta)$, $s,\delta > 0$.
+
+## The ladder
+
+$$p + (0, m\delta) \sim p + (ms, 0)$$
+
+With $\varphi = 2k_1 + 3k_2$: ratio $3/2$, $p=(1,1)$, $\delta=0.3$, gate $\theta=2$.
+
+At **m = 3**: right endpoint $k_1 = 2.35$ inside, left $k_1 = 1$ outside, both $\varphi = 7.7$.
+
+## The contradiction
+
+Same scalar, different admissible operations. The sufficiency premise fails at its own clause. $\quad\square$

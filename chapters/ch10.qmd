@@ -1,0 +1,14 @@
+---
+title: "Chapter 10 — Information, Discovery, and the Value of Awareness"
+subtitle: "Part III · The Awareness Bench · Week 9"
+---
+
+::: {.spine}
+<span class="node lit">K</span><span class="arrow">→</span><span class="node lit">𝒢</span><span class="arrow">→</span><span class="node lit">Q</span><span class="arrow">→</span><span class="node lit">Ξ</span>
+:::
+
+The information position $Q$: perceived reachability, the Actuary's Theorem under unawareness, awareness rents, and the economics of secrecy.
+
+::: {.callout-note}
+This chapter's companion module — notebook, workbook, slides, and live laboratory — is in preparation. Parts I and II are fully live; Parts III–V follow.
+:::

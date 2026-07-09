@@ -1,0 +1,14 @@
+---
+title: "Chapter 8 — Valuation on a Fixed Architecture"
+subtitle: "Part III · The Valuation Bench · Week 7"
+---
+
+::: {.spine}
+<span class="node lit">K</span><span class="arrow">→</span><span class="node lit">𝒢</span><span class="arrow">→</span><span class="node">Q</span><span class="arrow">→</span><span class="node lit">Ξ</span>
+:::
+
+Pricing a system on a fixed map: the quasi-variational system, the gated listing problem, gate pressure, and the staging premium. Free boundary $\beta=\sqrt{3}$, listing threshold $k^*\approx 94.6$.
+
+::: {.callout-note}
+This chapter's companion module — notebook, workbook, slides, and live laboratory — is in preparation. Parts I and II are fully live; Parts III–V follow.
+:::

@@ -1,0 +1,14 @@
+---
+title: "Chapter 13 — Crisis: Coupled Exposure and Transformation Networks"
+subtitle: "Part IV · The Fire Bench · Week 12"
+---
+
+::: {.spine}
+<span class="node lit">K</span><span class="arrow">→</span><span class="node lit">𝒢</span><span class="arrow">→</span><span class="node lit">Q</span><span class="arrow">→</span><span class="node lit">Ξ</span>
+:::
+
+Two networks, one fire: the coupled clearing theorem, resilience as redundancy, and the crisis route book. Shortfall 7, tolerated-failure count 1 — disjoint in counterparties but not in equilibria.
+
+::: {.callout-note}
+This chapter's companion module — notebook, workbook, slides, and live laboratory — is in preparation. Parts I and II are fully live; Parts III–V follow.
+:::

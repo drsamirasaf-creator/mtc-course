@@ -1,0 +1,14 @@
+---
+title: "Chapter 11 — Capital Formation"
+subtitle: "Part IV · The Foundry · Week 10"
+---
+
+::: {.spine}
+<span class="node lit">K</span><span class="arrow">→</span><span class="node lit">𝒢</span><span class="arrow">→</span><span class="node lit">Q</span><span class="arrow">→</span><span class="node lit">Ξ</span>
+:::
+
+Where systems come from: formation as four-dimensional production, formation depth, the completion embedding, and tokenized programmable formation. Founding value 45; jurisdictions A (depth 30) and B (depth 90).
+
+::: {.callout-note}
+This chapter's companion module — notebook, workbook, slides, and live laboratory — is in preparation. Parts I and II are fully live; Parts III–V follow.
+:::

@@ -1,0 +1,26 @@
+---
+title: "Mathematical Theory of Capital"
+subtitle: "Course Companion — Laboratory, Notebooks, and Workbooks"
+---
+
+Capital represented not as a quantity but as a structured state: the quadruple
+
+$$\mathbf{C} = (K,\; \mathcal{G},\; Q,\; \Xi)$$
+
+of productive position $K$, transformation architecture $\mathcal{G}$, information position $Q$, and meta-capacity $\Xi$. This site carries one companion module per chapter — a rendered notebook, an Excel workbook, and a guided laboratory — all driven by a single set of seeded engines, so every number agrees by construction with the book.
+
+::: {.spine}
+<span class="node lit">K</span><span class="arrow">→</span><span class="node lit">𝒢</span><span class="arrow">→</span><span class="node lit">Q</span><span class="arrow">→</span><span class="node lit">Ξ</span>
+:::
+
+The **signature network** — a stylized house capital system — is carried through all sixteen chapters: founded in Chapter 5, priced across Parts II–III, killed in Chapter 12, coupled into crisis in Chapter 13, and governed in Part V.
+
+[**Open the Laboratory →**](https://PLACEHOLDER)
+
+## The five parts
+
+- **Part I — The Problem of Capital and Its Representation** (Ch 1–3)
+- **Part II — Transformation: Dynamics, Networks, Algebra, Geometry** (Ch 4–7)
+- **Part III — Valuation: Position, Architecture, Information** (Ch 8–10)
+- **Part IV — Formation, Degeneration, and Crisis** (Ch 11–13)
+- **Part V — Institutions, Markets, and Equilibrium** (Ch 14–16)

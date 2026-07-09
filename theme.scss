@@ -1,0 +1,42 @@
+/*-- scss:defaults --*/
+$font-family-serif: "Spectral", Georgia, serif;
+$font-family-sans-serif: "Inter", -apple-system, sans-serif;
+$font-family-monospace: "JetBrains Mono", monospace;
+
+$ink-navy:  #0F1E3D;
+$parchment: #F7F4ED;
+$brass:     #B4884A;
+$slate:     #5A6B82;
+
+$body-bg: $parchment;
+$body-color: $ink-navy;
+$primary: $ink-navy;
+$link-color: $brass;
+$headings-font-family: $font-family-serif;
+
+/*-- scss:rules --*/
+@import url('https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+body { font-family: $font-family-sans-serif; }
+h1,h2,h3,h4 { font-family: $font-family-serif; color: $ink-navy; }
+code, pre { font-family: $font-family-monospace; }
+
+.spine {
+  display: flex; gap: .5rem; align-items: center; flex-wrap: wrap;
+  font-family: $font-family-monospace; font-size: .95rem;
+  padding: .75rem 1rem; margin: 1rem 0;
+  background: $ink-navy; color: $parchment; border-radius: 6px;
+}
+.spine .node {
+  padding: .2rem .6rem; border-radius: 4px; border: 1px solid rgba(247,244,237,.25);
+  opacity: .45;
+}
+.spine .node.lit { opacity: 1; background: $brass; color: $ink-navy; font-weight: 600; }
+.spine .arrow { opacity: .5; }
+
+.validation-pill {
+  display: inline-block; padding: .15rem .6rem; border-radius: 999px;
+  background: #1e7a3d; color: #fff; font-size: .8rem; font-family: $font-family-monospace;
+}
+.knob-note { color: $slate; font-size: .9rem; font-style: italic; }
+.artifact-links a { margin-right: 1rem; font-weight: 500; }

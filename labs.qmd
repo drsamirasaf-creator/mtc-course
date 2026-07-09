@@ -1,0 +1,28 @@
+---
+title: "Laboratory"
+---
+
+The Capital Systems Laboratory carries one module per chapter. Each module is driven by a seeded engine that reproduces the book's exact numbers — so the notebook, the workbook, the webapp, and the printed figures all agree by construction.
+
+Every chapter page links its three companion artifacts: a **notebook** (runs the engine), a **workbook** (the same numbers in Excel), and a **slide deck**. The live **Laboratory** (webapp) lets you tune the curated parameters and re-run each experiment.
+
+## Modules by Part
+
+**Part I — The Problem of Capital**
+
+- [Module 1 — The Miniature Capital System](chapters/ch01.qmd) · state 90, path 100, premium 5.5
+- [Module 2 — The Aggregation Problem](chapters/ch02.qmd) · reswitching at r = 50%, 100%
+- [Module 3 — Representation and Projections](chapters/ch03.qmd) · the tie-chain impossibility witness
+
+**Part II — Transformation**
+
+- [Module 4 — Evolution versus Transformation](chapters/ch04.qmd) · the structural criterion
+- [Module 5 — The Network Explorer](chapters/ch05.qmd) · the signature network, the viability gap
+- [Module 6 — The Program Composer](chapters/ch06.qmd) · commutation failures
+- [Module 7 — The Geometer](chapters/ch07.qmd) · the distance quasi-metric
+
+**Part III — Valuation** · Modules 8–10 *(in preparation)*
+
+**Part IV — Formation, Degeneration, Crisis** · Modules 11–13 *(in preparation)*
+
+**Part V — Institutions, Markets, Equilibrium** · Modules 14–16 *(in preparation)*

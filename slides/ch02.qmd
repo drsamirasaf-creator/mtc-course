@@ -1,0 +1,30 @@
+---
+title: "Chapter 2 — The Aggregation Problem"
+format: {revealjs: {theme: default, slide-number: true}}
+---
+
+## Four traditions, one collision
+
+Classical · Austrian · neoclassical aggregate · Cambridge — each with a formal commitment the others break.
+
+## Reswitching
+
+$$c_A(r) = 7x^2, \quad c_B(r) = 2x^3 + 6x, \quad x = 1+r$$
+
+$$2x^2 - 7x + 6 = 0 \;\Rightarrow\; x \in \{\tfrac32, 2\}$$
+
+Switches at **r = 50%** and **r = 100%**.
+
+## Not monotone
+
+| r | cheaper |
+|---:|:--:|
+| 20% | A |
+| 75% | B |
+| 150% | A |
+
+No scalar "capital intensity" orders techniques independently of the interest rate.
+
+## The requirements R1–R8
+
+What died was the scalar-quantity parable. The book's job: build the structured state that survives.

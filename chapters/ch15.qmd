@@ -1,0 +1,14 @@
+---
+title: "Chapter 15 — Markets and Intermediaries"
+subtitle: "Part V · The Supply Desk · Week 14"
+---
+
+::: {.spine}
+<span class="node lit">K</span><span class="arrow">→</span><span class="node lit">𝒢</span><span class="arrow">→</span><span class="node lit">Q</span><span class="arrow">→</span><span class="node lit">Ξ</span>
+:::
+
+The supply of transformation: selling distance, the concentration–fragility theorem, and the four keepers of the signature network. Answering, from the supply side, where the 5.5 lives.
+
+::: {.callout-note}
+This chapter's companion module — notebook, workbook, slides, and live laboratory — is in preparation. Parts I and II are fully live; Parts III–V follow.
+:::

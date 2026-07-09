@@ -1,0 +1,14 @@
+---
+title: "Chapter 14 — Institutions and the Design of Gates"
+subtitle: "Part V · The Designer's Desk · Week 13"
+---
+
+::: {.spine}
+<span class="node lit">K</span><span class="arrow">→</span><span class="node lit">𝒢</span><span class="arrow">→</span><span class="node lit">Q</span><span class="arrow">→</span><span class="node lit">Ξ</span>
+:::
+
+Institutions as gate-writers: aggregate pressure, the neutrality theorem, certification design, and the Bagehot band.
+
+::: {.callout-note}
+This chapter's companion module — notebook, workbook, slides, and live laboratory — is in preparation. Parts I and II are fully live; Parts III–V follow.
+:::

@@ -1,0 +1,14 @@
+---
+title: "Chapter 9 — Architecture Value and Separation"
+subtitle: "Part III · The Separation Bench · Week 8"
+---
+
+::: {.spine}
+<span class="node lit">K</span><span class="arrow">→</span><span class="node lit">𝒢</span><span class="arrow">→</span><span class="node lit">Q</span><span class="arrow">→</span><span class="node lit">Ξ</span>
+:::
+
+The book's flagship: value separates into what the state, the pathways, and the capacity to make pathways are each worth. The $2^n$ meta-state counting argument; the miniature's premium 5.5 broken at $\kappa^*=7.5$.
+
+::: {.callout-note}
+This chapter's companion module — notebook, workbook, slides, and live laboratory — is in preparation. Parts I and II are fully live; Parts III–V follow.
+:::
