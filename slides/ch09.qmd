@@ -1,0 +1,16 @@
+---
+title: "Chapter 9 — Architecture Value and Separation"
+format: {revealjs: {theme: default, slide-number: true}}
+---
+
+## The flagship
+
+Value separates: state + pathways + capacity to make pathways.
+
+## The miniature, unrolled
+
+$\Pi = 5.5$ is compound-option value on the unrolled graph, exactly. Dies at $\kappa^*=7.5$.
+
+## The exponential cost
+
+$n$ latent pathways $\Rightarrow 2^n$ meta-states (Lemma 9.3). $\Xi$ is an exponentially compressed object.

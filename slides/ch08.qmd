@@ -1,0 +1,18 @@
+---
+title: "Chapter 8 — Valuation on a Fixed Architecture"
+format: {revealjs: {theme: default, slide-number: true}}
+---
+
+## The gated listing problem
+
+Two classes, one gated edge, closed form throughout. State $k$ is GBM: $\mu=0.02$, $\sigma=0.2$, $r=0.06$.
+
+## The free boundary
+
+$$\tfrac12\sigma^2\beta(\beta-1)+\mu\beta-r=0 \;\Rightarrow\; 0.02\beta^2=0.06 \;\Rightarrow\; \beta=\sqrt3$$
+
+$$k^* = \frac{40\beta}{\beta-1} \approx 94.6$$
+
+## Gate pressure
+
+A gate above $k^*$ binds: the smooth-pasting defect is the shadow price of institutional bindingness.

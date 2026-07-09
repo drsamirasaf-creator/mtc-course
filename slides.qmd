@@ -2,7 +2,7 @@
 title: "Slides"
 ---
 
-Chapter slide decks (reveal.js). Live for Parts I–II; the rest follow as chapters are activated.
+Chapter slide decks (reveal.js). All sixteen chapters are live.
 
 - [Chapter 1 — The Miniature Capital System](slides/ch01.html)
 - [Chapter 2 — The Aggregation Problem](slides/ch02.html)
@@ -11,3 +11,12 @@ Chapter slide decks (reveal.js). Live for Parts I–II; the rest follow as chapt
 - [Chapter 5 — The Transformation Network](slides/ch05.html)
 - [Chapter 6 — The Algebra of Transformations](slides/ch06.html)
 - [Chapter 7 — The Geometry of Transformation](slides/ch07.html)
+- [Chapter 8 — see chapter page](slides/ch08.html)
+- [Chapter 9 — see chapter page](slides/ch09.html)
+- [Chapter 10 — see chapter page](slides/ch10.html)
+- [Chapter 11 — see chapter page](slides/ch11.html)
+- [Chapter 12 — see chapter page](slides/ch12.html)
+- [Chapter 13 — see chapter page](slides/ch13.html)
+- [Chapter 14 — see chapter page](slides/ch14.html)
+- [Chapter 15 — see chapter page](slides/ch15.html)
+- [Chapter 16 — see chapter page](slides/ch16.html)

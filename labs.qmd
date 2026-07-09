@@ -21,8 +21,20 @@ Every chapter page links its three companion artifacts: a **notebook** (runs the
 - [Module 6 — The Program Composer](chapters/ch06.qmd) · commutation failures
 - [Module 7 — The Geometer](chapters/ch07.qmd) · the distance quasi-metric
 
-**Part III — Valuation** · Modules 8–10 *(in preparation)*
+**Part III — Valuation**
 
-**Part IV — Formation, Degeneration, Crisis** · Modules 11–13 *(in preparation)*
+- [Module 8 — The Valuation Bench](chapters/ch08.qmd) · free boundary β=√3, k*≈94.6
+- [Module 9 — The Separation Bench](chapters/ch09.qmd) · premium 5.5, 2ⁿ meta-states
+- [Module 10 — The Awareness Bench](chapters/ch10.qmd) · the Actuary's Theorem
 
-**Part V — Institutions, Markets, Equilibrium** · Modules 14–16 *(in preparation)*
+**Part IV — Formation, Degeneration, Crisis**
+
+- [Module 11 — The Foundry](chapters/ch11.qmd) · founding ledger, greedy 1.4×
+- [Module 12 — The Observatory](chapters/ch12.qmd) · the map dies before the money
+- [Module 13 — The Fire Bench](chapters/ch13.qmd) · coupled clearing, gap {B,C}
+
+**Part V — Institutions, Markets, Equilibrium**
+
+- [Module 14 — The Designer's Desk](chapters/ch14.qmd) · optimal gate, Bagehot band
+- [Module 15 — The Supply Desk](chapters/ch15.qmd) · the four keepers
+- [Module 16 — The Cartographer's Commons](chapters/ch16.qmd) · the dynamic frontier, dₙ≈1.585

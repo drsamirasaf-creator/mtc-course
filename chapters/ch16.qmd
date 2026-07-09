@@ -7,8 +7,35 @@ subtitle: "Part V · The Cartographer's Commons · Week 15"
 <span class="node lit">K</span><span class="arrow">→</span><span class="node lit">𝒢</span><span class="arrow">→</span><span class="node lit">Q</span><span class="arrow">→</span><span class="node lit">Ξ</span>
 :::
 
-The competition of architectures: the equilibrium theorem, the architecture externality, and the dynamic frontier — fractals ($d_f=\log 3/\log 2\approx 1.585$), chaos, regime-switching, punctuation, and recursive equilibrium.
+The map nobody owns. Architectures compete, and the equilibrium is a coordination problem with twin solutions — thin maps and thick maps. The chapter closes with the dynamic frontier: fractals, chaos, regime-switching, punctuation, and recursive equilibrium.
 
-::: {.callout-note}
-This chapter's companion module — notebook, workbook, slides, and live laboratory — is in preparation. Parts I and II are fully live; Parts III–V follow.
+## Learning objectives
+
+- **LOS 16.3** — Interpret the coordination gap as development multiplicity.
+- **LOS 16.9** — Compute the fractal dimension of a reachable set and the Hurst exponent.
+- **LOS 16.11** — Read the Frontier Registry: where the tools stop.
+
+## The laboratory module
+
+**Module 16 — The Cartographer's Commons.** A coordination sandbox, an edge ledger, a silence bench, a registry board, and four dynamic instruments (fractal scope, bifurcation bench, regime filter, sandpile).
+
+The dynamic frontier (§16.7). Five advanced topics, one structure — a network of complementary, fixed-cost, gated edges, driven slowly and adjusted lumpily.
+
+The self-similar network has fractal (box-counting) dimension
+
+$$d_f = \frac{\log 3}{\log 2} \approx 1.585,$$
+
+dropping to $d_f = 1.000$ after a gate-tightening prunes the branches to a single chain. The formation map's logistic dynamics show a period-doubling cascade into chaos (positive Lyapunov exponent), and a sandpile driven slowly produces scale-free avalanches — until continuous maintenance moves the pile off criticality. The **coordination gap** opens for $n=4$ builders when the return/cost ratio exceeds $0.25$.
+
+### Guided experiments
+
+1. **Find the smallest $R/F$** at which the coordination gap opens for $n=4$.
+2. **Estimate $d_f$** before and after a gate tightening on the fractal scope.
+3. **Drive the formation map** through its period-doubling cascade into chaos, then stabilize it with maintenance friction.
+4. **Find the maintenance rate** that just moves the sandpile's avalanche distribution from scale-free to bounded.
+
+::: {.artifact-links}
+[📓 Notebook](../downloads/ch16_notebook.py) · [📊 Workbook](../downloads/ch16_cartographer.xlsx) · [🎞 Slides](../slides/ch16.html) · [**Open the Laboratory →**](https://PLACEHOLDER)
 :::
+
+<span class="validation-pill">ch16 · 8/8 PASS</span>

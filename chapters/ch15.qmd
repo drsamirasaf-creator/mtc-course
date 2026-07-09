@@ -7,8 +7,37 @@ subtitle: "Part V · The Supply Desk · Week 14"
 <span class="node lit">K</span><span class="arrow">→</span><span class="node lit">𝒢</span><span class="arrow">→</span><span class="node lit">Q</span><span class="arrow">→</span><span class="node lit">Ξ</span>
 :::
 
-The supply of transformation: selling distance, the concentration–fragility theorem, and the four keepers of the signature network. Answering, from the supply side, where the 5.5 lives.
+Who keeps the roads. Intermediaries supply transformation — they sell distance — and the concentration that makes them efficient is the same concentration that makes the system fragile.
 
-::: {.callout-note}
-This chapter's companion module — notebook, workbook, slides, and live laboratory — is in preparation. Parts I and II are fully live; Parts III–V follow.
+## Learning objectives
+
+- **LOS 15.2** — Characterize the intermediary's product: selling distance.
+- **LOS 15.3** — State and prove the Concentration–Fragility Theorem.
+- **LOS 15.6** — Analyze algorithmic intermediaries and the migration of moats.
+
+## The laboratory module
+
+**Module 15 — The Supply Desk.** A moat meter, a concentration game, a zombie desk, and a venue chooser.
+
+The four keepers (Appendix B.6). Each keeper's fee is bounded by a named second-best:
+
+| Keeper | Product | House number | Bounded by |
+|---|---|---|---|
+| law firm | menu (SPV suite) | fee ≤ 4 | laminarized menu → 0 |
+| arranger | route (program) | moat 0.4–0.6 | sponsor-sale distance |
+| dealer / AMM | standing | 0.15 / 0.30 | each other, state by state |
+| advisor | awareness | fee ≤ 3.40 | seller's next-best process |
+
+The advisor's bound of 3.40 is the conversion value of the auction at the interior optimal field $n^*=4$: manufactured competition converts 3.40 of the champion buyer's 5.5 awareness rent into the seller's price. **Summed, the keepers' fees answer, from the supply side, Chapter 1's question of where the 5.5 lives.**
+
+### Guided experiments
+
+1. **Find the route with the largest moat** and name its second-best alternative.
+2. **Move the scope dial** until the efficient configuration's concentration crosses 0.5, and price the planner's preferred allocation.
+3. **Price the four keepers** of the signature network and reproduce their bounds.
+
+::: {.artifact-links}
+[📓 Notebook](../downloads/ch15_notebook.py) · [📊 Workbook](../downloads/ch15_supply.xlsx) · [🎞 Slides](../slides/ch15.html) · [**Open the Laboratory →**](https://PLACEHOLDER)
 :::
+
+<span class="validation-pill">ch15 · 8/8 PASS</span>

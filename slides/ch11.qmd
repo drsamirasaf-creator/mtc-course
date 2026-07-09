@@ -1,0 +1,17 @@
+---
+title: "Chapter 11 — Capital Formation"
+format: {revealjs: {theme: default, slide-number: true}}
+---
+
+## Where systems come from
+
+Formation is four-dimensional production, from the null system.
+
+## The founding ledger
+
+| Jurisdiction | Depth | Approvals |
+|---|--:|--:|
+| A (laminar) | 30 | 0 |
+| B (tangled) | 90 | 2 |
+
+Greedy pays 1.4× exact on B. Founding value = 45.

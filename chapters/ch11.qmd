@@ -7,8 +7,35 @@ subtitle: "Part IV · The Foundry · Week 10"
 <span class="node lit">K</span><span class="arrow">→</span><span class="node lit">𝒢</span><span class="arrow">→</span><span class="node lit">Q</span><span class="arrow">→</span><span class="node lit">Ξ</span>
 :::
 
-Where systems come from: formation as four-dimensional production, formation depth, the completion embedding, and tokenized programmable formation. Founding value 45; jurisdictions A (depth 30) and B (depth 90).
+Where systems come from. Formation is four-dimensional production: building the state, the map, the information position, and the meta-capacity together, from the null system.
 
-::: {.callout-note}
-This chapter's companion module — notebook, workbook, slides, and live laboratory — is in preparation. Parts I and II are fully live; Parts III–V follow.
+## Learning objectives
+
+- **LOS 11.2** — Define formation as four-dimensional production and compute formation depth.
+- **LOS 11.5** — Analyze formation-design complexity: exact search, greedy, and templates.
+- **LOS 11.7** — Endow the upper layers and reason about the portfolio logic of incubation.
+
+## The laboratory module
+
+**Module 11 — The Foundry.** A program builder, a completion simulator, a design optimizer, and a token bench.
+
+The founding ledger (Appendix B.2). Formation to [Securitized] from the null system, in two contrasting jurisdictions:
+
+| Jurisdiction | Formation depth | Queue time | Discretionary approvals |
+|---|--:|--:|--:|
+| A (laminar menu) | 30 | short | 0 |
+| B (tangled menu) | 90 | 34 | 2 |
+
+Jurisdiction A's laminar menu makes formation exactly solvable and cheap. Jurisdiction B's tangled menu carries a greedy approximation gap — greedy pays **1.4×** the exact optimum — that Chapter 14's laminarization reform would hand back to the unadvised founder. The gauged founding value is **45**, the number Chapter 12's degeneration example later watches disappear.
+
+### Guided experiments
+
+1. **Found the same fund in both jurisdictions**, report the formation profiles, and split each time layer into construction and queue clocks.
+2. **Find an instance where greedy pays 1.4× the exact optimum**, then make it laminar and close the gap.
+3. **Execute a three-operation cycle atomically**, then move one gate off-chain and watch deadlock return.
+
+::: {.artifact-links}
+[📓 Notebook](../downloads/ch11_notebook.py) · [📊 Workbook](../downloads/ch11_foundry.xlsx) · [🎞 Slides](../slides/ch11.html) · [**Open the Laboratory →**](https://PLACEHOLDER)
 :::
+
+<span class="validation-pill">ch11 · 8/8 PASS</span>

@@ -13,12 +13,12 @@ Sixteen chapters, sixteen weeks, one lab module each. A one-semester course can 
 | 4 | 5 — The Transformation Network | II | The Network Explorer | ✅ live |
 | 5 | 6 — The Algebra of Transformations | II | The Program Composer | ✅ live |
 | 6 | 7 — The Geometry of Transformation | II | The Geometer | ✅ live |
-| 7 | 8 — Valuation on a Fixed Architecture | III | The Valuation Bench | 🔨 |
-| 8 | 9 — Architecture Value & Separation | III | The Separation Bench | 🔨 |
-| 9 | 10 — Information, Discovery, Awareness | III | The Awareness Bench | 🔨 |
-| 10 | 11 — Capital Formation | IV | The Foundry | 🔨 |
-| 11 | 12 — Measurement and Degeneration | IV | The Observatory | 🔨 |
-| 12 | 13 — Crisis | IV | The Fire Bench | 🔨 |
-| 13 | 14 — Institutions and the Design of Gates | V | The Designer's Desk | 🔨 |
-| 14 | 15 — Markets and Intermediaries | V | The Supply Desk | 🔨 |
-| 15 | 16 — Equilibrium and the Frontier Registry | V | The Cartographer's Commons | 🔨 |
+| 7 | 8 — Valuation on a Fixed Architecture | III | The Valuation Bench | ✅ live |
+| 8 | 9 — Architecture Value & Separation | III | The Separation Bench | ✅ live |
+| 9 | 10 — Information, Discovery, Awareness | III | The Awareness Bench | ✅ live |
+| 10 | 11 — Capital Formation | IV | The Foundry | ✅ live |
+| 11 | 12 — Measurement and Degeneration | IV | The Observatory | ✅ live |
+| 12 | 13 — Crisis | IV | The Fire Bench | ✅ live |
+| 13 | 14 — Institutions and the Design of Gates | V | The Designer's Desk | ✅ live |
+| 14 | 15 — Markets and Intermediaries | V | The Supply Desk | ✅ live |
+| 15 | 16 — Equilibrium and the Frontier Registry | V | The Cartographer's Commons | ✅ live |

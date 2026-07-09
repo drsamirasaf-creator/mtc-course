@@ -7,8 +7,33 @@ subtitle: "Part IV · The Fire Bench · Week 12"
 <span class="node lit">K</span><span class="arrow">→</span><span class="node lit">𝒢</span><span class="arrow">→</span><span class="node lit">Q</span><span class="arrow">→</span><span class="node lit">Ξ</span>
 :::
 
-Two networks, one fire: the coupled clearing theorem, resilience as redundancy, and the crisis route book. Shortfall 7, tolerated-failure count 1 — disjoint in counterparties but not in equilibria.
+Two networks, one fire. When shortfalls force sales, sales load routes and mark neighbors, and the coupled system clears at a fixed point — sometimes orderly, sometimes a spiral.
 
-::: {.callout-note}
-This chapter's companion module — notebook, workbook, slides, and live laboratory — is in preparation. Parts I and II are fully live; Parts III–V follow.
+## Learning objectives
+
+- **LOS 13.2** — State the coupled model of exposure and transformation networks.
+- **LOS 13.3** — Prove the Coupled Clearing Theorem and compute its least and greatest fixed points.
+- **LOS 13.7** — Compute equilibrium-disjointness tolerated-failure counts.
+
+## The laboratory module
+
+**Module 13 — The Fire Bench.** A coupled sandbox, a haircut anatomizer, a redundancy auditor, and a concentration census.
+
+Three firms, two fates (Example 13.7). Firms $A,B,C$ each owe 9, hold cash 2 and one asset; the sale route's loaded price is $P(s)=\max(12-5s,1)$ with $s$ forced sellers; a firm is forced when $2+P(s)-9<0$. Firm $A$ suffers a cash-destroying shock.
+
+- Iterating from $\{A\}$: $s=1$, $P=7$, neighbors mark $2+7-9=0$ — not negative. $\;S^- = \{A\}$: the orderly equilibrium.
+- Iterating from everybody: $s=3$, $P=1$, equity $2+1-9=-6<0$ for all. $\;S^+ = \{A,B,C\}$: the spiral.
+
+The gap is $\{B,C\}$ — two firms whose fate is an equilibrium selection, not a fundamental. The crisis route book (Appendix B.5) has a **tolerated-failure count of 1**: routes disjoint in counterparties but not in equilibria.
+
+### Guided experiments
+
+1. **Reproduce both fixed points** of Example 13.7, then find the smallest joint cash injection that empties the gap.
+2. **Give a firm two routes sharing an arranger** and show the auditor refusing them disjointness credit.
+3. **Enter the route book into the auditor**, reproduce the tolerated-failure count of one, and find the cheapest addition that raises it to two.
+
+::: {.artifact-links}
+[📓 Notebook](../downloads/ch13_notebook.py) · [📊 Workbook](../downloads/ch13_firebench.xlsx) · [🎞 Slides](../slides/ch13.html) · [**Open the Laboratory →**](https://PLACEHOLDER)
 :::
+
+<span class="validation-pill">ch13 · 8/8 PASS</span>

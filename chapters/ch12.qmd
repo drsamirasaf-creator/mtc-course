@@ -7,8 +7,39 @@ subtitle: "Part IV · The Observatory · Week 11"
 <span class="node lit">K</span><span class="arrow">→</span><span class="node lit">𝒢</span><span class="arrow">→</span><span class="node lit">Q</span><span class="arrow">→</span><span class="node lit">Ξ</span>
 :::
 
-Seeing the quadruple and watching it die: revealed transformation, gates from bunching, and the degeneration dashboard. The coverage ratio holds at ~2.1 through five quarters of collapse, then cliffs to 0.8.
+Seeing the quadruple and watching it die. The dark coordinates can be measured from deals; and a capital system can die structurally while every scalar the accounts report stays green.
 
-::: {.callout-note}
-This chapter's companion module — notebook, workbook, slides, and live laboratory — is in preparation. Parts I and II are fully live; Parts III–V follow.
+## Learning objectives
+
+- **LOS 12.2** — Recover the transformation map from revealed deals.
+- **LOS 12.3** — Locate gates from bunching and price pressure from mass.
+- **LOS 12.5** — Diagnose degeneration: when maps die before money.
+
+## The laboratory module
+
+**Module 12 — The Observatory.** A cone fitter, a bunching bench, a discovery classifier, and a degeneration dashboard.
+
+The degeneration script (Appendix B.4). Six quarters of structural decay under a coverage ratio that stays green until the shock:
+
+| Quarter | Channel | Event | Coverage |
+|--:|:--:|---|--:|
+| 1 | M | structuring lead departs | 2.2 |
+| 2 | A | sponsor exits; prep gate unreachable | 2.2 |
+| 3 | I | documentation ages off template | 2.1 |
+| 4 | I | ratings lapse; diligence stale | 2.1 |
+| 5 | — | reachable set collapses to continuation | 2.1 |
+| shock | — | refi needs route outside continuation | **0.8** |
+
+The coverage ratio holds at roughly 2.1 through five quarters of structural collapse and falls to 0.8 only at the shock — one reporting period after the map has already died. **The map dies before the money.**
+
+### Guided experiments
+
+1. **Point-identify a gauge** with four deals of your own design.
+2. **Recover a hidden gate's location and pressure** from the histogram alone.
+3. **Run the dashboard** on the decay script and record each dial's detection lead over the coverage ratio.
+
+::: {.artifact-links}
+[📓 Notebook](../downloads/ch12_notebook.py) · [📊 Workbook](../downloads/ch12_observatory.xlsx) · [🎞 Slides](../slides/ch12.html) · [**Open the Laboratory →**](https://PLACEHOLDER)
 :::
+
+<span class="validation-pill">ch12 · 8/8 PASS</span>

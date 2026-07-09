@@ -1,0 +1,17 @@
+---
+title: "Chapter 13 — Crisis"
+format: {revealjs: {theme: default, slide-number: true}}
+---
+
+## Three firms, two fates
+
+Each owes 9, holds cash 2 + one asset. $P(s)=\max(12-5s,1)$.
+
+## Two fixed points
+
+- From $\{A\}$: $s=1$, $P=7$, neighbors mark $0$. $\;S^-=\{A\}$ (orderly).
+- From all: $s=3$, $P=1$, mark $-6$. $\;S^+=\{A,B,C\}$ (spiral).
+
+## The gap is $\{B,C\}$
+
+Fate by equilibrium selection, not fundamental. Tolerated-failure count = 1.

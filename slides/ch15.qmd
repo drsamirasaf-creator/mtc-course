@@ -1,0 +1,21 @@
+---
+title: "Chapter 15 — Markets and Intermediaries"
+format: {revealjs: {theme: default, slide-number: true}}
+---
+
+## Who keeps the roads
+
+Intermediaries sell distance. Concentration = efficiency = fragility.
+
+## The four keepers
+
+| Keeper | House |
+|---|---|
+| law firm | fee ≤ 4 |
+| arranger | moat 0.4–0.6 |
+| dealer/AMM | 0.15 / 0.30 |
+| advisor | fee ≤ 3.40 |
+
+## Where the 5.5 lives
+
+At $n^*=4$, the auction converts 3.40 of the champion's 5.5 rent to the seller.
