@@ -39,7 +39,7 @@ The coverage ratio holds at roughly 2.1 through five quarters of structural coll
 3. **Run the dashboard** on the decay script and record each dial's detection lead over the coverage ratio.
 
 :::{.artifact-links}
-[📓 Notebook](../downloads/ch12_laboratory.html) · [📊 Workbook](../downloads/ch12_observatory.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch12_Slides.pptx) · [**Open the Laboratory →**](https://PLACEHOLDER)
+[📓 Notebook](../downloads/ch12_laboratory.html) · [📊 Workbook](../downloads/ch12_observatory.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch12_Slides.pptx) · [**Open the Laboratory →**](https://theoryofcapital.app)
 :::
 
 <span class="validation-pill">ch12 · 8/8 PASS</span>

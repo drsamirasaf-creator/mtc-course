@@ -37,7 +37,7 @@ This is the combinatorial heart of the Separation Theorem's counting argument �
 3. **Construct an awareness set** under which the enumerable premium is zero and the unawareness premium is the whole premium.
 
 :::{.artifact-links}
-[📓 Notebook](../downloads/ch09_laboratory.html) · [📊 Workbook](../downloads/ch09_separation.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch09_Slides.pptx) · [**Open the Laboratory →**](https://PLACEHOLDER)
+[📓 Notebook](../downloads/ch09_laboratory.html) · [📊 Workbook](../downloads/ch09_separation.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch09_Slides.pptx) · [**Open the Laboratory →**](https://theoryofcapital.app)
 :::
 
 <span class="validation-pill">ch09 · 8/8 PASS</span>

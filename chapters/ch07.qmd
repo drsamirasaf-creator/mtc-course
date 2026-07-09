@@ -39,7 +39,7 @@ Two readings. The **ratchet**: [Private] reaches [Sponsor-owned] at 2, but [Spon
 4. **Exhibit the depth/distance divergence:** two targets ordered oppositely by $D_s$ and by $d_T$.
 
 :::{.artifact-links}
-[📓 Notebook](../downloads/ch07_laboratory.html) · [📊 Workbook](../downloads/ch07_distances.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch07_Slides.pptx) · [**Open the Laboratory →**](https://PLACEHOLDER)
+[📓 Notebook](../downloads/ch07_laboratory.html) · [📊 Workbook](../downloads/ch07_distances.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch07_Slides.pptx) · [**Open the Laboratory →**](https://theoryofcapital.app)
 :::
 
 <span class="validation-pill">ch07 · 8/8 PASS</span>

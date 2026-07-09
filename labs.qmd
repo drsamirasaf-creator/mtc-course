@@ -6,7 +6,7 @@ title: "Laboratory, Notebooks & Workbooks"
 
 Every chapter of the book ends with a **Capital Systems Laboratory** section specifying a module: purpose, inputs, outputs, model assumptions, numerical method, suggested experiments, and validation checks. The laboratory implements those sections one-for-one, with the book's seeds (`2026CCNN`), so the numbers agree by construction.
 
-[**Open the Laboratory →**](https://PLACEHOLDER){.btn-lab}
+[**Open the Laboratory →**](https://theoryofcapital.app){.btn-lab}
 
 ## Per-chapter downloads
 

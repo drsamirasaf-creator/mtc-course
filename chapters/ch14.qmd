@@ -30,7 +30,7 @@ The **Neutrality Theorem** (14.5): optimal burdens sit at the boundary — an in
 3. **Empty the Bagehot band** by raising the penalty rate, and report the facility's concentration at the new equilibrium.
 
 :::{.artifact-links}
-[📓 Notebook](../downloads/ch14_laboratory.html) · [📊 Workbook](../downloads/ch14_designer.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch14_Slides.pptx) · [**Open the Laboratory →**](https://PLACEHOLDER)
+[📓 Notebook](../downloads/ch14_laboratory.html) · [📊 Workbook](../downloads/ch14_designer.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch14_Slides.pptx) · [**Open the Laboratory →**](https://theoryofcapital.app)
 :::
 
 <span class="validation-pill">ch14 · 8/8 PASS</span>

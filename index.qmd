@@ -20,7 +20,7 @@ Capital represented not as a quantity but as a structured state — the quadrupl
 :::
 
 ::: {.cta-row}
-[Open the Laboratory →](https://PLACEHOLDER){.btn-primary}
+[Open the Laboratory →](https://theoryofcapital.app){.btn-primary}
 [Browse the Chapters](#chapters){.btn-ghost}
 :::
 :::
@@ -64,7 +64,7 @@ The Three Companions
 
 16 chapter dashboards implementing every Capital Systems Laboratory module of the book — interactive, seeded, and validated.
 
-[Open the Laboratory →](https://PLACEHOLDER)
+[Open the Laboratory →](https://theoryofcapital.app)
 :::
 ::: {.companion-card}
 [◈]{.glyph}

@@ -35,7 +35,7 @@ Jurisdiction A's laminar menu makes formation exactly solvable and cheap. Jurisd
 3. **Execute a three-operation cycle atomically**, then move one gate off-chain and watch deadlock return.
 
 :::{.artifact-links}
-[📓 Notebook](../downloads/ch11_laboratory.html) · [📊 Workbook](../downloads/ch11_foundry.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch11_Slides.pptx) · [**Open the Laboratory →**](https://PLACEHOLDER)
+[📓 Notebook](../downloads/ch11_laboratory.html) · [📊 Workbook](../downloads/ch11_foundry.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch11_Slides.pptx) · [**Open the Laboratory →**](https://theoryofcapital.app)
 :::
 
 <span class="validation-pill">ch11 · 8/8 PASS</span>

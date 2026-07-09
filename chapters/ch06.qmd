@@ -34,7 +34,7 @@ One pair of ordinary operations, both failures, all arithmetic.
 4. **Deadlock the financing cycle** and close it with the bundle.
 
 :::{.artifact-links}
-[📓 Notebook](../downloads/ch06_laboratory.html) · [📊 Workbook](../downloads/ch06_commutation.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch06_Slides.pptx) · [**Open the Laboratory →**](https://PLACEHOLDER)
+[📓 Notebook](../downloads/ch06_laboratory.html) · [📊 Workbook](../downloads/ch06_commutation.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch06_Slides.pptx) · [**Open the Laboratory →**](https://theoryofcapital.app)
 :::
 
 <span class="validation-pill">ch06 · 8/8 PASS</span>

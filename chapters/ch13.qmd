@@ -33,7 +33,7 @@ The gap is $\{B,C\}$ — two firms whose fate is an equilibrium selection, not a
 3. **Enter the route book into the auditor**, reproduce the tolerated-failure count of one, and find the cheapest addition that raises it to two.
 
 :::{.artifact-links}
-[📓 Notebook](../downloads/ch13_laboratory.html) · [📊 Workbook](../downloads/ch13_firebench.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch13_Slides.pptx) · [**Open the Laboratory →**](https://PLACEHOLDER)
+[📓 Notebook](../downloads/ch13_laboratory.html) · [📊 Workbook](../downloads/ch13_firebench.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch13_Slides.pptx) · [**Open the Laboratory →**](https://theoryofcapital.app)
 :::
 
 <span class="validation-pill">ch13 · 8/8 PASS</span>

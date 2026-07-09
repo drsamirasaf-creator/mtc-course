@@ -37,7 +37,7 @@ The advisor's bound of 3.40 is the conversion value of the auction at the interi
 3. **Price the four keepers** of the signature network and reproduce their bounds.
 
 :::{.artifact-links}
-[📓 Notebook](../downloads/ch15_laboratory.html) · [📊 Workbook](../downloads/ch15_supply.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch15_Slides.pptx) · [**Open the Laboratory →**](https://PLACEHOLDER)
+[📓 Notebook](../downloads/ch15_laboratory.html) · [📊 Workbook](../downloads/ch15_supply.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch15_Slides.pptx) · [**Open the Laboratory →**](https://theoryofcapital.app)
 :::
 
 <span class="validation-pill">ch15 · 8/8 PASS</span>

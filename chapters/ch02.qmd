@@ -40,7 +40,7 @@ The choice of technique is not monotone in the interest rate — A wins low, B w
 3. **Requirements navigator** — for two requirements of your choice, follow the chain *→ necessity via → formalized in* and record one sentence per link.
 
 :::{.artifact-links}
-[📓 Notebook](../downloads/ch02_laboratory.html) · [📊 Workbook](../downloads/ch02_reswitching.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch02_Slides.pptx) · [**Open the Laboratory →**](https://PLACEHOLDER)
+[📓 Notebook](../downloads/ch02_laboratory.html) · [📊 Workbook](../downloads/ch02_reswitching.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch02_Slides.pptx) · [**Open the Laboratory →**](https://theoryofcapital.app)
 :::
 
 <span class="validation-pill">ch02 · 8/8 PASS</span>

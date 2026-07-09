@@ -32,7 +32,7 @@ marches the right endpoint across the gate $\theta = 2$ on coordinate 1 while th
 3. **License-map explorer** — build a two-gate configuration, identify the cell a firm sits in, and state which scalar readings are licensed and which threshold event expires them.
 
 :::{.artifact-links}
-[📓 Notebook](../downloads/ch03_laboratory.html) · [📊 Workbook](../downloads/ch03_tiechain.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch03_Slides.pptx) · [**Open the Laboratory →**](https://PLACEHOLDER)
+[📓 Notebook](../downloads/ch03_laboratory.html) · [📊 Workbook](../downloads/ch03_tiechain.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch03_Slides.pptx) · [**Open the Laboratory →**](https://theoryofcapital.app)
 :::
 
 <span class="validation-pill">ch03 · 8/8 PASS</span>

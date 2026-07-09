@@ -37,7 +37,7 @@ The amendment is the subtle case: its witness sits at $(1,1)$ but *not* at $(1,\
 4. **Construct an island-gate amendment** and verify the non-structural verdict.
 
 :::{.artifact-links}
-[📓 Notebook](../downloads/ch04_laboratory.html) · [📊 Workbook](../downloads/ch04_criterion.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch04_Slides.pptx) · [**Open the Laboratory →**](https://PLACEHOLDER)
+[📓 Notebook](../downloads/ch04_laboratory.html) · [📊 Workbook](../downloads/ch04_criterion.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch04_Slides.pptx) · [**Open the Laboratory →**](https://theoryofcapital.app)
 :::
 
 <span class="validation-pill">ch04 · 8/8 PASS</span>

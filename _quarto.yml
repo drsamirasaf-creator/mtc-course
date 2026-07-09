@@ -17,7 +17,7 @@ website:
     foreground: "#F7F4ED"
     right:
       - text: "Open the Laboratory →"
-        href: "https://PLACEHOLDER"
+        href: "https://theoryofcapital.app"
   sidebar:
     style: "floating"
     background: "#F7F4ED"
@@ -82,7 +82,7 @@ website:
     center: "Capital as a Structured State · $(K,\\mathcal{G},Q,\\Xi)$"
     right:
       - text: "Laboratory"
-        href: "https://PLACEHOLDER"
+        href: "https://theoryofcapital.app"
       - text: "Syllabus"
         href: syllabus.qmd
       - text: "Labs & Downloads"
