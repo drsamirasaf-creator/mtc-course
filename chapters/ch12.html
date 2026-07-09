@@ -33,16 +33,18 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
+<link href="../chapters/ch13.html" rel="next">
+<link href="../chapters/ch11.html" rel="prev">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-7fde21fbbed941212ff23fc867eda995.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-ce9af5621250e8d6d0230c3c37461b05.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-5cd6798b610754ff5afd2978cff6a37d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-cbfab409aee8c2132b0c4c9f3536ab4c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -71,6 +73,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="../styles.css">
 </head>
@@ -91,32 +122,10 @@ ul.task-list li input[type="checkbox"] {
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="../index.html"> 
-<span class="menu-text">Home</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../schedule.html"> 
-<span class="menu-text">Schedule</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../syllabus.html"> 
-<span class="menu-text">Syllabus</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../labs.html"> 
-<span class="menu-text">Labs</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../slides.html"> 
-<span class="menu-text">Slides</span></a>
-  </li>  
-</ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="https://PLACEHOLDER"> 
-<span class="menu-text">Open the Laboratory</span></a>
+<span class="menu-text">Open the Laboratory →</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -129,7 +138,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ch11.html">Part IV — Formation, Degeneration, Crisis</a></li><li class="breadcrumb-item"><a href="../chapters/ch12.html">Chapter 12 — Measurement and Degeneration</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ch11.html">Part IV — Formation, Degeneration, Crisis</a></li><li class="breadcrumb-item"><a href="../chapters/ch12.html">Chapter 12 · Measurement &amp; Degeneration</a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
@@ -141,10 +150,16 @@ ul.task-list li input[type="checkbox"] {
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
     <div class="sidebar-menu-container"> 
     <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Mathematical Theory of Capital</span></a>
+  </div>
+</li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
- <span class="menu-text">Part I — The Problem of Capital</span></a>
+ <span class="menu-text">Course Foundations</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -152,20 +167,26 @@ ul.task-list li input[type="checkbox"] {
       <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/ch01.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Chapter 1 — The Problem of Capital</span></a>
+  <a href="../syllabus.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Syllabus</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/ch02.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Chapter 2 — Theories of Capital</span></a>
+  <a href="../schedule.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">15-Week Schedule</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/ch03.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Chapter 3 — The Capital State</span></a>
+  <a href="../slides.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Lecture Slides</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../labs.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Laboratory, Notebooks &amp; Workbooks</span></a>
   </div>
 </li>
       </ul>
@@ -173,7 +194,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
- <span class="menu-text">Part II — Transformation</span></a>
+ <span class="menu-text">Part I — The Problem of Capital</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -181,26 +202,20 @@ ul.task-list li input[type="checkbox"] {
       <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/ch04.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Chapter 4 — Capital Evolution and Transformation</span></a>
+  <a href="../chapters/ch01.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 1 · The Problem of Capital</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/ch05.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Chapter 5 — The Transformation Network</span></a>
+  <a href="../chapters/ch02.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 2 · Theories of Capital</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/ch06.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Chapter 6 — The Algebra of Transformations</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../chapters/ch07.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Chapter 7 — The Geometry of Transformation</span></a>
+  <a href="../chapters/ch03.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 3 · The Capital State</span></a>
   </div>
 </li>
       </ul>
@@ -208,7 +223,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
- <span class="menu-text">Part III — Valuation</span></a>
+ <span class="menu-text">Part II — Transformation</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -216,20 +231,26 @@ ul.task-list li input[type="checkbox"] {
       <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/ch08.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Chapter 8 — Valuation on a Fixed Architecture</span></a>
+  <a href="../chapters/ch04.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 4 · Evolution &amp; Transformation</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/ch09.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Chapter 9 — Architecture Value and Separation</span></a>
+  <a href="../chapters/ch05.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 5 · The Transformation Network</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/ch10.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Chapter 10 — Information, Discovery, and the Value of Awareness</span></a>
+  <a href="../chapters/ch06.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 6 · The Algebra of Transformations</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch07.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 7 · The Geometry of Transformation</span></a>
   </div>
 </li>
       </ul>
@@ -237,7 +258,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
- <span class="menu-text">Part IV — Formation, Degeneration, Crisis</span></a>
+ <span class="menu-text">Part III — Valuation</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -245,20 +266,20 @@ ul.task-list li input[type="checkbox"] {
       <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/ch11.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Chapter 11 — Capital Formation</span></a>
+  <a href="../chapters/ch08.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 8 · Valuation on a Fixed Architecture</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/ch12.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Chapter 12 — Measurement and Degeneration</span></a>
+  <a href="../chapters/ch09.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 9 · Architecture Value &amp; Separation</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/ch13.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Chapter 13 — Crisis: Coupled Exposure and Transformation Networks</span></a>
+  <a href="../chapters/ch10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 10 · Information, Discovery &amp; Awareness</span></a>
   </div>
 </li>
       </ul>
@@ -266,7 +287,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
- <span class="menu-text">Part V — Institutions, Markets, Equilibrium</span></a>
+ <span class="menu-text">Part IV — Formation, Degeneration, Crisis</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -274,20 +295,49 @@ ul.task-list li input[type="checkbox"] {
       <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="../chapters/ch11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 11 · Capital Formation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch12.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Chapter 12 · Measurement &amp; Degeneration</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../chapters/ch13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Chapter 13 · Crisis</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part V — Institutions, Markets, Equilibrium</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="../chapters/ch14.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Chapter 14 — Institutions and the Design of Gates</span></a>
+ <span class="menu-text">Chapter 14 · Institutions &amp; the Design of Gates</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ch15.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Chapter 15 — Markets and Intermediaries</span></a>
+ <span class="menu-text">Chapter 15 · Markets &amp; Intermediaries</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ch16.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Chapter 16 — Equilibrium and the Frontier Registry</span></a>
+ <span class="menu-text">Chapter 16 · Equilibrium &amp; the Frontier Registry</span></a>
   </div>
 </li>
       </ul>
@@ -297,13 +347,23 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link active" data-scroll-target="#learning-objectives">Learning objectives</a></li>
+  <li><a href="#the-laboratory-module" id="toc-the-laboratory-module" class="nav-link" data-scroll-target="#the-laboratory-module">The laboratory module</a>
+  <ul class="collapse">
+  <li><a href="#guided-experiments" id="toc-guided-experiments" class="nav-link" data-scroll-target="#guided-experiments">Guided experiments</a></li>
+  </ul></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ch11.html">Part IV — Formation, Degeneration, Crisis</a></li><li class="breadcrumb-item"><a href="../chapters/ch12.html">Chapter 12 — Measurement and Degeneration</a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../chapters/ch11.html">Part IV — Formation, Degeneration, Crisis</a></li><li class="breadcrumb-item"><a href="../chapters/ch12.html">Chapter 12 · Measurement &amp; Degeneration</a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title">Chapter 12 — Measurement and Degeneration</h1>
 <p class="subtitle lead">Part IV · The Observatory · Week 11</p>
@@ -326,22 +386,83 @@ ul.task-list li input[type="checkbox"] {
 <div class="spine">
 <p><span class="node lit">K</span><span class="arrow">→</span><span class="node lit">𝒢</span><span class="arrow">→</span><span class="node lit">Q</span><span class="arrow">→</span><span class="node lit">Ξ</span></p>
 </div>
-<p>Seeing the quadruple and watching it die: revealed transformation, gates from bunching, and the degeneration dashboard. The coverage ratio holds at ~2.1 through five quarters of collapse, then cliffs to 0.8.</p>
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
+<p>Seeing the quadruple and watching it die. The dark coordinates can be measured from deals; and a capital system can die structurally while every scalar the accounts report stays green.</p>
+<section id="learning-objectives" class="level2">
+<h2 class="anchored" data-anchor-id="learning-objectives">Learning objectives</h2>
+<ul>
+<li><strong>LOS 12.2</strong> — Recover the transformation map from revealed deals.</li>
+<li><strong>LOS 12.3</strong> — Locate gates from bunching and price pressure from mass.</li>
+<li><strong>LOS 12.5</strong> — Diagnose degeneration: when maps die before money.</li>
+</ul>
+</section>
+<section id="the-laboratory-module" class="level2">
+<h2 class="anchored" data-anchor-id="the-laboratory-module">The laboratory module</h2>
+<p><strong>Module 12 — The Observatory.</strong> A cone fitter, a bunching bench, a discovery classifier, and a degeneration dashboard.</p>
+<p>The degeneration script (Appendix B.4). Six quarters of structural decay under a coverage ratio that stays green until the shock:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: right;">Quarter</th>
+<th style="text-align: center;">Channel</th>
+<th>Event</th>
+<th style="text-align: right;">Coverage</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td style="text-align: center;">M</td>
+<td>structuring lead departs</td>
+<td style="text-align: right;">2.2</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">2</td>
+<td style="text-align: center;">A</td>
+<td>sponsor exits; prep gate unreachable</td>
+<td style="text-align: right;">2.2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">3</td>
+<td style="text-align: center;">I</td>
+<td>documentation ages off template</td>
+<td style="text-align: right;">2.1</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">4</td>
+<td style="text-align: center;">I</td>
+<td>ratings lapse; diligence stale</td>
+<td style="text-align: right;">2.1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">5</td>
+<td style="text-align: center;">—</td>
+<td>reachable set collapses to continuation</td>
+<td style="text-align: right;">2.1</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">shock</td>
+<td style="text-align: center;">—</td>
+<td>refi needs route outside continuation</td>
+<td style="text-align: right;"><strong>0.8</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The coverage ratio holds at roughly 2.1 through five quarters of structural collapse and falls to 0.8 only at the shock — one reporting period after the map has already died. <strong>The map dies before the money.</strong></p>
+<section id="guided-experiments" class="level3">
+<h3 class="anchored" data-anchor-id="guided-experiments">Guided experiments</h3>
+<ol type="1">
+<li><strong>Point-identify a gauge</strong> with four deals of your own design.</li>
+<li><strong>Recover a hidden gate’s location and pressure</strong> from the histogram alone.</li>
+<li><strong>Run the dashboard</strong> on the decay script and record each dial’s detection lead over the coverage ratio.</li>
+</ol>
+<div class="artifact-links">
+<p><a href="../downloads/ch12_laboratory.html">📓 Notebook</a> · <a href="../downloads/ch12_observatory.xlsx">📊 Workbook</a> · <a href="../slides/MTC_Ch12_Slides.pptx">🎞 Slides (.pptx)</a> · <a href="https://PLACEHOLDER"><strong>Open the Laboratory →</strong></a></p>
 </div>
-<div class="callout-title-container flex-fill">
-Note
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>This chapter’s companion module — notebook, workbook, slides, and live laboratory — is in preparation. Parts I and II are fully live; Parts III–V follow.</p>
-</div>
-</div>
+<p><span class="validation-pill">ch12 · 8/8 PASS</span></p>
 
 
+</section>
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -417,7 +538,7 @@ Note
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/drsamirasaf-creator\.github\.io\/mtc-course\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -744,7 +865,48 @@ Note
     }
   });
   </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../chapters/ch11.html" class="pagination-link" aria-label="Chapter 11 · Capital Formation">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Chapter 11 · Capital Formation</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../chapters/ch13.html" class="pagination-link" aria-label="Chapter 13 · Crisis">
+        <span class="nav-page-text">Chapter 13 · Crisis</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Samir Asaf · <em>Mathematical Theory of Capital</em></p>
+</div>   
+    <div class="nav-footer-center">
+<p>Capital as a Structured State · <span class="math inline">\((K,\mathcal{G},Q,\Xi)\)</span></p>
+</div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="https://PLACEHOLDER">
+<p>Laboratory</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link active" href="../syllabus.html" aria-current="page">
+<p>Syllabus</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="../labs.html">
+<p>Labs &amp; Downloads</p>
+</a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
 
 
 

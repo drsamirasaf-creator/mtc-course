@@ -4,485 +4,270 @@
     "href": "syllabus.html",
     "title": "Syllabus",
     "section": "",
-    "text": "A graduate monograph representing capital not as a quantity but as a structured state — the quadruple \\(\\mathbf{C} = (K, \\mathcal{G}, Q, \\Xi)\\) of productive position, transformation architecture, information position, and meta-capacity.\nPrerequisite. The author’s Mathematical Foundations of Modern Finance or equivalent: the earlier book’s stochastic-control, no-arbitrage, and information machinery is what the valuation chapters here draw upon."
+    "text": "A graduate monograph representing capital not as a quantity but as a structured state — the quadruple \\(\\mathbf{C} = (K, \\mathcal{G}, Q, \\Xi)\\) of productive position, transformation architecture, information position, and meta-capacity.\nPrerequisite. The author’s Mathematical Foundations of Modern Finance or equivalent: the earlier book’s stochastic-control, no-arbitrage, and information machinery is what the valuation chapters here draw upon.",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Course Foundations",
+      "Syllabus"
+    ]
   },
   {
     "objectID": "syllabus.html#mathematical-theory-of-capital",
     "href": "syllabus.html#mathematical-theory-of-capital",
     "title": "Syllabus",
     "section": "",
-    "text": "A graduate monograph representing capital not as a quantity but as a structured state — the quadruple \\(\\mathbf{C} = (K, \\mathcal{G}, Q, \\Xi)\\) of productive position, transformation architecture, information position, and meta-capacity.\nPrerequisite. The author’s Mathematical Foundations of Modern Finance or equivalent: the earlier book’s stochastic-control, no-arbitrage, and information machinery is what the valuation chapters here draw upon."
+    "text": "A graduate monograph representing capital not as a quantity but as a structured state — the quadruple \\(\\mathbf{C} = (K, \\mathcal{G}, Q, \\Xi)\\) of productive position, transformation architecture, information position, and meta-capacity.\nPrerequisite. The author’s Mathematical Foundations of Modern Finance or equivalent: the earlier book’s stochastic-control, no-arbitrage, and information machinery is what the valuation chapters here draw upon.",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Course Foundations",
+      "Syllabus"
+    ]
   },
   {
     "objectID": "syllabus.html#the-five-parts",
     "href": "syllabus.html#the-five-parts",
     "title": "Syllabus",
     "section": "The five parts",
-    "text": "The five parts\n\nThe Problem of Capital and Its Representation (Ch 1–3) — why a scalar cannot carry the theory, and the forced four-coordinate representation.\nTransformation (Ch 4–7) — dynamics, networks, algebra, and geometry of the architecture \\(\\mathcal{G}\\).\nValuation (Ch 8–10) — pricing on a fixed map, architecture value, and the information position \\(Q\\).\nFormation, Degeneration, and Crisis (Ch 11–13) — the life of capital systems and the meta-capacity \\(\\Xi\\) in motion.\nInstitutions, Markets, and Equilibrium (Ch 14–16) — capital among its governors."
+    "text": "The five parts\n\nThe Problem of Capital and Its Representation (Ch 1–3) — why a scalar cannot carry the theory, and the forced four-coordinate representation.\nTransformation (Ch 4–7) — dynamics, networks, algebra, and geometry of the architecture \\(\\mathcal{G}\\).\nValuation (Ch 8–10) — pricing on a fixed map, architecture value, and the information position \\(Q\\).\nFormation, Degeneration, and Crisis (Ch 11–13) — the life of capital systems and the meta-capacity \\(\\Xi\\) in motion.\nInstitutions, Markets, and Equilibrium (Ch 14–16) — capital among its governors.",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Course Foundations",
+      "Syllabus"
+    ]
   },
   {
     "objectID": "syllabus.html#tracks",
     "href": "syllabus.html#tracks",
     "title": "Syllabus",
     "section": "Tracks",
-    "text": "Tracks\nThe book separates a spine (definitions, main theorems, a worked miniature) from two optional tracks: an advanced track (starred, carrying the harder proofs and the dynamic-frontier material of Chapter 16) and a laboratory track (the computational modules on this site)."
+    "text": "Tracks\nThe book separates a spine (definitions, main theorems, a worked miniature) from two optional tracks: an advanced track (starred, carrying the harder proofs and the dynamic-frontier material of Chapter 16) and a laboratory track (the computational modules on this site).",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Course Foundations",
+      "Syllabus"
+    ]
   },
   {
     "objectID": "syllabus.html#the-running-example",
     "href": "syllabus.html#the-running-example",
     "title": "Syllabus",
     "section": "The running example",
-    "text": "The running example\nOne example runs through all sixteen chapters — the signature network, a stylized house capital system founded in Chapter 5, priced across Parts II–III, killed in Chapter 12, coupled into crisis in Chapter 13, and governed in Part V. Its parameters are fixed once in Appendix B and honored everywhere; the laboratory reproduces those exact figures."
-  },
-  {
-    "objectID": "slides/ch06.html#order-matters",
-    "href": "slides/ch06.html#order-matters",
-    "title": "Chapter 6 — The Algebra of Transformations",
-    "section": "Order matters",
-    "text": "Order matters\nComposition shrinks domains: \\(\\text{dom}(S \\circ T) \\subseteq \\text{dom}(T)\\)."
-  },
-  {
-    "objectID": "slides/ch06.html#value-asymmetry-at-78",
-    "href": "slides/ch06.html#value-asymmetry-at-78",
-    "title": "Chapter 6 — The Algebra of Transformations",
-    "section": "Value asymmetry at (7,8)",
-    "text": "Value asymmetry at (7,8)\n\\[L \\text{ then } S \\to (8,3), \\qquad S \\text{ then } L \\to (6,3)\\]\nThe rated-issuer listing premium is order-contingent."
-  },
-  {
-    "objectID": "slides/ch06.html#domain-asymmetry-at-58",
-    "href": "slides/ch06.html#domain-asymmetry-at-58",
-    "title": "Chapter 6 — The Algebra of Transformations",
-    "section": "Domain asymmetry at (5,8)",
-    "text": "Domain asymmetry at (5,8)\n\\(L\\) is gated out (\\(5 &lt; 6\\)). Only \\(S\\)-first completes — at \\((4,3)\\) — by opening \\(L\\)’s gate.\nOne pair of operations, both failures, all arithmetic."
-  },
-  {
-    "objectID": "slides/ch04.html#two-kinds-of-change",
-    "href": "slides/ch04.html#two-kinds-of-change",
-    "title": "Chapter 4 — Evolution vs Transformation",
-    "section": "Two kinds of change",
-    "text": "Two kinds of change\nEvolution moves the state along a frozen map. Transformation rewires the map.\nThe Separation Theorem: the distinction is well-posed, decidable, never triggered by evolution."
-  },
-  {
-    "objectID": "slides/ch04.html#the-structural-criterion",
-    "href": "slides/ch04.html#the-structural-criterion",
-    "title": "Chapter 4 — Evolution vs Transformation",
-    "section": "The Structural Criterion",
-    "text": "The Structural Criterion\nAn operation is structural iff it changes the reachable profile at some stratum — a witness class appears."
-  },
-  {
-    "objectID": "slides/ch04.html#three-verdicts",
-    "href": "slides/ch04.html#three-verdicts",
-    "title": "Chapter 4 — Evolution vs Transformation",
-    "section": "Three verdicts",
-    "text": "Three verdicts\n\n\n\nOperation\nVerdict\nWitness\n\n\n\n\ndividend\nnon-structural\n—\n\n\nmint\nstructural\n[Securitized] (1,1)\n\n\namendment 100→50\nstructural\n[Listed] (1,1)\n\n\n\nThe amendment has no witness at (1,½): how surely, not whether."
-  },
-  {
-    "objectID": "slides/ch02.html#four-traditions-one-collision",
-    "href": "slides/ch02.html#four-traditions-one-collision",
-    "title": "Chapter 2 — The Aggregation Problem",
-    "section": "Four traditions, one collision",
-    "text": "Four traditions, one collision\nClassical · Austrian · neoclassical aggregate · Cambridge — each with a formal commitment the others break."
-  },
-  {
-    "objectID": "slides/ch02.html#reswitching",
-    "href": "slides/ch02.html#reswitching",
-    "title": "Chapter 2 — The Aggregation Problem",
-    "section": "Reswitching",
-    "text": "Reswitching\n\\[c_A(r) = 7x^2, \\quad c_B(r) = 2x^3 + 6x, \\quad x = 1+r\\]\n\\[2x^2 - 7x + 6 = 0 \\;\\Rightarrow\\; x \\in \\{\\tfrac32, 2\\}\\]\nSwitches at r = 50% and r = 100%."
-  },
-  {
-    "objectID": "slides/ch02.html#not-monotone",
-    "href": "slides/ch02.html#not-monotone",
-    "title": "Chapter 2 — The Aggregation Problem",
-    "section": "Not monotone",
-    "text": "Not monotone\n\n\n\nr\ncheaper\n\n\n\n\n20%\nA\n\n\n75%\nB\n\n\n150%\nA\n\n\n\nNo scalar “capital intensity” orders techniques independently of the interest rate."
-  },
-  {
-    "objectID": "slides/ch02.html#the-requirements-r1r8",
-    "href": "slides/ch02.html#the-requirements-r1r8",
-    "title": "Chapter 2 — The Aggregation Problem",
-    "section": "The requirements R1–R8",
-    "text": "The requirements R1–R8\nWhat died was the scalar-quantity parable. The book’s job: build the structured state that survives."
-  },
-  {
-    "objectID": "slides.html",
-    "href": "slides.html",
-    "title": "Slides",
-    "section": "",
-    "text": "Chapter slide decks (reveal.js). Live for Parts I–II; the rest follow as chapters are activated.\n\nChapter 1 — The Miniature Capital System\nChapter 2 — The Aggregation Problem\nChapter 3 — The Impossibility of a Scalar\nChapter 4 — Evolution vs Transformation\nChapter 5 — The Transformation Network\nChapter 6 — The Algebra of Transformations\nChapter 7 — The Geometry of Transformation"
-  },
-  {
-    "objectID": "labs.html",
-    "href": "labs.html",
-    "title": "Laboratory",
-    "section": "",
-    "text": "The Capital Systems Laboratory carries one module per chapter. Each module is driven by a seeded engine that reproduces the book’s exact numbers — so the notebook, the workbook, the webapp, and the printed figures all agree by construction.\nEvery chapter page links its three companion artifacts: a notebook (runs the engine), a workbook (the same numbers in Excel), and a slide deck. The live Laboratory (webapp) lets you tune the curated parameters and re-run each experiment."
-  },
-  {
-    "objectID": "labs.html#modules-by-part",
-    "href": "labs.html#modules-by-part",
-    "title": "Laboratory",
-    "section": "Modules by Part",
-    "text": "Modules by Part\nPart I — The Problem of Capital\n\nModule 1 — The Miniature Capital System · state 90, path 100, premium 5.5\nModule 2 — The Aggregation Problem · reswitching at r = 50%, 100%\nModule 3 — Representation and Projections · the tie-chain impossibility witness\n\nPart II — Transformation\n\nModule 4 — Evolution versus Transformation · the structural criterion\nModule 5 — The Network Explorer · the signature network, the viability gap\nModule 6 — The Program Composer · commutation failures\nModule 7 — The Geometer · the distance quasi-metric\n\nPart III — Valuation · Modules 8–10 (in preparation)\nPart IV — Formation, Degeneration, Crisis · Modules 11–13 (in preparation)\nPart V — Institutions, Markets, Equilibrium · Modules 14–16 (in preparation)"
-  },
-  {
-    "objectID": "chapters/ch16.html",
-    "href": "chapters/ch16.html",
-    "title": "Chapter 16 — Equilibrium and the Frontier Registry",
-    "section": "",
-    "text": "K→𝒢→Q→Ξ\n\nThe competition of architectures: the equilibrium theorem, the architecture externality, and the dynamic frontier — fractals (\\(d_f=\\log 3/\\log 2\\approx 1.585\\)), chaos, regime-switching, punctuation, and recursive equilibrium.\n\n\n\n\n\n\nNote\n\n\n\nThis chapter’s companion module — notebook, workbook, slides, and live laboratory — is in preparation. Parts I and II are fully live; Parts III–V follow.",
+    "text": "The running example\nOne example runs through all sixteen chapters — the signature network, a stylized house capital system founded in Chapter 5, priced across Parts II–III, killed in Chapter 12, coupled into crisis in Chapter 13, and governed in Part V. Its parameters are fixed once in Appendix B and honored everywhere; the laboratory reproduces those exact figures.",
     "crumbs": [
-      "Home",
-      "Part V — Institutions, Markets, Equilibrium",
-      "Chapter 16 — Equilibrium and the Frontier Registry"
+      "Open the Laboratory →",
+      "Course Foundations",
+      "Syllabus"
     ]
   },
   {
-    "objectID": "chapters/ch14.html",
-    "href": "chapters/ch14.html",
-    "title": "Chapter 14 — Institutions and the Design of Gates",
+    "objectID": "schedule.html",
+    "href": "schedule.html",
+    "title": "Schedule",
     "section": "",
-    "text": "K→𝒢→Q→Ξ\n\nInstitutions as gate-writers: aggregate pressure, the neutrality theorem, certification design, and the Bagehot band.\n\n\n\n\n\n\nNote\n\n\n\nThis chapter’s companion module — notebook, workbook, slides, and live laboratory — is in preparation. Parts I and II are fully live; Parts III–V follow.",
+    "text": "Sixteen chapters, sixteen weeks, one lab module each. A one-semester course can omit every starred (advanced-track) item and every laboratory assignment without loss of continuity.\n\n\n\n\n\n\n\n\n\n\nWeek\nChapter\nPart\nLab module\nStatus\n\n\n\n\n1\n1 — The Problem of Capital\nI\nMiniature Capital System\n✅ live\n\n\n1\n2 — Theories of Capital\nI\nThe Aggregation Problem\n✅ live\n\n\n2\n3 — The Capital State\nI\nRepresentation and Projections\n✅ live\n\n\n3\n4 — Evolution and Transformation\nII\nEvolution vs Transformation\n✅ live\n\n\n4\n5 — The Transformation Network\nII\nThe Network Explorer\n✅ live\n\n\n5\n6 — The Algebra of Transformations\nII\nThe Program Composer\n✅ live\n\n\n6\n7 — The Geometry of Transformation\nII\nThe Geometer\n✅ live\n\n\n7\n8 — Valuation on a Fixed Architecture\nIII\nThe Valuation Bench\n✅ live\n\n\n8\n9 — Architecture Value & Separation\nIII\nThe Separation Bench\n✅ live\n\n\n9\n10 — Information, Discovery, Awareness\nIII\nThe Awareness Bench\n✅ live\n\n\n10\n11 — Capital Formation\nIV\nThe Foundry\n✅ live\n\n\n11\n12 — Measurement and Degeneration\nIV\nThe Observatory\n✅ live\n\n\n12\n13 — Crisis\nIV\nThe Fire Bench\n✅ live\n\n\n13\n14 — Institutions and the Design of Gates\nV\nThe Designer’s Desk\n✅ live\n\n\n14\n15 — Markets and Intermediaries\nV\nThe Supply Desk\n✅ live\n\n\n15\n16 — Equilibrium and the Frontier Registry\nV\nThe Cartographer’s Commons\n✅ live",
     "crumbs": [
-      "Home",
-      "Part V — Institutions, Markets, Equilibrium",
-      "Chapter 14 — Institutions and the Design of Gates"
+      "Open the Laboratory →",
+      "Course Foundations",
+      "15-Week Schedule"
     ]
   },
   {
-    "objectID": "chapters/ch12.html",
-    "href": "chapters/ch12.html",
-    "title": "Chapter 12 — Measurement and Degeneration",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Mathematical Theory of Capital",
     "section": "",
-    "text": "K→𝒢→Q→Ξ\n\nSeeing the quadruple and watching it die: revealed transformation, gates from bunching, and the degeneration dashboard. The coverage ratio holds at ~2.1 through five quarters of collapse, then cliffs to 0.8.\n\n\n\n\n\n\nNote\n\n\n\nThis chapter’s companion module — notebook, workbook, slides, and live laboratory — is in preparation. Parts I and II are fully live; Parts III–V follow.",
+    "text": "Graduate Finance · Capital as a Structured State\n\n\n\n\nCapital represented not as a quantity but as a structured state — the quadruple \\(\\mathbf{C}=(K,\\mathcal{G},Q,\\Xi)\\) of productive position, transformation architecture, information position, and meta-capacity. Sixteen chapters that prove a scalar cannot carry the theory, and build the mathematics that can.\n\n\nK→𝒢→Q→Ξ\n\n\nOpen the Laboratory → Browse the Chapters",
     "crumbs": [
-      "Home",
+      "Open the Laboratory →",
+      "Mathematical Theory of Capital"
+    ]
+  },
+  {
+    "objectID": "index.html#a-scalar-cannot-measure-capital",
+    "href": "index.html#a-scalar-cannot-measure-capital",
+    "title": "Mathematical Theory of Capital",
+    "section": "A scalar cannot measure capital",
+    "text": "A scalar cannot measure capital\nCapital adequacy, valuation, and allocation as practiced are built on projections of the capital system onto a single number: book value, replacement cost, discounted cash flow, market capitalization, regulatory capital. Each is valid on a restricted domain — and each discards the structure that was the economics. This course develops the replacement: capital as a quadruple, the transformation network as the asset, valuation as geometry, and the meta-capacity to make new pathways as the coordinate a scalar can never see. The through-line is a single signature network carried through all sixteen chapters — founded, priced, killed in crisis, and governed — with one set of seeded engines so every number agrees by construction.\n\nThe Three Companions",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Mathematical Theory of Capital"
+    ]
+  },
+  {
+    "objectID": "index.html#one-engine-three-ways-to-use-it",
+    "href": "index.html#one-engine-three-ways-to-use-it",
+    "title": "Mathematical Theory of Capital",
+    "section": "One engine, three ways to use it",
+    "text": "One engine, three ways to use it\n\n\n▦\n\nLaboratory Webapp\n16 chapter dashboards implementing every Capital Systems Laboratory module of the book — interactive, seeded, and validated.\nOpen the Laboratory →\n\n\n\n◈\n\nPython Notebooks\nOne rendered notebook per chapter driving the same engine, with charts and the book’s validation checks built in.\nLabs & Downloads →\n\n\n\n▤\n\nExcel Workbooks\nOne workbook per chapter — live formulas beside engine values, reproducing the book’s numbers.\nLabs & Downloads →\n\n\n\nAll three consume the same Python engine with the book’s seeds (2026CCNN), so the numbers agree by construction — from the miniature’s \\(90+10+5.5\\) to the fractal dimension \\(\\log 3/\\log 2 \\approx 1.585\\).\n\nWhat you will build",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Mathematical Theory of Capital"
+    ]
+  },
+  {
+    "objectID": "index.html#by-the-end-of-the-course",
+    "href": "index.html#by-the-end-of-the-course",
+    "title": "Mathematical Theory of Capital",
+    "section": "By the end of the course",
+    "text": "By the end of the course\n\nThe habit of representing capital as a structured state, locating every phenomenon in exactly one coordinate of the quadruple \\((K,\\mathcal{G},Q,\\Xi)\\)\nA working command of the book’s machinery — the transformation network and its reachability lattice, the algebra and geometry of transformations, valuation on a fixed architecture, architecture value and the Separation Theorem, and the information position\nHands-on fluency with the companion laboratory: every chapter has a webapp module, a rendered Python notebook, and an Excel workbook, all producing identical numbers on identical seeds\nVerified computational work: every laboratory module carries the book’s validation checks, and passing them (ALL_PASS) is part of every assignment",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Mathematical Theory of Capital"
+    ]
+  },
+  {
+    "objectID": "index.html#chapters",
+    "href": "index.html#chapters",
+    "title": "Mathematical Theory of Capital",
+    "section": "Chapters",
+    "text": "Chapters\n\nThe Sixteen Chapters · Five Parts\n\n\nChapter 1The Problem of CapitalPart I · Representation\nChapter 2Theories of CapitalPart I · Representation\nChapter 3The Capital State & Scalar ImpossibilityPart I · Representation\nChapter 4Evolution & TransformationPart II · Transformation\nChapter 5The Transformation NetworkPart II · Transformation\nChapter 6The Algebra of TransformationsPart II · Transformation\nChapter 7The Geometry of TransformationPart II · Transformation\nChapter 8Valuation on a Fixed ArchitecturePart III · Valuation\nChapter 9Architecture Value & SeparationPart III · Valuation\nChapter 10Information, Discovery & AwarenessPart III · Valuation\nChapter 11Capital FormationPart IV · Formation & Crisis\nChapter 12Measurement & DegenerationPart IV · Formation & Crisis\nChapter 13Crisis: Coupled NetworksPart IV · Formation & Crisis\nChapter 14Institutions & the Design of GatesPart V · Equilibrium\nChapter 15Markets & IntermediariesPart V · Equilibrium\nChapter 16Equilibrium & the Frontier RegistryPart V · Equilibrium",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Mathematical Theory of Capital"
+    ]
+  },
+  {
+    "objectID": "chapters/ch15.html",
+    "href": "chapters/ch15.html",
+    "title": "Chapter 15 — Markets and Intermediaries",
+    "section": "",
+    "text": "K→𝒢→Q→Ξ\nWho keeps the roads. Intermediaries supply transformation — they sell distance — and the concentration that makes them efficient is the same concentration that makes the system fragile.",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part V — Institutions, Markets, Equilibrium",
+      "Chapter 15 · Markets & Intermediaries"
+    ]
+  },
+  {
+    "objectID": "chapters/ch15.html#learning-objectives",
+    "href": "chapters/ch15.html#learning-objectives",
+    "title": "Chapter 15 — Markets and Intermediaries",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nLOS 15.2 — Characterize the intermediary’s product: selling distance.\nLOS 15.3 — State and prove the Concentration–Fragility Theorem.\nLOS 15.6 — Analyze algorithmic intermediaries and the migration of moats.",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part V — Institutions, Markets, Equilibrium",
+      "Chapter 15 · Markets & Intermediaries"
+    ]
+  },
+  {
+    "objectID": "chapters/ch15.html#the-laboratory-module",
+    "href": "chapters/ch15.html#the-laboratory-module",
+    "title": "Chapter 15 — Markets and Intermediaries",
+    "section": "The laboratory module",
+    "text": "The laboratory module\nModule 15 — The Supply Desk. A moat meter, a concentration game, a zombie desk, and a venue chooser.\nThe four keepers (Appendix B.6). Each keeper’s fee is bounded by a named second-best:\n\n\n\nKeeper\nProduct\nHouse number\nBounded by\n\n\n\n\nlaw firm\nmenu (SPV suite)\nfee ≤ 4\nlaminarized menu → 0\n\n\narranger\nroute (program)\nmoat 0.4–0.6\nsponsor-sale distance\n\n\ndealer / AMM\nstanding\n0.15 / 0.30\neach other, state by state\n\n\nadvisor\nawareness\nfee ≤ 3.40\nseller’s next-best process\n\n\n\nThe advisor’s bound of 3.40 is the conversion value of the auction at the interior optimal field \\(n^*=4\\): manufactured competition converts 3.40 of the champion buyer’s 5.5 awareness rent into the seller’s price. Summed, the keepers’ fees answer, from the supply side, Chapter 1’s question of where the 5.5 lives.\n\nGuided experiments\n\nFind the route with the largest moat and name its second-best alternative.\nMove the scope dial until the efficient configuration’s concentration crosses 0.5, and price the planner’s preferred allocation.\nPrice the four keepers of the signature network and reproduce their bounds.\n\n\n📓 Notebook · 📊 Workbook · 🎞 Slides (.pptx) · Open the Laboratory →\n\nch15 · 8/8 PASS",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part V — Institutions, Markets, Equilibrium",
+      "Chapter 15 · Markets & Intermediaries"
+    ]
+  },
+  {
+    "objectID": "chapters/ch13.html",
+    "href": "chapters/ch13.html",
+    "title": "Chapter 13 — Crisis: Coupled Exposure and Transformation Networks",
+    "section": "",
+    "text": "K→𝒢→Q→Ξ\nTwo networks, one fire. When shortfalls force sales, sales load routes and mark neighbors, and the coupled system clears at a fixed point — sometimes orderly, sometimes a spiral.",
+    "crumbs": [
+      "Open the Laboratory →",
       "Part IV — Formation, Degeneration, Crisis",
-      "Chapter 12 — Measurement and Degeneration"
+      "Chapter 13 · Crisis"
     ]
   },
   {
-    "objectID": "chapters/ch10.html",
-    "href": "chapters/ch10.html",
-    "title": "Chapter 10 — Information, Discovery, and the Value of Awareness",
-    "section": "",
-    "text": "K→𝒢→Q→Ξ\n\nThe information position \\(Q\\): perceived reachability, the Actuary’s Theorem under unawareness, awareness rents, and the economics of secrecy.\n\n\n\n\n\n\nNote\n\n\n\nThis chapter’s companion module — notebook, workbook, slides, and live laboratory — is in preparation. Parts I and II are fully live; Parts III–V follow.",
+    "objectID": "chapters/ch13.html#learning-objectives",
+    "href": "chapters/ch13.html#learning-objectives",
+    "title": "Chapter 13 — Crisis: Coupled Exposure and Transformation Networks",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nLOS 13.2 — State the coupled model of exposure and transformation networks.\nLOS 13.3 — Prove the Coupled Clearing Theorem and compute its least and greatest fixed points.\nLOS 13.7 — Compute equilibrium-disjointness tolerated-failure counts.",
     "crumbs": [
-      "Home",
+      "Open the Laboratory →",
+      "Part IV — Formation, Degeneration, Crisis",
+      "Chapter 13 · Crisis"
+    ]
+  },
+  {
+    "objectID": "chapters/ch13.html#the-laboratory-module",
+    "href": "chapters/ch13.html#the-laboratory-module",
+    "title": "Chapter 13 — Crisis: Coupled Exposure and Transformation Networks",
+    "section": "The laboratory module",
+    "text": "The laboratory module\nModule 13 — The Fire Bench. A coupled sandbox, a haircut anatomizer, a redundancy auditor, and a concentration census.\nThree firms, two fates (Example 13.7). Firms \\(A,B,C\\) each owe 9, hold cash 2 and one asset; the sale route’s loaded price is \\(P(s)=\\max(12-5s,1)\\) with \\(s\\) forced sellers; a firm is forced when \\(2+P(s)-9&lt;0\\). Firm \\(A\\) suffers a cash-destroying shock.\n\nIterating from \\(\\{A\\}\\): \\(s=1\\), \\(P=7\\), neighbors mark \\(2+7-9=0\\) — not negative. \\(\\;S^- = \\{A\\}\\): the orderly equilibrium.\nIterating from everybody: \\(s=3\\), \\(P=1\\), equity \\(2+1-9=-6&lt;0\\) for all. \\(\\;S^+ = \\{A,B,C\\}\\): the spiral.\n\nThe gap is \\(\\{B,C\\}\\) — two firms whose fate is an equilibrium selection, not a fundamental. The crisis route book (Appendix B.5) has a tolerated-failure count of 1: routes disjoint in counterparties but not in equilibria.\n\nGuided experiments\n\nReproduce both fixed points of Example 13.7, then find the smallest joint cash injection that empties the gap.\nGive a firm two routes sharing an arranger and show the auditor refusing them disjointness credit.\nEnter the route book into the auditor, reproduce the tolerated-failure count of one, and find the cheapest addition that raises it to two.\n\n\n📓 Notebook · 📊 Workbook · 🎞 Slides (.pptx) · Open the Laboratory →\n\nch13 · 8/8 PASS",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part IV — Formation, Degeneration, Crisis",
+      "Chapter 13 · Crisis"
+    ]
+  },
+  {
+    "objectID": "chapters/ch11.html",
+    "href": "chapters/ch11.html",
+    "title": "Chapter 11 — Capital Formation",
+    "section": "",
+    "text": "K→𝒢→Q→Ξ\nWhere systems come from. Formation is four-dimensional production: building the state, the map, the information position, and the meta-capacity together, from the null system.",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part IV — Formation, Degeneration, Crisis",
+      "Chapter 11 · Capital Formation"
+    ]
+  },
+  {
+    "objectID": "chapters/ch11.html#learning-objectives",
+    "href": "chapters/ch11.html#learning-objectives",
+    "title": "Chapter 11 — Capital Formation",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nLOS 11.2 — Define formation as four-dimensional production and compute formation depth.\nLOS 11.5 — Analyze formation-design complexity: exact search, greedy, and templates.\nLOS 11.7 — Endow the upper layers and reason about the portfolio logic of incubation.",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part IV — Formation, Degeneration, Crisis",
+      "Chapter 11 · Capital Formation"
+    ]
+  },
+  {
+    "objectID": "chapters/ch11.html#the-laboratory-module",
+    "href": "chapters/ch11.html#the-laboratory-module",
+    "title": "Chapter 11 — Capital Formation",
+    "section": "The laboratory module",
+    "text": "The laboratory module\nModule 11 — The Foundry. A program builder, a completion simulator, a design optimizer, and a token bench.\nThe founding ledger (Appendix B.2). Formation to [Securitized] from the null system, in two contrasting jurisdictions:\n\n\n\n\n\n\n\n\n\nJurisdiction\nFormation depth\nQueue time\nDiscretionary approvals\n\n\n\n\nA (laminar menu)\n30\nshort\n0\n\n\nB (tangled menu)\n90\n34\n2\n\n\n\nJurisdiction A’s laminar menu makes formation exactly solvable and cheap. Jurisdiction B’s tangled menu carries a greedy approximation gap — greedy pays 1.4× the exact optimum — that Chapter 14’s laminarization reform would hand back to the unadvised founder. The gauged founding value is 45, the number Chapter 12’s degeneration example later watches disappear.\n\nGuided experiments\n\nFound the same fund in both jurisdictions, report the formation profiles, and split each time layer into construction and queue clocks.\nFind an instance where greedy pays 1.4× the exact optimum, then make it laminar and close the gap.\nExecute a three-operation cycle atomically, then move one gate off-chain and watch deadlock return.\n\n\n📓 Notebook · 📊 Workbook · 🎞 Slides (.pptx) · Open the Laboratory →\n\nch11 · 8/8 PASS",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part IV — Formation, Degeneration, Crisis",
+      "Chapter 11 · Capital Formation"
+    ]
+  },
+  {
+    "objectID": "chapters/ch09.html",
+    "href": "chapters/ch09.html",
+    "title": "Chapter 9 — Architecture Value and Separation",
+    "section": "",
+    "text": "K→𝒢→Q→Ξ\nThe book’s flagship theorem: value separates into what the state is worth, what the existing pathways are worth, and what the capacity to make pathways is worth. Architecture value is compound-option value on an unrolled architecture — exactly — but the unrolling is exponentially expensive.",
+    "crumbs": [
+      "Open the Laboratory →",
       "Part III — Valuation",
-      "Chapter 10 — Information, Discovery, and the Value of Awareness"
+      "Chapter 9 · Architecture Value & Separation"
     ]
   },
   {
-    "objectID": "chapters/ch08.html",
-    "href": "chapters/ch08.html",
-    "title": "Chapter 8 — Valuation on a Fixed Architecture",
-    "section": "",
-    "text": "K→𝒢→Q→Ξ\n\nPricing a system on a fixed map: the quasi-variational system, the gated listing problem, gate pressure, and the staging premium. Free boundary \\(\\beta=\\sqrt{3}\\), listing threshold \\(k^*\\approx 94.6\\).\n\n\n\n\n\n\nNote\n\n\n\nThis chapter’s companion module — notebook, workbook, slides, and live laboratory — is in preparation. Parts I and II are fully live; Parts III–V follow.",
+    "objectID": "chapters/ch09.html#learning-objectives",
+    "href": "chapters/ch09.html#learning-objectives",
+    "title": "Chapter 9 — Architecture Value and Separation",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nLOS 9.2 — Recompute Chapter 1’s premium as a compound option on the unrolled architecture.\nLOS 9.3 — Prove the exponential lower bound on value-faithful unrollings: \\(n\\) latent pathways force \\(2^n\\) meta-states (Lemma 9.3).\nLOS 9.4 — Define aware value and the unawareness premium.",
     "crumbs": [
-      "Home",
+      "Open the Laboratory →",
       "Part III — Valuation",
-      "Chapter 8 — Valuation on a Fixed Architecture"
+      "Chapter 9 · Architecture Value & Separation"
     ]
   },
   {
-    "objectID": "chapters/ch06.html",
-    "href": "chapters/ch06.html",
-    "title": "Chapter 6 — The Algebra of Transformations",
-    "section": "",
-    "text": "K→𝒢→Q→Ξ\nOrder matters. Composing programs shrinks domains and, in general, does not commute: the same two operations in different orders can land on different states — or one order can be infeasible where the other completes. This is the algebra behind sequencing, deadlock, and the value of bundling.",
-    "crumbs": [
-      "Home",
-      "Part II — Transformation",
-      "Chapter 6 — The Algebra of Transformations"
-    ]
-  },
-  {
-    "objectID": "chapters/ch06.html#learning-objectives",
-    "href": "chapters/ch06.html#learning-objectives",
-    "title": "Chapter 6 — The Algebra of Transformations",
-    "section": "Learning objectives",
-    "text": "Learning objectives\n\nLOS 6.1–6.2 — Characterize when two transformations commute; construct failures in both domain and value.\nLOS 6.3 — Define hysteresis for a transformation–reversal pair and decompose it exactly.\nLOS 6.5 — State the Sequencing Theorem and identify feasible orders versus stranded ones.",
-    "crumbs": [
-      "Home",
-      "Part II — Transformation",
-      "Chapter 6 — The Algebra of Transformations"
-    ]
-  },
-  {
-    "objectID": "chapters/ch06.html#the-laboratory-module",
-    "href": "chapters/ch06.html#the-laboratory-module",
-    "title": "Chapter 6 — The Algebra of Transformations",
+    "objectID": "chapters/ch09.html#the-laboratory-module",
+    "href": "chapters/ch09.html#the-laboratory-module",
+    "title": "Chapter 9 — Architecture Value and Separation",
     "section": "The laboratory module",
-    "text": "The laboratory module\nModule 6 — The Program Composer. Operations as draggable tiles: a composer (execution domain shrinking), a commutator checker, a hysteresis meter, and a bundle builder.\nThe worked failure (Example 6.4), on a two-attribute state \\((k_1, k_2)\\) = (liquidity, receivables), with \\(L\\) = list (gate \\(k_1 \\ge 6\\), effect \\(k_1 \\mapsto k_1 - 4\\)) and \\(S\\) = securitize (gate \\(k_2 \\ge 5\\), cash \\(+3\\) private / \\(+5\\) listed):\n\nValue asymmetry at \\((7,8)\\): \\(L\\)-then-\\(S \\to (8,3)\\); \\(S\\)-then-\\(L \\to (6,3)\\). The rated-issuer listing premium is earned in one order, forfeited in the other.\nDomain asymmetry at \\((5,8)\\): \\(L\\) is gated out (\\(5 &lt; 6\\)), so \\(L\\)-first fails; \\(S\\)-first opens \\(L\\)’s gate and completes at \\((4,3)\\).\n\nOne pair of ordinary operations, both failures, all arithmetic.\n\nGuided experiments\n\nFind all feasible orders of a four-operation plan and the two that strand.\nReproduce both failures of Example 6.4.\nProduce a negative structural residue and explain it in one sentence.\nDeadlock the financing cycle and close it with the bundle.\n\n\n📓 Notebook · 📊 Workbook · 🎞 Slides · Open the Laboratory →\n\nch06 · 8/8 PASS",
+    "text": "The laboratory module\nModule 9 — The Separation Bench. An unroller, a compression meter, an awareness bench, and a calculus bench.\nThe miniature’s premium unrolled. Chapter 1’s architecture premium \\(\\Pi = 5.5\\) is exactly the compound-option value on the unrolled product graph, dying at \\(\\kappa^* = 7.5\\). The unrolled architecture has a vertex set that cannot be smaller than the meta-state lattice: \\(n\\) independent latent pathways generate \\(2^n\\) meta-states.\n\n\n\npathways \\(n\\)\nmeta-states \\(2^n\\)\n\n\n\n\n1\n2\n\n\n2\n4\n\n\n3\n8\n\n\n4\n16\n\n\n\nThis is the combinatorial heart of the Separation Theorem’s counting argument — and why \\(\\Xi\\) is, at minimum, an exponentially compressed object.\n\nGuided experiments\n\nReproduce the miniature’s 5.5 on the unroller, then break it by raising \\(\\kappa\\) past 7.5.\nFind the smallest knife-edge tie that halves the compression meter’s bound.\nConstruct an awareness set under which the enumerable premium is zero and the unawareness premium is the whole premium.\n\n\n📓 Notebook · 📊 Workbook · 🎞 Slides (.pptx) · Open the Laboratory →\n\nch09 · 8/8 PASS",
     "crumbs": [
-      "Home",
-      "Part II — Transformation",
-      "Chapter 6 — The Algebra of Transformations"
-    ]
-  },
-  {
-    "objectID": "chapters/ch06.html#exercises",
-    "href": "chapters/ch06.html#exercises",
-    "title": "Chapter 6 — The Algebra of Transformations",
-    "section": "Exercises",
-    "text": "Exercises\nB · Computations\n\n6.4 Reproduce both commutation failures of Example 6.4 and identify which clause of Proposition 6.5 each breaks. Hint: the value failure breaks the germ-independence clause; the domain failure breaks the gate-preservation clause.\n\nStatements and hints surfaced here; full solutions in the Instructor’s Manual.",
-    "crumbs": [
-      "Home",
-      "Part II — Transformation",
-      "Chapter 6 — The Algebra of Transformations"
-    ]
-  },
-  {
-    "objectID": "chapters/ch04.html",
-    "href": "chapters/ch04.html",
-    "title": "Chapter 4 — Capital Evolution and Transformation",
-    "section": "",
-    "text": "K→𝒢→Q→Ξ\nTwo kinds of change: evolution moves the state along a frozen architecture; transformation rewires the architecture itself. The Separation Theorem guarantees the distinction is well-posed — and the Structural Criterion decides, for any operation, which kind it is, by asking whether it changes the reachable profile.",
-    "crumbs": [
-      "Home",
-      "Part II — Transformation",
-      "Chapter 4 — Capital Evolution and Transformation"
-    ]
-  },
-  {
-    "objectID": "chapters/ch04.html#learning-objectives",
-    "href": "chapters/ch04.html#learning-objectives",
-    "title": "Chapter 4 — Capital Evolution and Transformation",
-    "section": "Learning objectives",
-    "text": "Learning objectives\n\nLOS 4.1 — Distinguish evolution from transformation and state the Separation Theorem.\nLOS 4.3–4.4 — Apply the Structural Transformation Criterion: an operation is structural iff a witness class appears in the reachable profile at some stratum.\nLOS 4.6 — Classify the standard operations (dividend, listing, securitization, amendment) as structural or non-structural.",
-    "crumbs": [
-      "Home",
-      "Part II — Transformation",
-      "Chapter 4 — Capital Evolution and Transformation"
-    ]
-  },
-  {
-    "objectID": "chapters/ch04.html#the-laboratory-module",
-    "href": "chapters/ch04.html#the-laboratory-module",
-    "title": "Chapter 4 — Capital Evolution and Transformation",
-    "section": "The laboratory module",
-    "text": "The laboratory module\nModule 4 — Evolution versus Transformation. A two-class world ([Private], [Listed], with a mintable [Securitized]) with an evolution simulator (drift/volatility/jump sliders) and a criterion checker that computes both profiles and displays the witness when the verdict is structural.\nThe three-operation verdict, from System B at \\(t=0\\):\n\n\n\nOperation\nVerdict\nWitness\nStratum\n\n\n\n\ndividend (\\(d=2\\))\nnon-structural\n—\n—\n\n\nmint (\\(\\kappa=2\\))\nstructural\n[Securitized]\n\\((1,1)\\)\n\n\namendment (gate \\(100 \\to 50\\))\nstructural\n[Listed]\n\\((1,1)\\)\n\n\n\nThe amendment is the subtle case: its witness sits at \\((1,1)\\) but not at \\((1,\\tfrac12)\\) — both profiles already contain [Listed] on the up branch. What the amendment bought is how surely, not whether — exactly how a credit officer prices it.\n\nGuided experiments\n\nReproduce the dividend/shelf pair and record the shelf’s witness.\nRun first-time versus repeat securitization and compare the verdicts.\nFlip the listing verdict by toggling the index-inclusion rewiring; record which witness appears.\nConstruct an island-gate amendment and verify the non-structural verdict.\n\n\n📓 Notebook · 📊 Workbook · 🎞 Slides · Open the Laboratory →\n\nch04 · 8/8 PASS",
-    "crumbs": [
-      "Home",
-      "Part II — Transformation",
-      "Chapter 4 — Capital Evolution and Transformation"
-    ]
-  },
-  {
-    "objectID": "chapters/ch04.html#exercises",
-    "href": "chapters/ch04.html#exercises",
-    "title": "Chapter 4 — Capital Evolution and Transformation",
-    "section": "Exercises",
-    "text": "Exercises\nA · Concept checks\n\n4.1 For each of dividend, listing, first securitization, and covenant amendment, state whether it is evolution or transformation and name the coordinate it moves.\n\nB · Computations\n\n4.7 Rerun the three-operation example at a different listing threshold and report which witnesses survive. Hint: the witness’s stratum tag \\((h,\\varepsilon)\\) tells you “how surely” the class becomes reachable.\n\nStatements and hints surfaced here; full solutions in the Instructor’s Manual.",
-    "crumbs": [
-      "Home",
-      "Part II — Transformation",
-      "Chapter 4 — Capital Evolution and Transformation"
-    ]
-  },
-  {
-    "objectID": "chapters/ch02.html",
-    "href": "chapters/ch02.html",
-    "title": "Chapter 2 — Theories of Capital",
-    "section": "",
-    "text": "K→𝒢→Q→Ξ\nAn intellectual history and collision map: four traditions of capital theory, their formal commitments, and the eight requirements R1–R8 an adequate theory must meet. The chapter’s computational heart is the reswitching calculation — the Cambridge controversy’s proof that no scalar quantity of capital orders production techniques independently of prices.",
-    "crumbs": [
-      "Home",
-      "Part I — The Problem of Capital",
-      "Chapter 2 — Theories of Capital"
-    ]
-  },
-  {
-    "objectID": "chapters/ch02.html#learning-objectives",
-    "href": "chapters/ch02.html#learning-objectives",
-    "title": "Chapter 2 — Theories of Capital",
-    "section": "Learning objectives",
-    "text": "Learning objectives\n\nLOS 2.1 — Map the four traditions (classical, Austrian, neoclassical aggregate, Cambridge) onto their formal commitments, reach, and residual.\nLOS 2.2 — Explain reswitching, reproduce the two-technique calculation, and derive its consequence for scalar capital.\nLOS 2.6 — State the eight requirements R1–R8 and trace each to the tradition whose failure motivates it.",
-    "crumbs": [
-      "Home",
-      "Part I — The Problem of Capital",
-      "Chapter 2 — Theories of Capital"
-    ]
-  },
-  {
-    "objectID": "chapters/ch02.html#the-laboratory-module",
-    "href": "chapters/ch02.html#the-laboratory-module",
-    "title": "Chapter 2 — Theories of Capital",
-    "section": "The laboratory module",
-    "text": "The laboratory module\nModule 2 — The Aggregation Problem. Two instruments: a reswitching explorer (sliders for the dated-labor inputs, live plot of \\(c_A(r)\\) and \\(c_B(r)\\) with crossings marked) and a requirements navigator (the collision map rendered interactively).\nThe book’s reswitching example. One unit of output at date 0, two techniques, wage 1, with \\(x = 1+r\\):\n\\[c_A(r) = 7x^2, \\qquad c_B(r) = 2x^3 + 6x.\\]\nThey exchange places where \\(c_A = c_B\\); dividing by \\(x\\), \\(\\;2x^2 - 7x + 6 = 0 \\Rightarrow x \\in \\{\\tfrac{3}{2}, 2\\}\\), so the switches occur at \\(r = 50\\%\\) and \\(r = 100\\%\\).\n\n\n\n\\(r\\)\n\\(c_A\\)\n\\(c_B\\)\ncost-minimizing\n\n\n\n\n20%\n10.08\n10.656\nA\n\n\n75%\n21.4375\n21.219\nB\n\n\n150%\n43.75\n46.25\nA\n\n\n\nThe choice of technique is not monotone in the interest rate — A wins low, B wins between the switch points, A returns high.\n\nGuided experiments\n\nReproduce the switch points at \\(r = 0.5\\) and \\(r = 1.0\\) from the default inputs.\nFind a no-reswitching configuration and state, in one sentence, what property of the cost polynomials changed.\nRequirements navigator — for two requirements of your choice, follow the chain → necessity via → formalized in and record one sentence per link.\n\n\n📓 Notebook · 📊 Workbook · 🎞 Slides · Open the Laboratory →\n\nch02 · 8/8 PASS",
-    "crumbs": [
-      "Home",
-      "Part I — The Problem of Capital",
-      "Chapter 2 — Theories of Capital"
-    ]
-  },
-  {
-    "objectID": "chapters/ch02.html#exercises",
-    "href": "chapters/ch02.html#exercises",
-    "title": "Chapter 2 — Theories of Capital",
-    "section": "Exercises",
-    "text": "Exercises\nA · Concept checks\n\n2.1 For each tradition, state its one-sentence commitment and the requirement its failure motivates. Hint: the collision map’s rows are the requirements; the columns are the traditions.\n\nB · Computations\n\n2.6 Prove reswitching in three lines from \\((2.2)\\): show \\(c_B - c_A\\) has two sign changes on \\(r &gt; 0\\). Hint: the switch equation \\(2x^2 - 7x + 6 = 0\\) factors as \\(2(x - \\tfrac32)(x-2)\\).\n\nStatements and hints surfaced here; full solutions in the Instructor’s Manual.",
-    "crumbs": [
-      "Home",
-      "Part I — The Problem of Capital",
-      "Chapter 2 — Theories of Capital"
-    ]
-  },
-  {
-    "objectID": "chapters/ch01.html",
-    "href": "chapters/ch01.html",
-    "title": "Chapter 1 — The Problem of Capital",
-    "section": "",
-    "text": "K→𝒢→Q→Ξ\nChapter 1 builds the smallest model in which the book’s central phenomenon can occur: two capital systems that agree in every respect a scalar can read — state, cash flows, information, even the transformations each can currently execute — and that nevertheless differ in value. The difference is the fourth coordinate: the capacity to alter the menu itself.",
-    "crumbs": [
-      "Home",
-      "Part I — The Problem of Capital",
-      "Chapter 1 — The Problem of Capital"
-    ]
-  },
-  {
-    "objectID": "chapters/ch01.html#learning-objectives",
-    "href": "chapters/ch01.html#learning-objectives",
-    "title": "Chapter 1 — The Problem of Capital",
-    "section": "Learning objectives",
-    "text": "Learning objectives\nBy the end of this chapter you should be able to:\n\nLOS 1.1 — State the four transactions that embarrass scalar measures of capital, and name for each what the scalar reads versus what actually moved.\nLOS 1.2 — Distinguish resource, claim, value, wealth, and capital as working definitions, and explain why the theory cannot treat them as interchangeable.\nLOS 1.3 — Compute the three-layer backward-induction decomposition of the miniature system: state value, path value, and architecture premium.\nLOS 1.4 — Explain, via the miniature, what a scalar reading of a capital system cannot see, and why System A and System B tie on every scalar yet differ in value.\nLOS 1.5 — Derive the central proposition informally: value separates into what the state is worth, what existing pathways are worth, and what the capacity to make pathways is worth.",
-    "crumbs": [
-      "Home",
-      "Part I — The Problem of Capital",
-      "Chapter 1 — The Problem of Capital"
-    ]
-  },
-  {
-    "objectID": "chapters/ch01.html#the-laboratory-module",
-    "href": "chapters/ch01.html#the-laboratory-module",
-    "title": "Chapter 1 — The Problem of Capital",
-    "section": "The laboratory module",
-    "text": "The laboratory module\nModule 1 — The Miniature Capital System. The module implements Example 1.7 with sliders for the operating payoffs, the listing cost, the securitization cost, the minting cost \\(\\kappa\\), and the probability \\(q\\), and displays the decomposition of Proposition 1.9 as a waterfall: \\(V_{\\text{state}}\\), the path increment, the architecture premium.\nThe book’s numbers, which the module and every companion artifact reproduce exactly:\n\n\n\n\n\n\n\n\nQuantity\nValue\nMeaning\n\n\n\n\n\\(V_{\\text{state}}\\)\n90\nthe current state, operated as it stands\n\n\npath increment\n10\nthe right to traverse the existing listing pathway on good news\n\n\narchitecture premium\n5.5\nthe value of the capacity to mint the securitization pathway\n\n\n\\(V_B\\)\n105.5\nSystem B’s full value (System A = 100)\n\n\n\\(\\kappa^{*}\\)\n7.5\nminting cost at which the premium vanishes\n\n\njoint premium\n6.5\ntwo pathways add: \\(6.5 = 5.5 + 1\\)\n\n\n\n\nGuided experiments\n\nReproduce the waterfall — recover \\(90 + 10 + 5.5 = 105.5\\) from the default parameters.\nRaise \\(\\kappa\\) until the premium dies — verify \\(\\kappa^{*} = 7.5\\) against Proposition 1.9 and explain the number in one sentence.\nBoth-states securitization — lower the securitization spread until the minted edge pays in both states; observe what happens to the state-contingency claim of §1.3.3.\nPremium without current-option value — find a parameterization in which listing is never exercised yet the premium survives, demonstrating that architecture value does not require current-option value.\nThe variants bench — mint the second pathway of Example 1.10(iii), verify the premia add to 6.5, then switch on the shared-budget toggle and watch additivity fail (the seed of Exercise 1.13).\n\n\n📓 Notebook · 📊 Workbook · 🎞 Slides · Open the Laboratory →\n\nch01 · 8/8 PASS   every artifact reproduces the book numbers by construction.",
-    "crumbs": [
-      "Home",
-      "Part I — The Problem of Capital",
-      "Chapter 1 — The Problem of Capital"
-    ]
-  },
-  {
-    "objectID": "chapters/ch01.html#exercises",
-    "href": "chapters/ch01.html#exercises",
-    "title": "Chapter 1 — The Problem of Capital",
-    "section": "Exercises",
-    "text": "Exercises\nGrouped as throughout the book: A concept checks, B computations, C proofs and extensions, D counterexamples, E modeling, F laboratory, G research. Full solutions are in the Instructor’s Manual, Chapter 1.\nA · Concept checks\n\n1.1 For a leveraged buyout, a dividend recap, a first-time securitization, a tokenized offering, a covenant amendment, and an appraisal markup, identify which components of the capital system change and which scalar readings move. Hint: only one of the four coordinates need move to change value; find it in each case.\n1.3 Explain in at most five sentences, without formulas, why Systems A and B tie on every reading yet differ in value — using the phrase “currently executable” at least once. Hint: the distinguishing right operates on the menu, and is recorded in no coordinate a scalar reads.\n\nB · Computations\n\n1.4 Recompute the miniature with \\(q = 0.4\\) and listing cost 12; give the full decomposition and reconcile the new premium with Proposition 1.9’s threshold logic. Hint: the premium is the mint’s value over the stripped system — not the listing option’s value. State the exercised set per state before computing.\n1.5 Find (a) the minting cost \\(\\kappa^{*}\\) at which the premium vanishes and (b) the securitization exercise cost \\(c^{*}\\) at which it vanishes with \\(\\kappa=2\\). Hint: \\(\\kappa^{*}=7.5\\) prices the capacity (\\(\\Xi\\)); \\(c^{*}\\) prices the pathway itself (\\(\\mathcal{G}\\)) — two different quantities, which is the point.\n1.6 Price System B’s meta-capacity as a Geske compound option and verify the value is 5.5. Hint: the arithmetic is the easy part — the graded paragraph is the concession about what the option analogy does not establish (the unaware / non-enumerable case).\n\nC · Proofs and extensions\n\n1.8 Prove \\(V_{\\text{path}} \\geq V_{\\text{state}}\\), with equality iff listing is exercised in no state; characterize the equality region.\n1.10 Prove for \\(n\\) mintable pathways that if the pathways are exercise-independent, the architecture premium of the set equals the sum of stand-alone premia; identify exactly where each independence clause is used. Hint: this is, ten chapters early, the counting argument behind the Separation Theorem’s \\(2^n\\) meta-states.\n\nStatements and hints are surfaced here; complete solutions live in the Instructor’s Manual.",
-    "crumbs": [
-      "Home",
-      "Part I — The Problem of Capital",
-      "Chapter 1 — The Problem of Capital"
-    ]
-  },
-  {
-    "objectID": "chapters/ch01.html#notes",
-    "href": "chapters/ch01.html#notes",
-    "title": "Chapter 1 — The Problem of Capital",
-    "section": "Notes",
-    "text": "Notes\nThis chapter is the toy every later chapter’s machinery must reproduce. Table 1.5 in the text tracks what each chapter does to it; the same miniature returns in Chapter 8 (priced under stochastic discounting), Chapter 9 (the Separation Theorem in general), and Chapter 10 (where the premium exceeds any enumeration).",
-    "crumbs": [
-      "Home",
-      "Part I — The Problem of Capital",
-      "Chapter 1 — The Problem of Capital"
-    ]
-  },
-  {
-    "objectID": "chapters/ch03.html",
-    "href": "chapters/ch03.html",
-    "title": "Chapter 3 — The Capital State",
-    "section": "",
-    "text": "K→𝒢→Q→Ξ\nThe chapter that makes the four-coordinate representation forced, not chosen: no scalar functional of a capital system can be simultaneously monotone in the state, sensitive to the architecture, invariant under pure claim repackaging, and consistent under composition. The proof is a tie-chain propagated across an institutional gate.",
-    "crumbs": [
-      "Home",
-      "Part I — The Problem of Capital",
-      "Chapter 3 — The Capital State"
-    ]
-  },
-  {
-    "objectID": "chapters/ch03.html#learning-objectives",
-    "href": "chapters/ch03.html#learning-objectives",
-    "title": "Chapter 3 — The Capital State",
-    "section": "Learning objectives",
-    "text": "Learning objectives\n\nLOS 3.1 — State the capital system as a fibered state and name each coordinate of the quadruple.\nLOS 3.3 — Prove the Scalar Impossibility Theorem, including the tie lemma (3.16) and the ladder lemma (3.17).\nLOS 3.4 — Identify, given a gate configuration, which scalar readings RM1–RM4 are licensed on which cells (Proposition 3.24).",
-    "crumbs": [
-      "Home",
-      "Part I — The Problem of Capital",
-      "Chapter 3 — The Capital State"
-    ]
-  },
-  {
-    "objectID": "chapters/ch03.html#the-laboratory-module",
-    "href": "chapters/ch03.html#the-laboratory-module",
-    "title": "Chapter 3 — The Capital State",
-    "section": "The laboratory module",
-    "text": "The laboratory module\nModule 3 — Representation and Projections. Two instruments on a two-attribute state plane: a tie-chain animator (choose a candidate scalar, seed a tie pair, watch the ladder march across a gate — the contradiction as a visible event) and a license-map explorer (place gates, tile the plane into cells, toggle the RM1–RM4 licenses).\nThe tie-chain, worked. Take the linear scalar \\(\\varphi = 2k_1 + 3k_2\\). A tie pair \\(p \\sim p+(s,-\\delta)\\) requires \\(2s = 3\\delta\\), so \\(s/\\delta = 3/2\\). Starting from \\(p = (1,1)\\) with \\(\\delta = 0.3\\) (hence \\(s = 0.45\\)), the ladder identity\n\\[p + (0, m\\delta) \\;\\sim\\; p + (ms, 0)\\]\nmarches the right endpoint across the gate \\(\\theta = 2\\) on coordinate 1 while the left endpoint stays outside. At \\(m = 3\\) the right endpoint reaches \\(k_1 = 2.35\\) (inside), the left stays at \\(k_1 = 1\\) (outside), and both share \\(\\varphi = 7.7\\) — a genuine tie. Two systems with the same measure, different admissible operations: the sufficiency premise fails at its own clause.\n\nGuided experiments\n\nRun the animation for all three scalar families (linear, Cobb–Douglas, hand-drawn spline); record where each level set meets the gate.\nState why no monotone re-drawing of the level sets can avoid the crossing.\nLicense-map explorer — build a two-gate configuration, identify the cell a firm sits in, and state which scalar readings are licensed and which threshold event expires them.\n\n\n📓 Notebook · 📊 Workbook · 🎞 Slides · Open the Laboratory →\n\nch03 · 8/8 PASS",
-    "crumbs": [
-      "Home",
-      "Part I — The Problem of Capital",
-      "Chapter 3 — The Capital State"
-    ]
-  },
-  {
-    "objectID": "chapters/ch03.html#exercises",
-    "href": "chapters/ch03.html#exercises",
-    "title": "Chapter 3 — The Capital State",
-    "section": "Exercises",
-    "text": "Exercises\nA · Concept checks\n\n3.1 Name the four coordinates of the quadruple and give, for each, one capital event that moves it and nothing else.\n\nB · Computations\n\n3.7 Run both acts of the worked example: (a) show \\(\\varphi = k_1^2 k_2\\) fails sufficiency with a tie pair; (b) for \\(\\varphi = 2k_1 + 3k_2\\), derive the tie ratio \\(3/2\\) and tabulate the ladder to a gate at \\(\\theta = 2\\). Hint: the multiplicative form’s images diverge under enrichment; the linear form’s don’t — but the linear form’s ladder still crosses the gate.\n\nStatements and hints surfaced here; full solutions in the Instructor’s Manual.",
-    "crumbs": [
-      "Home",
-      "Part I — The Problem of Capital",
-      "Chapter 3 — The Capital State"
-    ]
-  },
-  {
-    "objectID": "chapters/ch05.html",
-    "href": "chapters/ch05.html",
-    "title": "Chapter 5 — The Transformation Network",
-    "section": "",
-    "text": "K→𝒢→Q→Ξ\nThe map is the asset. This chapter founds the signature network — a mid-market firm’s capital-state classes and the admissible transformations between them — and asks what a position can reach. Reachability turns out to be a lattice of fixed points, and the interval between its extremes is a measurable economic object.",
-    "crumbs": [
-      "Home",
-      "Part II — Transformation",
-      "Chapter 5 — The Transformation Network"
-    ]
-  },
-  {
-    "objectID": "chapters/ch05.html#learning-objectives",
-    "href": "chapters/ch05.html#learning-objectives",
-    "title": "Chapter 5 — The Transformation Network",
-    "section": "Learning objectives",
-    "text": "Learning objectives\n\nLOS 5.2 — Build the transformation network and compute stratified reachability.\nLOS 5.5–5.6 — Classify positions by the Type I/II/III taxonomy and compute transformation depth.\nLOS 5.8 — Run the two Kleene iterations for the viable-reachability fixed point and read the gap.",
-    "crumbs": [
-      "Home",
-      "Part II — Transformation",
-      "Chapter 5 — The Transformation Network"
-    ]
-  },
-  {
-    "objectID": "chapters/ch05.html#the-laboratory-module",
-    "href": "chapters/ch05.html#the-laboratory-module",
-    "title": "Chapter 5 — The Transformation Network",
-    "section": "The laboratory module",
-    "text": "The laboratory module\nModule 5 — The Network Explorer. Instruments on the (editable) signature network: a strata explorer, a fixed-point stepper (Kleene iterations from bottom and top), a type classifier, and a matrix differ for depth.\nThe six classes are [Private], [Sponsor-owned], [Listed], [Securitized], [JV], [Wound-down]. From [Private] at the ledger parameters (\\(\\ell=3\\), \\(\\lambda=\\tfrac12\\)):\n\n\n\n\n\n\n\n\nStratum\nQuestion\nReaches\n\n\n\n\n\\(\\mathfrak{R}_M\\)\nengineer: any route?\nall six\n\n\n\\(\\mathfrak{R}_L\\)\nlawyer: gates satisfiable?\nall but [JV]\n\n\n\\(\\mathfrak{R}_V^+\\)\ngrowth banker: value-consistent financing?\nall but [JV]\n\n\n\\(\\mathfrak{R}_F^-\\)\ncredit banker: grounded financing?\nall but [JV], [Securitized]\n\n\n\nThe viability gap \\(\\mathfrak{R}_V^+ \\setminus \\mathfrak{R}_F^- = \\{[\\text{Securitized}]\\}\\): the securitization step (cost 13) is affordable when the lender pledges the program-inclusive value (capacity \\(3 + \\tfrac12\\cdot 22 = 14\\)) but not the standalone value (capacity \\(3 + \\tfrac12\\cdot 18 = 12\\)). A doctrine shock removes the gap class with no change to any edge, gate, or law — the germ of Chapter 13’s crisis mechanics.\n\nGuided experiments\n\nReproduce the strata table on the signature network.\nFind the smallest \\(\\lambda\\) at which [Securitized] enters the least fixed point, and the smallest at which it enters the greatest; interpret the interval.\nBuild a two-class bootstrap with a gap, then destroy it by switching the pledging rule.\nProduce one Type II and one Type III edit and record the condensations.\n\n\n📓 Notebook · 📊 Workbook · 🎞 Slides · Open the Laboratory →\n\nch05 · 8/8 PASS",
-    "crumbs": [
-      "Home",
-      "Part II — Transformation",
-      "Chapter 5 — The Transformation Network"
-    ]
-  },
-  {
-    "objectID": "chapters/ch05.html#exercises",
-    "href": "chapters/ch05.html#exercises",
-    "title": "Chapter 5 — The Transformation Network",
-    "section": "Exercises",
-    "text": "Exercises\nB · Computations\n\n5.7 Run both Kleene iterations on the signature network and identify the gap. Hint: the gap is the set of classes reachable optimistically but not grounded — subtract the two fixed points.\n\nStatements and hints surfaced here; full solutions in the Instructor’s Manual.",
-    "crumbs": [
-      "Home",
-      "Part II — Transformation",
-      "Chapter 5 — The Transformation Network"
+      "Open the Laboratory →",
+      "Part III — Valuation",
+      "Chapter 9 · Architecture Value & Separation"
     ]
   },
   {
@@ -492,9 +277,9 @@
     "section": "",
     "text": "K→𝒢→Q→Ξ\nDistance before price. Equip the network with a cost gauge and the transformation cost becomes a directed quasi-metric — asymmetric, because ownership is a ratchet. Valuation on a frozen map is then a geometry problem, solved by a network Hopf–Lax theorem.",
     "crumbs": [
-      "Home",
+      "Open the Laboratory →",
       "Part II — Transformation",
-      "Chapter 7 — The Geometry of Transformation"
+      "Chapter 7 · The Geometry of Transformation"
     ]
   },
   {
@@ -504,9 +289,9 @@
     "section": "Learning objectives",
     "text": "Learning objectives\n\nLOS 7.1 — Define cost gauges and the transformation quasi-metric; compute distance matrices at a stratum and gauge.\nLOS 7.4 — State and prove the network Hopf–Lax theorem and use it to compute frozen-architecture value.\nLOS 7.5 — Read liquidity as local geometry.",
     "crumbs": [
-      "Home",
+      "Open the Laboratory →",
       "Part II — Transformation",
-      "Chapter 7 — The Geometry of Transformation"
+      "Chapter 7 · The Geometry of Transformation"
     ]
   },
   {
@@ -514,11 +299,11 @@
     "href": "chapters/ch07.html#the-laboratory-module",
     "title": "Chapter 7 — The Geometry of Transformation",
     "section": "The laboratory module",
-    "text": "The laboratory module\nModule 7 — The Geometer. Instruments on the signature network: a radial distance map, forward/backward distance matrices, a Hopf–Lax intercept race, and a spectrum-and-pruning bench.\nThe directed distances from [Private] at the default gauge (money weight 1, time weight 1):\n\n\n\nTo\nGeodesic\n\\(d_T\\)\n\n\n\n\n[Sponsor-owned]\nsponsor sale\n2\n\n\n[Wound-down]\nwind-down\n5\n\n\n[Securitized]\nmint, exercise\n14\n\n\n[Listed]\nsale, sponsor IPO\n18\n\n\n[JV]\n(partner gate)\n\\(\\infty\\)\n\n\n\nTwo readings. The ratchet: [Private] reaches [Sponsor-owned] at 2, but [Sponsor-owned] reaches [Private] only at 25 — the geometry prices the ratchet’s teeth. The detour: [Listed] at 18 is not a ticket but an itinerary — the direct gate is frozen shut, so the geodesic runs \\(2 + 16\\) through sponsor ownership. The accessibility spectrum from [Private] is \\(\\{0, 2, 5, 14, 18\\}\\); a covenant forbidding the mint drops the 14 entry.\n\nGuided experiments\n\nFind gauge weights under which the listing route overtakes the sponsor route in the intercept race.\nMeasure the [Private]⇄[Sponsor-owned] round trip at three gauges and decompose each.\nConstruct a gate change that moves [Listed] from distance 18 to 12 and record the effect on program value.\nExhibit the depth/distance divergence: two targets ordered oppositely by \\(D_s\\) and by \\(d_T\\).\n\n\n📓 Notebook · 📊 Workbook · 🎞 Slides · Open the Laboratory →\n\nch07 · 8/8 PASS",
+    "text": "The laboratory module\nModule 7 — The Geometer. Instruments on the signature network: a radial distance map, forward/backward distance matrices, a Hopf–Lax intercept race, and a spectrum-and-pruning bench.\nThe directed distances from [Private] at the default gauge (money weight 1, time weight 1):\n\n\n\nTo\nGeodesic\n\\(d_T\\)\n\n\n\n\n[Sponsor-owned]\nsponsor sale\n2\n\n\n[Wound-down]\nwind-down\n5\n\n\n[Securitized]\nmint, exercise\n14\n\n\n[Listed]\nsale, sponsor IPO\n18\n\n\n[JV]\n(partner gate)\n\\(\\infty\\)\n\n\n\nTwo readings. The ratchet: [Private] reaches [Sponsor-owned] at 2, but [Sponsor-owned] reaches [Private] only at 25 — the geometry prices the ratchet’s teeth. The detour: [Listed] at 18 is not a ticket but an itinerary — the direct gate is frozen shut, so the geodesic runs \\(2 + 16\\) through sponsor ownership. The accessibility spectrum from [Private] is \\(\\{0, 2, 5, 14, 18\\}\\); a covenant forbidding the mint drops the 14 entry.\n\nGuided experiments\n\nFind gauge weights under which the listing route overtakes the sponsor route in the intercept race.\nMeasure the [Private]⇄[Sponsor-owned] round trip at three gauges and decompose each.\nConstruct a gate change that moves [Listed] from distance 18 to 12 and record the effect on program value.\nExhibit the depth/distance divergence: two targets ordered oppositely by \\(D_s\\) and by \\(d_T\\).\n\n\n📓 Notebook · 📊 Workbook · 🎞 Slides (.pptx) · Open the Laboratory →\n\nch07 · 8/8 PASS",
     "crumbs": [
-      "Home",
+      "Open the Laboratory →",
       "Part II — Transformation",
-      "Chapter 7 — The Geometry of Transformation"
+      "Chapter 7 · The Geometry of Transformation"
     ]
   },
   {
@@ -528,183 +313,549 @@
     "section": "Exercises",
     "text": "Exercises\nB · Computations\n\n7.5 Price a covenant that prunes the securitization route both in feasibility and in value. Hint: feasibility loss is certain (a class drops from the spectrum); value loss is state-contingent (zero if the pruned route is off the active geodesic).\n\nStatements and hints surfaced here; full solutions in the Instructor’s Manual.",
     "crumbs": [
-      "Home",
+      "Open the Laboratory →",
       "Part II — Transformation",
-      "Chapter 7 — The Geometry of Transformation"
+      "Chapter 7 · The Geometry of Transformation"
     ]
   },
   {
-    "objectID": "chapters/ch09.html",
-    "href": "chapters/ch09.html",
-    "title": "Chapter 9 — Architecture Value and Separation",
+    "objectID": "chapters/ch05.html",
+    "href": "chapters/ch05.html",
+    "title": "Chapter 5 — The Transformation Network",
     "section": "",
-    "text": "K→𝒢→Q→Ξ\n\nThe book’s flagship: value separates into what the state, the pathways, and the capacity to make pathways are each worth. The \\(2^n\\) meta-state counting argument; the miniature’s premium 5.5 broken at \\(\\kappa^*=7.5\\).\n\n\n\n\n\n\nNote\n\n\n\nThis chapter’s companion module — notebook, workbook, slides, and live laboratory — is in preparation. Parts I and II are fully live; Parts III–V follow.",
+    "text": "K→𝒢→Q→Ξ\nThe map is the asset. This chapter founds the signature network — a mid-market firm’s capital-state classes and the admissible transformations between them — and asks what a position can reach. Reachability turns out to be a lattice of fixed points, and the interval between its extremes is a measurable economic object.",
     "crumbs": [
-      "Home",
+      "Open the Laboratory →",
+      "Part II — Transformation",
+      "Chapter 5 · The Transformation Network"
+    ]
+  },
+  {
+    "objectID": "chapters/ch05.html#learning-objectives",
+    "href": "chapters/ch05.html#learning-objectives",
+    "title": "Chapter 5 — The Transformation Network",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nLOS 5.2 — Build the transformation network and compute stratified reachability.\nLOS 5.5–5.6 — Classify positions by the Type I/II/III taxonomy and compute transformation depth.\nLOS 5.8 — Run the two Kleene iterations for the viable-reachability fixed point and read the gap.",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part II — Transformation",
+      "Chapter 5 · The Transformation Network"
+    ]
+  },
+  {
+    "objectID": "chapters/ch05.html#the-laboratory-module",
+    "href": "chapters/ch05.html#the-laboratory-module",
+    "title": "Chapter 5 — The Transformation Network",
+    "section": "The laboratory module",
+    "text": "The laboratory module\nModule 5 — The Network Explorer. Instruments on the (editable) signature network: a strata explorer, a fixed-point stepper (Kleene iterations from bottom and top), a type classifier, and a matrix differ for depth.\nThe six classes are [Private], [Sponsor-owned], [Listed], [Securitized], [JV], [Wound-down]. From [Private] at the ledger parameters (\\(\\ell=3\\), \\(\\lambda=\\tfrac12\\)):\n\n\n\n\n\n\n\n\nStratum\nQuestion\nReaches\n\n\n\n\n\\(\\mathfrak{R}_M\\)\nengineer: any route?\nall six\n\n\n\\(\\mathfrak{R}_L\\)\nlawyer: gates satisfiable?\nall but [JV]\n\n\n\\(\\mathfrak{R}_V^+\\)\ngrowth banker: value-consistent financing?\nall but [JV]\n\n\n\\(\\mathfrak{R}_F^-\\)\ncredit banker: grounded financing?\nall but [JV], [Securitized]\n\n\n\nThe viability gap \\(\\mathfrak{R}_V^+ \\setminus \\mathfrak{R}_F^- = \\{[\\text{Securitized}]\\}\\): the securitization step (cost 13) is affordable when the lender pledges the program-inclusive value (capacity \\(3 + \\tfrac12\\cdot 22 = 14\\)) but not the standalone value (capacity \\(3 + \\tfrac12\\cdot 18 = 12\\)). A doctrine shock removes the gap class with no change to any edge, gate, or law — the germ of Chapter 13’s crisis mechanics.\n\nGuided experiments\n\nReproduce the strata table on the signature network.\nFind the smallest \\(\\lambda\\) at which [Securitized] enters the least fixed point, and the smallest at which it enters the greatest; interpret the interval.\nBuild a two-class bootstrap with a gap, then destroy it by switching the pledging rule.\nProduce one Type II and one Type III edit and record the condensations.\n\n\n📓 Notebook · 📊 Workbook · 🎞 Slides (.pptx) · Open the Laboratory →\n\nch05 · 8/8 PASS",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part II — Transformation",
+      "Chapter 5 · The Transformation Network"
+    ]
+  },
+  {
+    "objectID": "chapters/ch05.html#exercises",
+    "href": "chapters/ch05.html#exercises",
+    "title": "Chapter 5 — The Transformation Network",
+    "section": "Exercises",
+    "text": "Exercises\nB · Computations\n\n5.7 Run both Kleene iterations on the signature network and identify the gap. Hint: the gap is the set of classes reachable optimistically but not grounded — subtract the two fixed points.\n\nStatements and hints surfaced here; full solutions in the Instructor’s Manual.",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part II — Transformation",
+      "Chapter 5 · The Transformation Network"
+    ]
+  },
+  {
+    "objectID": "chapters/ch03.html",
+    "href": "chapters/ch03.html",
+    "title": "Chapter 3 — The Capital State",
+    "section": "",
+    "text": "K→𝒢→Q→Ξ\nThe chapter that makes the four-coordinate representation forced, not chosen: no scalar functional of a capital system can be simultaneously monotone in the state, sensitive to the architecture, invariant under pure claim repackaging, and consistent under composition. The proof is a tie-chain propagated across an institutional gate.",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part I — The Problem of Capital",
+      "Chapter 3 · The Capital State"
+    ]
+  },
+  {
+    "objectID": "chapters/ch03.html#learning-objectives",
+    "href": "chapters/ch03.html#learning-objectives",
+    "title": "Chapter 3 — The Capital State",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nLOS 3.1 — State the capital system as a fibered state and name each coordinate of the quadruple.\nLOS 3.3 — Prove the Scalar Impossibility Theorem, including the tie lemma (3.16) and the ladder lemma (3.17).\nLOS 3.4 — Identify, given a gate configuration, which scalar readings RM1–RM4 are licensed on which cells (Proposition 3.24).",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part I — The Problem of Capital",
+      "Chapter 3 · The Capital State"
+    ]
+  },
+  {
+    "objectID": "chapters/ch03.html#the-laboratory-module",
+    "href": "chapters/ch03.html#the-laboratory-module",
+    "title": "Chapter 3 — The Capital State",
+    "section": "The laboratory module",
+    "text": "The laboratory module\nModule 3 — Representation and Projections. Two instruments on a two-attribute state plane: a tie-chain animator (choose a candidate scalar, seed a tie pair, watch the ladder march across a gate — the contradiction as a visible event) and a license-map explorer (place gates, tile the plane into cells, toggle the RM1–RM4 licenses).\nThe tie-chain, worked. Take the linear scalar \\(\\varphi = 2k_1 + 3k_2\\). A tie pair \\(p \\sim p+(s,-\\delta)\\) requires \\(2s = 3\\delta\\), so \\(s/\\delta = 3/2\\). Starting from \\(p = (1,1)\\) with \\(\\delta = 0.3\\) (hence \\(s = 0.45\\)), the ladder identity\n\\[p + (0, m\\delta) \\;\\sim\\; p + (ms, 0)\\]\nmarches the right endpoint across the gate \\(\\theta = 2\\) on coordinate 1 while the left endpoint stays outside. At \\(m = 3\\) the right endpoint reaches \\(k_1 = 2.35\\) (inside), the left stays at \\(k_1 = 1\\) (outside), and both share \\(\\varphi = 7.7\\) — a genuine tie. Two systems with the same measure, different admissible operations: the sufficiency premise fails at its own clause.\n\nGuided experiments\n\nRun the animation for all three scalar families (linear, Cobb–Douglas, hand-drawn spline); record where each level set meets the gate.\nState why no monotone re-drawing of the level sets can avoid the crossing.\nLicense-map explorer — build a two-gate configuration, identify the cell a firm sits in, and state which scalar readings are licensed and which threshold event expires them.\n\n\n📓 Notebook · 📊 Workbook · 🎞 Slides (.pptx) · Open the Laboratory →\n\nch03 · 8/8 PASS",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part I — The Problem of Capital",
+      "Chapter 3 · The Capital State"
+    ]
+  },
+  {
+    "objectID": "chapters/ch03.html#exercises",
+    "href": "chapters/ch03.html#exercises",
+    "title": "Chapter 3 — The Capital State",
+    "section": "Exercises",
+    "text": "Exercises\nA · Concept checks\n\n3.1 Name the four coordinates of the quadruple and give, for each, one capital event that moves it and nothing else.\n\nB · Computations\n\n3.7 Run both acts of the worked example: (a) show \\(\\varphi = k_1^2 k_2\\) fails sufficiency with a tie pair; (b) for \\(\\varphi = 2k_1 + 3k_2\\), derive the tie ratio \\(3/2\\) and tabulate the ladder to a gate at \\(\\theta = 2\\). Hint: the multiplicative form’s images diverge under enrichment; the linear form’s don’t — but the linear form’s ladder still crosses the gate.\n\nStatements and hints surfaced here; full solutions in the Instructor’s Manual.",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part I — The Problem of Capital",
+      "Chapter 3 · The Capital State"
+    ]
+  },
+  {
+    "objectID": "chapters/ch01.html",
+    "href": "chapters/ch01.html",
+    "title": "Chapter 1 — The Problem of Capital",
+    "section": "",
+    "text": "K→𝒢→Q→Ξ\nChapter 1 builds the smallest model in which the book’s central phenomenon can occur: two capital systems that agree in every respect a scalar can read — state, cash flows, information, even the transformations each can currently execute — and that nevertheless differ in value. The difference is the fourth coordinate: the capacity to alter the menu itself.",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part I — The Problem of Capital",
+      "Chapter 1 · The Problem of Capital"
+    ]
+  },
+  {
+    "objectID": "chapters/ch01.html#learning-objectives",
+    "href": "chapters/ch01.html#learning-objectives",
+    "title": "Chapter 1 — The Problem of Capital",
+    "section": "Learning objectives",
+    "text": "Learning objectives\nBy the end of this chapter you should be able to:\n\nLOS 1.1 — State the four transactions that embarrass scalar measures of capital, and name for each what the scalar reads versus what actually moved.\nLOS 1.2 — Distinguish resource, claim, value, wealth, and capital as working definitions, and explain why the theory cannot treat them as interchangeable.\nLOS 1.3 — Compute the three-layer backward-induction decomposition of the miniature system: state value, path value, and architecture premium.\nLOS 1.4 — Explain, via the miniature, what a scalar reading of a capital system cannot see, and why System A and System B tie on every scalar yet differ in value.\nLOS 1.5 — Derive the central proposition informally: value separates into what the state is worth, what existing pathways are worth, and what the capacity to make pathways is worth.",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part I — The Problem of Capital",
+      "Chapter 1 · The Problem of Capital"
+    ]
+  },
+  {
+    "objectID": "chapters/ch01.html#the-laboratory-module",
+    "href": "chapters/ch01.html#the-laboratory-module",
+    "title": "Chapter 1 — The Problem of Capital",
+    "section": "The laboratory module",
+    "text": "The laboratory module\nModule 1 — The Miniature Capital System. The module implements Example 1.7 with sliders for the operating payoffs, the listing cost, the securitization cost, the minting cost \\(\\kappa\\), and the probability \\(q\\), and displays the decomposition of Proposition 1.9 as a waterfall: \\(V_{\\text{state}}\\), the path increment, the architecture premium.\nThe book’s numbers, which the module and every companion artifact reproduce exactly:\n\n\n\n\n\n\n\n\nQuantity\nValue\nMeaning\n\n\n\n\n\\(V_{\\text{state}}\\)\n90\nthe current state, operated as it stands\n\n\npath increment\n10\nthe right to traverse the existing listing pathway on good news\n\n\narchitecture premium\n5.5\nthe value of the capacity to mint the securitization pathway\n\n\n\\(V_B\\)\n105.5\nSystem B’s full value (System A = 100)\n\n\n\\(\\kappa^{*}\\)\n7.5\nminting cost at which the premium vanishes\n\n\njoint premium\n6.5\ntwo pathways add: \\(6.5 = 5.5 + 1\\)\n\n\n\n\nGuided experiments\n\nReproduce the waterfall — recover \\(90 + 10 + 5.5 = 105.5\\) from the default parameters.\nRaise \\(\\kappa\\) until the premium dies — verify \\(\\kappa^{*} = 7.5\\) against Proposition 1.9 and explain the number in one sentence.\nBoth-states securitization — lower the securitization spread until the minted edge pays in both states; observe what happens to the state-contingency claim of §1.3.3.\nPremium without current-option value — find a parameterization in which listing is never exercised yet the premium survives, demonstrating that architecture value does not require current-option value.\nThe variants bench — mint the second pathway of Example 1.10(iii), verify the premia add to 6.5, then switch on the shared-budget toggle and watch additivity fail (the seed of Exercise 1.13).\n\n\n📓 Notebook · 📊 Workbook · 🎞 Slides (.pptx) · Open the Laboratory →\n\nch01 · 8/8 PASS   every artifact reproduces the book numbers by construction.",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part I — The Problem of Capital",
+      "Chapter 1 · The Problem of Capital"
+    ]
+  },
+  {
+    "objectID": "chapters/ch01.html#exercises",
+    "href": "chapters/ch01.html#exercises",
+    "title": "Chapter 1 — The Problem of Capital",
+    "section": "Exercises",
+    "text": "Exercises\nGrouped as throughout the book: A concept checks, B computations, C proofs and extensions, D counterexamples, E modeling, F laboratory, G research. Full solutions are in the Instructor’s Manual, Chapter 1.\nA · Concept checks\n\n1.1 For a leveraged buyout, a dividend recap, a first-time securitization, a tokenized offering, a covenant amendment, and an appraisal markup, identify which components of the capital system change and which scalar readings move. Hint: only one of the four coordinates need move to change value; find it in each case.\n1.3 Explain in at most five sentences, without formulas, why Systems A and B tie on every reading yet differ in value — using the phrase “currently executable” at least once. Hint: the distinguishing right operates on the menu, and is recorded in no coordinate a scalar reads.\n\nB · Computations\n\n1.4 Recompute the miniature with \\(q = 0.4\\) and listing cost 12; give the full decomposition and reconcile the new premium with Proposition 1.9’s threshold logic. Hint: the premium is the mint’s value over the stripped system — not the listing option’s value. State the exercised set per state before computing.\n1.5 Find (a) the minting cost \\(\\kappa^{*}\\) at which the premium vanishes and (b) the securitization exercise cost \\(c^{*}\\) at which it vanishes with \\(\\kappa=2\\). Hint: \\(\\kappa^{*}=7.5\\) prices the capacity (\\(\\Xi\\)); \\(c^{*}\\) prices the pathway itself (\\(\\mathcal{G}\\)) — two different quantities, which is the point.\n1.6 Price System B’s meta-capacity as a Geske compound option and verify the value is 5.5. Hint: the arithmetic is the easy part — the graded paragraph is the concession about what the option analogy does not establish (the unaware / non-enumerable case).\n\nC · Proofs and extensions\n\n1.8 Prove \\(V_{\\text{path}} \\geq V_{\\text{state}}\\), with equality iff listing is exercised in no state; characterize the equality region.\n1.10 Prove for \\(n\\) mintable pathways that if the pathways are exercise-independent, the architecture premium of the set equals the sum of stand-alone premia; identify exactly where each independence clause is used. Hint: this is, ten chapters early, the counting argument behind the Separation Theorem’s \\(2^n\\) meta-states.\n\nStatements and hints are surfaced here; complete solutions live in the Instructor’s Manual.",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part I — The Problem of Capital",
+      "Chapter 1 · The Problem of Capital"
+    ]
+  },
+  {
+    "objectID": "chapters/ch01.html#notes",
+    "href": "chapters/ch01.html#notes",
+    "title": "Chapter 1 — The Problem of Capital",
+    "section": "Notes",
+    "text": "Notes\nThis chapter is the toy every later chapter’s machinery must reproduce. Table 1.5 in the text tracks what each chapter does to it; the same miniature returns in Chapter 8 (priced under stochastic discounting), Chapter 9 (the Separation Theorem in general), and Chapter 10 (where the premium exceeds any enumeration).",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part I — The Problem of Capital",
+      "Chapter 1 · The Problem of Capital"
+    ]
+  },
+  {
+    "objectID": "chapters/ch02.html",
+    "href": "chapters/ch02.html",
+    "title": "Chapter 2 — Theories of Capital",
+    "section": "",
+    "text": "K→𝒢→Q→Ξ\nAn intellectual history and collision map: four traditions of capital theory, their formal commitments, and the eight requirements R1–R8 an adequate theory must meet. The chapter’s computational heart is the reswitching calculation — the Cambridge controversy’s proof that no scalar quantity of capital orders production techniques independently of prices.",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part I — The Problem of Capital",
+      "Chapter 2 · Theories of Capital"
+    ]
+  },
+  {
+    "objectID": "chapters/ch02.html#learning-objectives",
+    "href": "chapters/ch02.html#learning-objectives",
+    "title": "Chapter 2 — Theories of Capital",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nLOS 2.1 — Map the four traditions (classical, Austrian, neoclassical aggregate, Cambridge) onto their formal commitments, reach, and residual.\nLOS 2.2 — Explain reswitching, reproduce the two-technique calculation, and derive its consequence for scalar capital.\nLOS 2.6 — State the eight requirements R1–R8 and trace each to the tradition whose failure motivates it.",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part I — The Problem of Capital",
+      "Chapter 2 · Theories of Capital"
+    ]
+  },
+  {
+    "objectID": "chapters/ch02.html#the-laboratory-module",
+    "href": "chapters/ch02.html#the-laboratory-module",
+    "title": "Chapter 2 — Theories of Capital",
+    "section": "The laboratory module",
+    "text": "The laboratory module\nModule 2 — The Aggregation Problem. Two instruments: a reswitching explorer (sliders for the dated-labor inputs, live plot of \\(c_A(r)\\) and \\(c_B(r)\\) with crossings marked) and a requirements navigator (the collision map rendered interactively).\nThe book’s reswitching example. One unit of output at date 0, two techniques, wage 1, with \\(x = 1+r\\):\n\\[c_A(r) = 7x^2, \\qquad c_B(r) = 2x^3 + 6x.\\]\nThey exchange places where \\(c_A = c_B\\); dividing by \\(x\\), \\(\\;2x^2 - 7x + 6 = 0 \\Rightarrow x \\in \\{\\tfrac{3}{2}, 2\\}\\), so the switches occur at \\(r = 50\\%\\) and \\(r = 100\\%\\).\n\n\n\n\\(r\\)\n\\(c_A\\)\n\\(c_B\\)\ncost-minimizing\n\n\n\n\n20%\n10.08\n10.656\nA\n\n\n75%\n21.4375\n21.219\nB\n\n\n150%\n43.75\n46.25\nA\n\n\n\nThe choice of technique is not monotone in the interest rate — A wins low, B wins between the switch points, A returns high.\n\nGuided experiments\n\nReproduce the switch points at \\(r = 0.5\\) and \\(r = 1.0\\) from the default inputs.\nFind a no-reswitching configuration and state, in one sentence, what property of the cost polynomials changed.\nRequirements navigator — for two requirements of your choice, follow the chain → necessity via → formalized in and record one sentence per link.\n\n\n📓 Notebook · 📊 Workbook · 🎞 Slides (.pptx) · Open the Laboratory →\n\nch02 · 8/8 PASS",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part I — The Problem of Capital",
+      "Chapter 2 · Theories of Capital"
+    ]
+  },
+  {
+    "objectID": "chapters/ch02.html#exercises",
+    "href": "chapters/ch02.html#exercises",
+    "title": "Chapter 2 — Theories of Capital",
+    "section": "Exercises",
+    "text": "Exercises\nA · Concept checks\n\n2.1 For each tradition, state its one-sentence commitment and the requirement its failure motivates. Hint: the collision map’s rows are the requirements; the columns are the traditions.\n\nB · Computations\n\n2.6 Prove reswitching in three lines from \\((2.2)\\): show \\(c_B - c_A\\) has two sign changes on \\(r &gt; 0\\). Hint: the switch equation \\(2x^2 - 7x + 6 = 0\\) factors as \\(2(x - \\tfrac32)(x-2)\\).\n\nStatements and hints surfaced here; full solutions in the Instructor’s Manual.",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part I — The Problem of Capital",
+      "Chapter 2 · Theories of Capital"
+    ]
+  },
+  {
+    "objectID": "chapters/ch04.html",
+    "href": "chapters/ch04.html",
+    "title": "Chapter 4 — Capital Evolution and Transformation",
+    "section": "",
+    "text": "K→𝒢→Q→Ξ\nTwo kinds of change: evolution moves the state along a frozen architecture; transformation rewires the architecture itself. The Separation Theorem guarantees the distinction is well-posed — and the Structural Criterion decides, for any operation, which kind it is, by asking whether it changes the reachable profile.",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part II — Transformation",
+      "Chapter 4 · Evolution & Transformation"
+    ]
+  },
+  {
+    "objectID": "chapters/ch04.html#learning-objectives",
+    "href": "chapters/ch04.html#learning-objectives",
+    "title": "Chapter 4 — Capital Evolution and Transformation",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nLOS 4.1 — Distinguish evolution from transformation and state the Separation Theorem.\nLOS 4.3–4.4 — Apply the Structural Transformation Criterion: an operation is structural iff a witness class appears in the reachable profile at some stratum.\nLOS 4.6 — Classify the standard operations (dividend, listing, securitization, amendment) as structural or non-structural.",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part II — Transformation",
+      "Chapter 4 · Evolution & Transformation"
+    ]
+  },
+  {
+    "objectID": "chapters/ch04.html#the-laboratory-module",
+    "href": "chapters/ch04.html#the-laboratory-module",
+    "title": "Chapter 4 — Capital Evolution and Transformation",
+    "section": "The laboratory module",
+    "text": "The laboratory module\nModule 4 — Evolution versus Transformation. A two-class world ([Private], [Listed], with a mintable [Securitized]) with an evolution simulator (drift/volatility/jump sliders) and a criterion checker that computes both profiles and displays the witness when the verdict is structural.\nThe three-operation verdict, from System B at \\(t=0\\):\n\n\n\nOperation\nVerdict\nWitness\nStratum\n\n\n\n\ndividend (\\(d=2\\))\nnon-structural\n—\n—\n\n\nmint (\\(\\kappa=2\\))\nstructural\n[Securitized]\n\\((1,1)\\)\n\n\namendment (gate \\(100 \\to 50\\))\nstructural\n[Listed]\n\\((1,1)\\)\n\n\n\nThe amendment is the subtle case: its witness sits at \\((1,1)\\) but not at \\((1,\\tfrac12)\\) — both profiles already contain [Listed] on the up branch. What the amendment bought is how surely, not whether — exactly how a credit officer prices it.\n\nGuided experiments\n\nReproduce the dividend/shelf pair and record the shelf’s witness.\nRun first-time versus repeat securitization and compare the verdicts.\nFlip the listing verdict by toggling the index-inclusion rewiring; record which witness appears.\nConstruct an island-gate amendment and verify the non-structural verdict.\n\n\n📓 Notebook · 📊 Workbook · 🎞 Slides (.pptx) · Open the Laboratory →\n\nch04 · 8/8 PASS",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part II — Transformation",
+      "Chapter 4 · Evolution & Transformation"
+    ]
+  },
+  {
+    "objectID": "chapters/ch04.html#exercises",
+    "href": "chapters/ch04.html#exercises",
+    "title": "Chapter 4 — Capital Evolution and Transformation",
+    "section": "Exercises",
+    "text": "Exercises\nA · Concept checks\n\n4.1 For each of dividend, listing, first securitization, and covenant amendment, state whether it is evolution or transformation and name the coordinate it moves.\n\nB · Computations\n\n4.7 Rerun the three-operation example at a different listing threshold and report which witnesses survive. Hint: the witness’s stratum tag \\((h,\\varepsilon)\\) tells you “how surely” the class becomes reachable.\n\nStatements and hints surfaced here; full solutions in the Instructor’s Manual.",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part II — Transformation",
+      "Chapter 4 · Evolution & Transformation"
+    ]
+  },
+  {
+    "objectID": "chapters/ch06.html",
+    "href": "chapters/ch06.html",
+    "title": "Chapter 6 — The Algebra of Transformations",
+    "section": "",
+    "text": "K→𝒢→Q→Ξ\nOrder matters. Composing programs shrinks domains and, in general, does not commute: the same two operations in different orders can land on different states — or one order can be infeasible where the other completes. This is the algebra behind sequencing, deadlock, and the value of bundling.",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part II — Transformation",
+      "Chapter 6 · The Algebra of Transformations"
+    ]
+  },
+  {
+    "objectID": "chapters/ch06.html#learning-objectives",
+    "href": "chapters/ch06.html#learning-objectives",
+    "title": "Chapter 6 — The Algebra of Transformations",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nLOS 6.1–6.2 — Characterize when two transformations commute; construct failures in both domain and value.\nLOS 6.3 — Define hysteresis for a transformation–reversal pair and decompose it exactly.\nLOS 6.5 — State the Sequencing Theorem and identify feasible orders versus stranded ones.",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part II — Transformation",
+      "Chapter 6 · The Algebra of Transformations"
+    ]
+  },
+  {
+    "objectID": "chapters/ch06.html#the-laboratory-module",
+    "href": "chapters/ch06.html#the-laboratory-module",
+    "title": "Chapter 6 — The Algebra of Transformations",
+    "section": "The laboratory module",
+    "text": "The laboratory module\nModule 6 — The Program Composer. Operations as draggable tiles: a composer (execution domain shrinking), a commutator checker, a hysteresis meter, and a bundle builder.\nThe worked failure (Example 6.4), on a two-attribute state \\((k_1, k_2)\\) = (liquidity, receivables), with \\(L\\) = list (gate \\(k_1 \\ge 6\\), effect \\(k_1 \\mapsto k_1 - 4\\)) and \\(S\\) = securitize (gate \\(k_2 \\ge 5\\), cash \\(+3\\) private / \\(+5\\) listed):\n\nValue asymmetry at \\((7,8)\\): \\(L\\)-then-\\(S \\to (8,3)\\); \\(S\\)-then-\\(L \\to (6,3)\\). The rated-issuer listing premium is earned in one order, forfeited in the other.\nDomain asymmetry at \\((5,8)\\): \\(L\\) is gated out (\\(5 &lt; 6\\)), so \\(L\\)-first fails; \\(S\\)-first opens \\(L\\)’s gate and completes at \\((4,3)\\).\n\nOne pair of ordinary operations, both failures, all arithmetic.\n\nGuided experiments\n\nFind all feasible orders of a four-operation plan and the two that strand.\nReproduce both failures of Example 6.4.\nProduce a negative structural residue and explain it in one sentence.\nDeadlock the financing cycle and close it with the bundle.\n\n\n📓 Notebook · 📊 Workbook · 🎞 Slides (.pptx) · Open the Laboratory →\n\nch06 · 8/8 PASS",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part II — Transformation",
+      "Chapter 6 · The Algebra of Transformations"
+    ]
+  },
+  {
+    "objectID": "chapters/ch06.html#exercises",
+    "href": "chapters/ch06.html#exercises",
+    "title": "Chapter 6 — The Algebra of Transformations",
+    "section": "Exercises",
+    "text": "Exercises\nB · Computations\n\n6.4 Reproduce both commutation failures of Example 6.4 and identify which clause of Proposition 6.5 each breaks. Hint: the value failure breaks the germ-independence clause; the domain failure breaks the gate-preservation clause.\n\nStatements and hints surfaced here; full solutions in the Instructor’s Manual.",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part II — Transformation",
+      "Chapter 6 · The Algebra of Transformations"
+    ]
+  },
+  {
+    "objectID": "chapters/ch08.html",
+    "href": "chapters/ch08.html",
+    "title": "Chapter 8 — Valuation on a Fixed Architecture",
+    "section": "",
+    "text": "K→𝒢→Q→Ξ\nWhat a fixed map lets you price. The chapter’s engine is the smallest problem exhibiting everything — two classes, one gated edge, closed form throughout — solved by a quasi-variational system and a verification theorem.",
+    "crumbs": [
+      "Open the Laboratory →",
       "Part III — Valuation",
-      "Chapter 9 — Architecture Value and Separation"
+      "Chapter 8 · Valuation on a Fixed Architecture"
     ]
   },
   {
-    "objectID": "chapters/ch11.html",
-    "href": "chapters/ch11.html",
-    "title": "Chapter 11 — Capital Formation",
-    "section": "",
-    "text": "K→𝒢→Q→Ξ\n\nWhere systems come from: formation as four-dimensional production, formation depth, the completion embedding, and tokenized programmable formation. Founding value 45; jurisdictions A (depth 30) and B (depth 90).\n\n\n\n\n\n\nNote\n\n\n\nThis chapter’s companion module — notebook, workbook, slides, and live laboratory — is in preparation. Parts I and II are fully live; Parts III–V follow.",
+    "objectID": "chapters/ch08.html#learning-objectives",
+    "href": "chapters/ch08.html#learning-objectives",
+    "title": "Chapter 8 — Valuation on a Fixed Architecture",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nLOS 8.3 — State the quasi-variational system and the verification theorem for valuation on a fixed architecture.\nLOS 8.4 — Define gate pressure, reinterpret smooth pasting as zero institutional bindingness, and compute the smooth-pasting defect.\nLOS 8.5 — Price multi-step programs as compound exercises and quantify the staging premium.",
     "crumbs": [
-      "Home",
+      "Open the Laboratory →",
+      "Part III — Valuation",
+      "Chapter 8 · Valuation on a Fixed Architecture"
+    ]
+  },
+  {
+    "objectID": "chapters/ch08.html#the-laboratory-module",
+    "href": "chapters/ch08.html#the-laboratory-module",
+    "title": "Chapter 8 — Valuation on a Fixed Architecture",
+    "section": "The laboratory module",
+    "text": "The laboratory module\nModule 8 — The Valuation Bench. Instruments on the gated listing problem: a free-boundary explorer, a gate bench, a program pricer, and a Ξ-blindness demonstrator.\nThe gated listing problem (Example 8.5). State \\(k\\) is geometric Brownian motion with drift \\(\\mu=0.02\\), volatility \\(\\sigma=0.2\\), rate \\(r=0.06\\), listing cost \\(\\gamma_L=10\\). The homogeneous exponent \\(\\beta\\) solves \\(\\tfrac12\\sigma^2\\beta(\\beta-1)+\\mu\\beta-r=0\\), which at these parameters reduces to \\(0.02\\beta^2=0.06\\), so\n\\[\\beta = \\sqrt{3} \\approx 1.732.\\]\nValue matching and smooth pasting give the free boundary\n\\[k^* = \\frac{\\beta}{\\beta-1}\\cdot\\frac{\\gamma_L}{0.25} = \\frac{40\\beta}{\\beta-1} \\approx 94.6.\\]\nBelow \\(k^*\\) the private firm holds an option; at \\(k^*\\) the value pastes smoothly onto the list-now payoff. A gate above \\(k^*\\) binds and creates positive gate pressure — the smooth-pasting defect.\n\nGuided experiments\n\nVerify \\(\\beta=\\sqrt3\\) and \\(k^*\\) at the text parameters, then find the volatility at which \\(k^*\\) doubles.\nPlot pressure against \\(\\theta\\) for three \\(k\\) and explain the ordering.\nRun the Ξ-blindness demonstrator — Chapter 1’s Systems A and B priced by this chapter’s machinery return equal values with the germ frozen.\n\n\n📓 Notebook · 📊 Workbook · 🎞 Slides (.pptx) · Open the Laboratory →\n\nch08 · 8/8 PASS",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part III — Valuation",
+      "Chapter 8 · Valuation on a Fixed Architecture"
+    ]
+  },
+  {
+    "objectID": "chapters/ch10.html",
+    "href": "chapters/ch10.html",
+    "title": "Chapter 10 — Information, Discovery, and the Value of Awareness",
+    "section": "",
+    "text": "K→𝒢→Q→Ξ\nThe information position \\(Q\\): the missing layer. Discovery is not exercise, and unawareness is not risk. The Actuary’s Theorem prices what enumeration cannot — through diversification.",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part III — Valuation",
+      "Chapter 10 · Information, Discovery & Awareness"
+    ]
+  },
+  {
+    "objectID": "chapters/ch10.html#learning-objectives",
+    "href": "chapters/ch10.html#learning-objectives",
+    "title": "Chapter 10 — Information, Discovery, and the Value of Awareness",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nLOS 10.2 — State the two-layer information architecture and distinguish revelation from discovery.\nLOS 10.4 — State and apply the Actuary’s Theorem for pricing the unenumerable.\nLOS 10.6 — Price awareness rents and the economics of secrecy.",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part III — Valuation",
+      "Chapter 10 · Information, Discovery & Awareness"
+    ]
+  },
+  {
+    "objectID": "chapters/ch10.html#the-laboratory-module",
+    "href": "chapters/ch10.html#the-laboratory-module",
+    "title": "Chapter 10 — Information, Discovery, and the Value of Awareness",
+    "section": "The laboratory module",
+    "text": "The laboratory module\nModule 10 — The Awareness Bench. A layer viewer, a perceived-criterion classifier, an actuary bench (Monte-Carlo), and a rent table.\nThe Actuary’s Theorem. Discoveries arrive as a Poisson process with intensity \\(\\lambda\\); each carries a value mark drawn i.i.d. from \\(\\nu\\) (mean \\(m\\)). The per-system unawareness premium has mean\n\\[\\pi^* = m\\int_0^\\infty \\lambda(t)\\,e^{-rt}\\,dt.\\]\nFor a single system this is an interval, not a price. But a diversified portfolio of \\(n\\) systems converges: \\(\\overline{\\Pi_U} \\to \\pi^*\\) almost surely and in \\(L^2\\), with risk vanishing at rate \\(1/\\sqrt{n}\\). Diversification prices what enumeration cannot. The bench’s batched Monte-Carlo reproduces this — the portfolio estimate lands on \\(\\pi^*\\) with standard error below \\(\\pi^*/10\\).\n\nGuided experiments\n\nProduce one pure revelation and one pure discovery and observe which layer moves.\nFind the \\(n\\) at which the portfolio premium’s standard error falls below \\(\\pi^*/10\\), then break stationarity with the regime toggle and report the bias.\nRun the rent table through all four disclosure/capacity combinations.\n\n\n📓 Notebook · 📊 Workbook · 🎞 Slides (.pptx) · Open the Laboratory →\n\nch10 · 8/8 PASS",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part III — Valuation",
+      "Chapter 10 · Information, Discovery & Awareness"
+    ]
+  },
+  {
+    "objectID": "chapters/ch12.html",
+    "href": "chapters/ch12.html",
+    "title": "Chapter 12 — Measurement and Degeneration",
+    "section": "",
+    "text": "K→𝒢→Q→Ξ\nSeeing the quadruple and watching it die. The dark coordinates can be measured from deals; and a capital system can die structurally while every scalar the accounts report stays green.",
+    "crumbs": [
+      "Open the Laboratory →",
       "Part IV — Formation, Degeneration, Crisis",
-      "Chapter 11 — Capital Formation"
+      "Chapter 12 · Measurement & Degeneration"
     ]
   },
   {
-    "objectID": "chapters/ch13.html",
-    "href": "chapters/ch13.html",
-    "title": "Chapter 13 — Crisis: Coupled Exposure and Transformation Networks",
-    "section": "",
-    "text": "K→𝒢→Q→Ξ\n\nTwo networks, one fire: the coupled clearing theorem, resilience as redundancy, and the crisis route book. Shortfall 7, tolerated-failure count 1 — disjoint in counterparties but not in equilibria.\n\n\n\n\n\n\nNote\n\n\n\nThis chapter’s companion module — notebook, workbook, slides, and live laboratory — is in preparation. Parts I and II are fully live; Parts III–V follow.",
+    "objectID": "chapters/ch12.html#learning-objectives",
+    "href": "chapters/ch12.html#learning-objectives",
+    "title": "Chapter 12 — Measurement and Degeneration",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nLOS 12.2 — Recover the transformation map from revealed deals.\nLOS 12.3 — Locate gates from bunching and price pressure from mass.\nLOS 12.5 — Diagnose degeneration: when maps die before money.",
     "crumbs": [
-      "Home",
+      "Open the Laboratory →",
       "Part IV — Formation, Degeneration, Crisis",
-      "Chapter 13 — Crisis: Coupled Exposure and Transformation Networks"
+      "Chapter 12 · Measurement & Degeneration"
     ]
   },
   {
-    "objectID": "chapters/ch15.html",
-    "href": "chapters/ch15.html",
-    "title": "Chapter 15 — Markets and Intermediaries",
-    "section": "",
-    "text": "K→𝒢→Q→Ξ\n\nThe supply of transformation: selling distance, the concentration–fragility theorem, and the four keepers of the signature network. Answering, from the supply side, where the 5.5 lives.\n\n\n\n\n\n\nNote\n\n\n\nThis chapter’s companion module — notebook, workbook, slides, and live laboratory — is in preparation. Parts I and II are fully live; Parts III–V follow.",
+    "objectID": "chapters/ch12.html#the-laboratory-module",
+    "href": "chapters/ch12.html#the-laboratory-module",
+    "title": "Chapter 12 — Measurement and Degeneration",
+    "section": "The laboratory module",
+    "text": "The laboratory module\nModule 12 — The Observatory. A cone fitter, a bunching bench, a discovery classifier, and a degeneration dashboard.\nThe degeneration script (Appendix B.4). Six quarters of structural decay under a coverage ratio that stays green until the shock:\n\n\n\nQuarter\nChannel\nEvent\nCoverage\n\n\n\n\n1\nM\nstructuring lead departs\n2.2\n\n\n2\nA\nsponsor exits; prep gate unreachable\n2.2\n\n\n3\nI\ndocumentation ages off template\n2.1\n\n\n4\nI\nratings lapse; diligence stale\n2.1\n\n\n5\n—\nreachable set collapses to continuation\n2.1\n\n\nshock\n—\nrefi needs route outside continuation\n0.8\n\n\n\nThe coverage ratio holds at roughly 2.1 through five quarters of structural collapse and falls to 0.8 only at the shock — one reporting period after the map has already died. The map dies before the money.\n\nGuided experiments\n\nPoint-identify a gauge with four deals of your own design.\nRecover a hidden gate’s location and pressure from the histogram alone.\nRun the dashboard on the decay script and record each dial’s detection lead over the coverage ratio.\n\n\n📓 Notebook · 📊 Workbook · 🎞 Slides (.pptx) · Open the Laboratory →\n\nch12 · 8/8 PASS",
     "crumbs": [
-      "Home",
+      "Open the Laboratory →",
+      "Part IV — Formation, Degeneration, Crisis",
+      "Chapter 12 · Measurement & Degeneration"
+    ]
+  },
+  {
+    "objectID": "chapters/ch14.html",
+    "href": "chapters/ch14.html",
+    "title": "Chapter 14 — Institutions and the Design of Gates",
+    "section": "",
+    "text": "K→𝒢→Q→Ξ\nThe rule-writers. Institutions are gate-writers, and the whole apparatus of the book becomes a design problem: where to place a gate, whether to toll the interior, how to price the last resort.",
+    "crumbs": [
+      "Open the Laboratory →",
       "Part V — Institutions, Markets, Equilibrium",
-      "Chapter 15 — Markets and Intermediaries"
+      "Chapter 14 · Institutions & the Design of Gates"
     ]
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Mathematical Theory of Capital",
+    "objectID": "chapters/ch14.html#learning-objectives",
+    "href": "chapters/ch14.html#learning-objectives",
+    "title": "Chapter 14 — Institutions and the Design of Gates",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nLOS 14.3 — Compute the regulator’s sufficient statistic: aggregate gate pressure.\nLOS 14.4 — State and prove the Neutrality Theorem and its three failure clauses.\nLOS 14.6 — Derive the Bagehot band for last-resort pricing.",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part V — Institutions, Markets, Equilibrium",
+      "Chapter 14 · Institutions & the Design of Gates"
+    ]
+  },
+  {
+    "objectID": "chapters/ch14.html#the-laboratory-module",
+    "href": "chapters/ch14.html#the-laboratory-module",
+    "title": "Chapter 14 — Institutions and the Design of Gates",
+    "section": "The laboratory module",
+    "text": "The laboratory module\nModule 14 — The Designer’s Desk. A gate optimizer, a neutrality sandbox, a certification designer, and a facility desk.\nThe optimal gate. A gate at level \\(\\theta\\) governs a population; welfare balances the marginal screening benefit against aggregate gate pressure. The bench computes the welfare-optimal \\(\\theta^*\\) for the default population and shows how it shifts for a fat-tailed one.\nThe Neutrality Theorem (14.5): optimal burdens sit at the boundary — an interior toll is pure deadweight absent congestion, and becomes Pigouvian only when congestion is present. The Bagehot band prices the last resort: lend freely against good collateral at a penalty rate within a band above the base rate.\n\nGuided experiments\n\nFind \\(\\theta^*\\) for the default population and then for a fat-tailed one, and explain the shift.\nConstruct a case where an interior toll beats every boundary scheme, and name its clause.\nEmpty the Bagehot band by raising the penalty rate, and report the facility’s concentration at the new equilibrium.\n\n\n📓 Notebook · 📊 Workbook · 🎞 Slides (.pptx) · Open the Laboratory →\n\nch14 · 8/8 PASS",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part V — Institutions, Markets, Equilibrium",
+      "Chapter 14 · Institutions & the Design of Gates"
+    ]
+  },
+  {
+    "objectID": "chapters/ch16.html",
+    "href": "chapters/ch16.html",
+    "title": "Chapter 16 — Equilibrium and the Frontier Registry",
     "section": "",
-    "text": "Capital represented not as a quantity but as a structured state: the quadruple\n\\[\\mathbf{C} = (K,\\; \\mathcal{G},\\; Q,\\; \\Xi)\\]\nof productive position \\(K\\), transformation architecture \\(\\mathcal{G}\\), information position \\(Q\\), and meta-capacity \\(\\Xi\\). This site carries one companion module per chapter — a rendered notebook, an Excel workbook, and a guided laboratory — all driven by a single set of seeded engines, so every number agrees by construction with the book.\nThe signature network — a stylized house capital system — is carried through all sixteen chapters: founded in Chapter 5, priced across Parts II–III, killed in Chapter 12, coupled into crisis in Chapter 13, and governed in Part V.\nOpen the Laboratory →"
+    "text": "K→𝒢→Q→Ξ\nThe map nobody owns. Architectures compete, and the equilibrium is a coordination problem with twin solutions — thin maps and thick maps. The chapter closes with the dynamic frontier: fractals, chaos, regime-switching, punctuation, and recursive equilibrium.",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part V — Institutions, Markets, Equilibrium",
+      "Chapter 16 · Equilibrium & the Frontier Registry"
+    ]
   },
   {
-    "objectID": "index.html#the-five-parts",
-    "href": "index.html#the-five-parts",
-    "title": "Mathematical Theory of Capital",
-    "section": "The five parts",
-    "text": "The five parts\n\nPart I — The Problem of Capital and Its Representation (Ch 1–3)\nPart II — Transformation: Dynamics, Networks, Algebra, Geometry (Ch 4–7)\nPart III — Valuation: Position, Architecture, Information (Ch 8–10)\nPart IV — Formation, Degeneration, and Crisis (Ch 11–13)\nPart V — Institutions, Markets, and Equilibrium (Ch 14–16)"
+    "objectID": "chapters/ch16.html#learning-objectives",
+    "href": "chapters/ch16.html#learning-objectives",
+    "title": "Chapter 16 — Equilibrium and the Frontier Registry",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nLOS 16.3 — Interpret the coordination gap as development multiplicity.\nLOS 16.9 — Compute the fractal dimension of a reachable set and the Hurst exponent.\nLOS 16.11 — Read the Frontier Registry: where the tools stop.",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part V — Institutions, Markets, Equilibrium",
+      "Chapter 16 · Equilibrium & the Frontier Registry"
+    ]
   },
   {
-    "objectID": "schedule.html",
-    "href": "schedule.html",
-    "title": "Schedule",
+    "objectID": "chapters/ch16.html#the-laboratory-module",
+    "href": "chapters/ch16.html#the-laboratory-module",
+    "title": "Chapter 16 — Equilibrium and the Frontier Registry",
+    "section": "The laboratory module",
+    "text": "The laboratory module\nModule 16 — The Cartographer’s Commons. A coordination sandbox, an edge ledger, a silence bench, a registry board, and four dynamic instruments (fractal scope, bifurcation bench, regime filter, sandpile).\nThe dynamic frontier (§16.7). Five advanced topics, one structure — a network of complementary, fixed-cost, gated edges, driven slowly and adjusted lumpily.\nThe self-similar network has fractal (box-counting) dimension\n\\[d_f = \\frac{\\log 3}{\\log 2} \\approx 1.585,\\]\ndropping to \\(d_f = 1.000\\) after a gate-tightening prunes the branches to a single chain. The formation map’s logistic dynamics show a period-doubling cascade into chaos (positive Lyapunov exponent), and a sandpile driven slowly produces scale-free avalanches — until continuous maintenance moves the pile off criticality. The coordination gap opens for \\(n=4\\) builders when the return/cost ratio exceeds \\(0.25\\).\n\nGuided experiments\n\nFind the smallest \\(R/F\\) at which the coordination gap opens for \\(n=4\\).\nEstimate \\(d_f\\) before and after a gate tightening on the fractal scope.\nDrive the formation map through its period-doubling cascade into chaos, then stabilize it with maintenance friction.\nFind the maintenance rate that just moves the sandpile’s avalanche distribution from scale-free to bounded.\n\n\n📓 Notebook · 📊 Workbook · 🎞 Slides (.pptx) · Open the Laboratory →\n\nch16 · 8/8 PASS",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Part V — Institutions, Markets, Equilibrium",
+      "Chapter 16 · Equilibrium & the Frontier Registry"
+    ]
+  },
+  {
+    "objectID": "labs.html",
+    "href": "labs.html",
+    "title": "Laboratory, Notebooks & Workbooks",
     "section": "",
-    "text": "Sixteen chapters, sixteen weeks, one lab module each. A one-semester course can omit every starred (advanced-track) item and every laboratory assignment without loss of continuity.\n\n\n\n\n\n\n\n\n\n\nWeek\nChapter\nPart\nLab module\nStatus\n\n\n\n\n1\n1 — The Problem of Capital\nI\nMiniature Capital System\n✅ live\n\n\n1\n2 — Theories of Capital\nI\nThe Aggregation Problem\n✅ live\n\n\n2\n3 — The Capital State\nI\nRepresentation and Projections\n✅ live\n\n\n3\n4 — Evolution and Transformation\nII\nEvolution vs Transformation\n✅ live\n\n\n4\n5 — The Transformation Network\nII\nThe Network Explorer\n✅ live\n\n\n5\n6 — The Algebra of Transformations\nII\nThe Program Composer\n✅ live\n\n\n6\n7 — The Geometry of Transformation\nII\nThe Geometer\n✅ live\n\n\n7\n8 — Valuation on a Fixed Architecture\nIII\nThe Valuation Bench\n🔨\n\n\n8\n9 — Architecture Value & Separation\nIII\nThe Separation Bench\n🔨\n\n\n9\n10 — Information, Discovery, Awareness\nIII\nThe Awareness Bench\n🔨\n\n\n10\n11 — Capital Formation\nIV\nThe Foundry\n🔨\n\n\n11\n12 — Measurement and Degeneration\nIV\nThe Observatory\n🔨\n\n\n12\n13 — Crisis\nIV\nThe Fire Bench\n🔨\n\n\n13\n14 — Institutions and the Design of Gates\nV\nThe Designer’s Desk\n🔨\n\n\n14\n15 — Markets and Intermediaries\nV\nThe Supply Desk\n🔨\n\n\n15\n16 — Equilibrium and the Frontier Registry\nV\nThe Cartographer’s Commons\n🔨"
+    "text": "Every chapter of the book ends with a Capital Systems Laboratory section specifying a module: purpose, inputs, outputs, model assumptions, numerical method, suggested experiments, and validation checks. The laboratory implements those sections one-for-one, with the book’s seeds (2026CCNN), so the numbers agree by construction.\nOpen the Laboratory →",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Course Foundations",
+      "Laboratory, Notebooks & Workbooks"
+    ]
   },
   {
-    "objectID": "slides/ch01.html#the-four-transactions",
-    "href": "slides/ch01.html#the-four-transactions",
-    "title": "Chapter 1 — The Miniature Capital System",
-    "section": "The four transactions",
-    "text": "The four transactions\nEach embarrasses scalar measures in the same direction — a structural object moves while the scalar stands still.\n\nBuyout at carrying value → reachable set moves\nSecuritization → a pathway is created\nTokenized offering → transformation cost moves\nBank resolution → every pathway collapses"
+    "objectID": "labs.html#the-laboratory-webapp",
+    "href": "labs.html#the-laboratory-webapp",
+    "title": "Laboratory, Notebooks & Workbooks",
+    "section": "",
+    "text": "Every chapter of the book ends with a Capital Systems Laboratory section specifying a module: purpose, inputs, outputs, model assumptions, numerical method, suggested experiments, and validation checks. The laboratory implements those sections one-for-one, with the book’s seeds (2026CCNN), so the numbers agree by construction.\nOpen the Laboratory →",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Course Foundations",
+      "Laboratory, Notebooks & Workbooks"
+    ]
   },
   {
-    "objectID": "slides/ch01.html#two-systems-one-difference",
-    "href": "slides/ch01.html#two-systems-one-difference",
-    "title": "Chapter 1 — The Miniature Capital System",
-    "section": "Two systems, one difference",
-    "text": "Two systems, one difference\nSystems A and B share state, cash flows, information, and executable menu. B alone can pay \\(\\kappa=2\\) to mint a securitization pathway.\nEvery scalar reading ties. The values do not."
+    "objectID": "labs.html#per-chapter-downloads",
+    "href": "labs.html#per-chapter-downloads",
+    "title": "Laboratory, Notebooks & Workbooks",
+    "section": "Per-chapter downloads",
+    "text": "Per-chapter downloads\nAll three companions run the same Python engine — identical seeds, identical numbers. Notebooks are rendered with their charts; workbooks carry live formulas beside engine values; slides are ready-to-teach PowerPoint decks.\n\n\n\nChapter\nModule\nNotebook\nWorkbook\nSlides\n\n\n\n\n1\nThe Miniature Capital System\nhtml\nxlsx\npptx\n\n\n2\nThe Aggregation Problem\nhtml\nxlsx\npptx\n\n\n3\nRepresentation & Projections\nhtml\nxlsx\npptx\n\n\n4\nEvolution vs Transformation\nhtml\nxlsx\npptx\n\n\n5\nThe Network Explorer\nhtml\nxlsx\npptx\n\n\n6\nThe Program Composer\nhtml\nxlsx\npptx\n\n\n7\nThe Geometer\nhtml\nxlsx\npptx\n\n\n8\nThe Valuation Bench\nhtml\nxlsx\npptx\n\n\n9\nThe Separation Bench\nhtml\nxlsx\npptx\n\n\n10\nThe Awareness Bench\nhtml\nxlsx\npptx\n\n\n11\nThe Foundry\nhtml\nxlsx\npptx\n\n\n12\nThe Observatory\nhtml\nxlsx\npptx\n\n\n13\nThe Fire Bench\nhtml\nxlsx\npptx\n\n\n14\nThe Designer’s Desk\nhtml\nxlsx\npptx\n\n\n15\nThe Supply Desk\nhtml\nxlsx\npptx\n\n\n16\nThe Cartographer’s Commons\nhtml\nxlsx\npptx",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Course Foundations",
+      "Laboratory, Notebooks & Workbooks"
+    ]
   },
   {
-    "objectID": "slides/ch01.html#the-decomposition-prop-1.9",
-    "href": "slides/ch01.html#the-decomposition-prop-1.9",
-    "title": "Chapter 1 — The Miniature Capital System",
-    "section": "The decomposition (Prop 1.9)",
-    "text": "The decomposition (Prop 1.9)\n\\[V_B = \\underbrace{90}_{\\text{state}} + \\underbrace{10}_{\\text{path}} + \\underbrace{5.5}_{\\text{premium}} = 105.5\\]\nSystem A: \\(90 + 10 + 0 = 100\\).\nThe premium is strictly positive iff \\(\\kappa &lt; 7.5\\)."
+    "objectID": "labs.html#reproducibility",
+    "href": "labs.html#reproducibility",
+    "title": "Laboratory, Notebooks & Workbooks",
+    "section": "Reproducibility",
+    "text": "Reproducibility\nSeeds follow the book convention 2026CCNN and are printed in every output. Each chapter’s engine carries a validation_checks() function returning a flat ALL_PASS; the laboratory’s validation endpoint (/api/chNN/validation) re-runs each chapter’s checks on demand. Every notebook ends by asserting ALL_PASS, so a rendered notebook is itself a proof that its numbers match the book.",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Course Foundations",
+      "Laboratory, Notebooks & Workbooks"
+    ]
   },
   {
-    "objectID": "slides/ch01.html#the-forward-threads",
-    "href": "slides/ch01.html#the-forward-threads",
-    "title": "Chapter 1 — The Miniature Capital System",
-    "section": "The forward threads",
-    "text": "The forward threads\n\nPremium as a function of \\(\\kappa\\): the kinked line Chapter 9 generalizes\nCountercyclical capacity: Chapter 13’s resilience\nTwo pathways add (\\(6.5 = 5.5 + 1\\)): the \\(2^n\\) meta-states of Lemma 9.3"
-  },
-  {
-    "objectID": "slides/ch01.html#the-laboratory",
-    "href": "slides/ch01.html#the-laboratory",
-    "title": "Chapter 1 — The Miniature Capital System",
-    "section": "The laboratory",
-    "text": "The laboratory\nReproduce \\(90+10+5.5\\); drive \\(\\kappa\\) to \\(7.5\\); find a premium with no current-option value; watch additivity break under a shared budget.\nOpen the Laboratory →"
-  },
-  {
-    "objectID": "slides/ch03.html#the-representation-is-forced",
-    "href": "slides/ch03.html#the-representation-is-forced",
-    "title": "Chapter 3 — The Impossibility of a Scalar",
-    "section": "The representation is forced",
-    "text": "The representation is forced\nNo scalar \\(\\varphi\\) can be all of: monotone in state, sensitive to architecture, invariant under claim repackaging, consistent under composition."
-  },
-  {
-    "objectID": "slides/ch03.html#the-tie-lemma",
-    "href": "slides/ch03.html#the-tie-lemma",
-    "title": "Chapter 3 — The Impossibility of a Scalar",
-    "section": "The tie lemma",
-    "text": "The tie lemma\nEvery open set contains a tie pair \\(p \\sim p + (s, -\\delta)\\), \\(s,\\delta &gt; 0\\)."
-  },
-  {
-    "objectID": "slides/ch03.html#the-ladder",
-    "href": "slides/ch03.html#the-ladder",
-    "title": "Chapter 3 — The Impossibility of a Scalar",
-    "section": "The ladder",
-    "text": "The ladder\n\\[p + (0, m\\delta) \\sim p + (ms, 0)\\]\nWith \\(\\varphi = 2k_1 + 3k_2\\): ratio \\(3/2\\), \\(p=(1,1)\\), \\(\\delta=0.3\\), gate \\(\\theta=2\\).\nAt m = 3: right endpoint \\(k_1 = 2.35\\) inside, left \\(k_1 = 1\\) outside, both \\(\\varphi = 7.7\\)."
-  },
-  {
-    "objectID": "slides/ch03.html#the-contradiction",
-    "href": "slides/ch03.html#the-contradiction",
-    "title": "Chapter 3 — The Impossibility of a Scalar",
-    "section": "The contradiction",
-    "text": "The contradiction\nSame scalar, different admissible operations. The sufficiency premise fails at its own clause. \\(\\quad\\square\\)"
-  },
-  {
-    "objectID": "slides/ch05.html#the-map-is-the-asset",
-    "href": "slides/ch05.html#the-map-is-the-asset",
-    "title": "Chapter 5 — The Transformation Network",
-    "section": "The map is the asset",
-    "text": "The map is the asset\nSix classes: Private, Sponsor-owned, Listed, Securitized, JV, Wound-down."
-  },
-  {
-    "objectID": "slides/ch05.html#four-strata-one-question-each",
-    "href": "slides/ch05.html#four-strata-one-question-each",
-    "title": "Chapter 5 — The Transformation Network",
-    "section": "Four strata, one question each",
-    "text": "Four strata, one question each\n\n\n\nStratum\nReaches\n\n\n\n\nℜM engineer\nall six\n\n\nℜL lawyer\nall but JV\n\n\nℜV+ growth banker\nall but JV\n\n\nℜF− credit banker\nall but JV, Securitized"
-  },
-  {
-    "objectID": "slides/ch05.html#the-viability-gap",
-    "href": "slides/ch05.html#the-viability-gap",
-    "title": "Chapter 5 — The Transformation Network",
-    "section": "The viability gap",
-    "text": "The viability gap\n\\[\\mathfrak{R}_V^+ \\setminus \\mathfrak{R}_F^- = \\{\\text{Securitized}\\}\\]\nCost 13. Grounded capacity \\(3 + \\tfrac12(18) = 12\\): no. Optimistic \\(3 + \\tfrac12(22) = 14\\): yes.\nA doctrine shock removes the gap class with no change to any edge — Chapter 13’s germ."
-  },
-  {
-    "objectID": "slides/ch07.html#distance-before-price",
-    "href": "slides/ch07.html#distance-before-price",
-    "title": "Chapter 7 — The Geometry of Transformation",
-    "section": "Distance before price",
-    "text": "Distance before price\nA cost gauge makes transformation cost a directed quasi-metric — asymmetric, because ownership is a ratchet."
-  },
-  {
-    "objectID": "slides/ch07.html#distances-from-private",
-    "href": "slides/ch07.html#distances-from-private",
-    "title": "Chapter 7 — The Geometry of Transformation",
-    "section": "Distances from [Private]",
-    "text": "Distances from [Private]\n\n\n\nTo\n\\(d_T\\)\n\n\n\n\nSponsor-owned\n2\n\n\nWound-down\n5\n\n\nSecuritized\n14\n\n\nListed\n18\n\n\nJV\n∞"
-  },
-  {
-    "objectID": "slides/ch07.html#the-ratchet-and-the-detour",
-    "href": "slides/ch07.html#the-ratchet-and-the-detour",
-    "title": "Chapter 7 — The Geometry of Transformation",
-    "section": "The ratchet and the detour",
-    "text": "The ratchet and the detour\nPriv→Spon = 2, but Spon→Priv = 25.\nPriv→List = 18: not a ticket but an itinerary (\\(2 + 16\\)), the direct gate frozen shut.\nSpectrum \\(\\{0,2,5,14,18\\}\\); a covenant on the mint drops the 14."
+    "objectID": "slides.html",
+    "href": "slides.html",
+    "title": "Lecture Slides",
+    "section": "",
+    "text": "Ready-to-teach PowerPoint decks, one per chapter — branded, chart-rich, and built from the same seeded engines as the notebooks and workbooks. Each deck carries a title slide, a chapter-at-a-glance, the chapter’s key figure, and its computed results with the validation status.\n\n\n\nChapter\nDeck\n\n\n\n\n1 · The Miniature Capital System\nMTC_Ch01_Slides.pptx\n\n\n2 · The Aggregation Problem\nMTC_Ch02_Slides.pptx\n\n\n3 · The Capital State\nMTC_Ch03_Slides.pptx\n\n\n4 · Evolution & Transformation\nMTC_Ch04_Slides.pptx\n\n\n5 · The Transformation Network\nMTC_Ch05_Slides.pptx\n\n\n6 · The Algebra of Transformations\nMTC_Ch06_Slides.pptx\n\n\n7 · The Geometry of Transformation\nMTC_Ch07_Slides.pptx\n\n\n8 · Valuation on a Fixed Architecture\nMTC_Ch08_Slides.pptx\n\n\n9 · Architecture Value & Separation\nMTC_Ch09_Slides.pptx\n\n\n10 · Information, Discovery & Awareness\nMTC_Ch10_Slides.pptx\n\n\n11 · Capital Formation\nMTC_Ch11_Slides.pptx\n\n\n12 · Measurement & Degeneration\nMTC_Ch12_Slides.pptx\n\n\n13 · Crisis\nMTC_Ch13_Slides.pptx\n\n\n14 · Institutions & the Design of Gates\nMTC_Ch14_Slides.pptx\n\n\n15 · Markets & Intermediaries\nMTC_Ch15_Slides.pptx\n\n\n16 · Equilibrium & the Frontier Registry\nMTC_Ch16_Slides.pptx",
+    "crumbs": [
+      "Open the Laboratory →",
+      "Course Foundations",
+      "Lecture Slides"
+    ]
   }
 ]
