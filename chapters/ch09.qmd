@@ -36,8 +36,8 @@ This is the combinatorial heart of the Separation Theorem's counting argument �
 2. **Find the smallest knife-edge tie** that halves the compression meter's bound.
 3. **Construct an awareness set** under which the enumerable premium is zero and the unawareness premium is the whole premium.
 
-::: {.artifact-links}
-[📓 Notebook](../downloads/ch09_notebook.py) · [📊 Workbook](../downloads/ch09_separation.xlsx) · [🎞 Slides](../slides/ch09.html) · [**Open the Laboratory →**](https://PLACEHOLDER)
+:::{.artifact-links}
+[📓 Notebook](../downloads/ch09_laboratory.html) · [📊 Workbook](../downloads/ch09_separation.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch09_Slides.pptx) · [**Open the Laboratory →**](https://PLACEHOLDER)
 :::
 
 <span class="validation-pill">ch09 · 8/8 PASS</span>

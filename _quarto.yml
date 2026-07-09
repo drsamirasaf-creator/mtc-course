@@ -1,60 +1,92 @@
 project:
   type: website
+  output-dir: _site
   render:
     - "*.qmd"
     - "chapters/*.qmd"
-  output-dir: _site
+  resources:
+    - "downloads/**"
+    - "slides/**"
 
 website:
   title: "Mathematical Theory of Capital"
-  description: "Course companion — labs, notebooks, and workbooks for MTC"
+  description: "Capital as a structured state — the companion course to Mathematical Theory of Capital"
+  page-navigation: true
   navbar:
-    background: "#0F1E3D"
+    background: "#4E0B15"
     foreground: "#F7F4ED"
-    left:
-      - text: "Home"
-        href: index.qmd
-      - text: "Schedule"
-        href: schedule.qmd
-      - text: "Syllabus"
-        href: syllabus.qmd
-      - text: "Labs"
-        href: labs.qmd
-      - text: "Slides"
-        href: slides.qmd
     right:
-      - text: "Open the Laboratory"
+      - text: "Open the Laboratory →"
         href: "https://PLACEHOLDER"
   sidebar:
     style: "floating"
     background: "#F7F4ED"
     contents:
+      - text: "Mathematical Theory of Capital"
+        href: index.qmd
+      - section: "Course Foundations"
+        contents:
+          - text: "Syllabus"
+            href: syllabus.qmd
+          - text: "15-Week Schedule"
+            href: schedule.qmd
+          - text: "Lecture Slides"
+            href: slides.qmd
+          - text: "Laboratory, Notebooks & Workbooks"
+            href: labs.qmd
       - section: "Part I — The Problem of Capital"
         contents:
-          - chapters/ch01.qmd
-          - chapters/ch02.qmd
-          - chapters/ch03.qmd
+          - text: "Chapter 1 · The Problem of Capital"
+            href: chapters/ch01.qmd
+          - text: "Chapter 2 · Theories of Capital"
+            href: chapters/ch02.qmd
+          - text: "Chapter 3 · The Capital State"
+            href: chapters/ch03.qmd
       - section: "Part II — Transformation"
         contents:
-          - chapters/ch04.qmd
-          - chapters/ch05.qmd
-          - chapters/ch06.qmd
-          - chapters/ch07.qmd
+          - text: "Chapter 4 · Evolution & Transformation"
+            href: chapters/ch04.qmd
+          - text: "Chapter 5 · The Transformation Network"
+            href: chapters/ch05.qmd
+          - text: "Chapter 6 · The Algebra of Transformations"
+            href: chapters/ch06.qmd
+          - text: "Chapter 7 · The Geometry of Transformation"
+            href: chapters/ch07.qmd
       - section: "Part III — Valuation"
         contents:
-          - chapters/ch08.qmd
-          - chapters/ch09.qmd
-          - chapters/ch10.qmd
+          - text: "Chapter 8 · Valuation on a Fixed Architecture"
+            href: chapters/ch08.qmd
+          - text: "Chapter 9 · Architecture Value & Separation"
+            href: chapters/ch09.qmd
+          - text: "Chapter 10 · Information, Discovery & Awareness"
+            href: chapters/ch10.qmd
       - section: "Part IV — Formation, Degeneration, Crisis"
         contents:
-          - chapters/ch11.qmd
-          - chapters/ch12.qmd
-          - chapters/ch13.qmd
+          - text: "Chapter 11 · Capital Formation"
+            href: chapters/ch11.qmd
+          - text: "Chapter 12 · Measurement & Degeneration"
+            href: chapters/ch12.qmd
+          - text: "Chapter 13 · Crisis"
+            href: chapters/ch13.qmd
       - section: "Part V — Institutions, Markets, Equilibrium"
         contents:
-          - chapters/ch14.qmd
-          - chapters/ch15.qmd
-          - chapters/ch16.qmd
+          - text: "Chapter 14 · Institutions & the Design of Gates"
+            href: chapters/ch14.qmd
+          - text: "Chapter 15 · Markets & Intermediaries"
+            href: chapters/ch15.qmd
+          - text: "Chapter 16 · Equilibrium & the Frontier Registry"
+            href: chapters/ch16.qmd
+  page-footer:
+    background: "#4E0B15"
+    left: "© 2026 Samir Asaf · *Mathematical Theory of Capital*"
+    center: "Capital as a Structured State · $(K,\\mathcal{G},Q,\\Xi)$"
+    right:
+      - text: "Laboratory"
+        href: "https://PLACEHOLDER"
+      - text: "Syllabus"
+        href: syllabus.qmd
+      - text: "Labs & Downloads"
+        href: labs.qmd
 
 format:
   html:
@@ -64,5 +96,6 @@ format:
     toc-depth: 3
     number-sections: false
     fontsize: 1.02em
-    linkcolor: "#B4884A"
     html-math-method: mathjax
+    grid:
+      body-width: 900px

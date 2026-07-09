@@ -33,8 +33,8 @@ One pair of ordinary operations, both failures, all arithmetic.
 3. **Produce a negative structural residue** and explain it in one sentence.
 4. **Deadlock the financing cycle** and close it with the bundle.
 
-::: {.artifact-links}
-[📓 Notebook](../downloads/ch06_notebook.py) · [📊 Workbook](../downloads/ch06_commutation.xlsx) · [🎞 Slides](../slides/ch06.html) · [**Open the Laboratory →**](https://PLACEHOLDER)
+:::{.artifact-links}
+[📓 Notebook](../downloads/ch06_laboratory.html) · [📊 Workbook](../downloads/ch06_commutation.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch06_Slides.pptx) · [**Open the Laboratory →**](https://PLACEHOLDER)
 :::
 
 <span class="validation-pill">ch06 · 8/8 PASS</span>

@@ -35,8 +35,8 @@ Below $k^*$ the private firm holds an option; at $k^*$ the value pastes smoothly
 2. **Plot pressure against $\theta$** for three $k$ and explain the ordering.
 3. **Run the Ξ-blindness demonstrator** — Chapter 1's Systems A and B priced by this chapter's machinery return equal values with the germ frozen.
 
-::: {.artifact-links}
-[📓 Notebook](../downloads/ch08_notebook.py) · [📊 Workbook](../downloads/ch08_freeboundary.xlsx) · [🎞 Slides](../slides/ch08.html) · [**Open the Laboratory →**](https://PLACEHOLDER)
+:::{.artifact-links}
+[📓 Notebook](../downloads/ch08_laboratory.html) · [📊 Workbook](../downloads/ch08_freeboundary.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch08_Slides.pptx) · [**Open the Laboratory →**](https://PLACEHOLDER)
 :::
 
 <span class="validation-pill">ch08 · 8/8 PASS</span>

@@ -36,8 +36,8 @@ The amendment is the subtle case: its witness sits at $(1,1)$ but *not* at $(1,\
 3. **Flip the listing verdict** by toggling the index-inclusion rewiring; record which witness appears.
 4. **Construct an island-gate amendment** and verify the non-structural verdict.
 
-::: {.artifact-links}
-[📓 Notebook](../downloads/ch04_notebook.py) · [📊 Workbook](../downloads/ch04_criterion.xlsx) · [🎞 Slides](../slides/ch04.html) · [**Open the Laboratory →**](https://PLACEHOLDER)
+:::{.artifact-links}
+[📓 Notebook](../downloads/ch04_laboratory.html) · [📊 Workbook](../downloads/ch04_criterion.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch04_Slides.pptx) · [**Open the Laboratory →**](https://PLACEHOLDER)
 :::
 
 <span class="validation-pill">ch04 · 8/8 PASS</span>

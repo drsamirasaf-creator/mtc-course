@@ -1,22 +1,24 @@
 ---
-title: "Slides"
+title: "Lecture Slides"
 ---
 
-Chapter slide decks (reveal.js). All sixteen chapters are live.
+Ready-to-teach PowerPoint decks, one per chapter — branded, chart-rich, and built from the same seeded engines as the notebooks and workbooks. Each deck carries a title slide, a chapter-at-a-glance, the chapter's key figure, and its computed results with the validation status.
 
-- [Chapter 1 — The Miniature Capital System](slides/ch01.html)
-- [Chapter 2 — The Aggregation Problem](slides/ch02.html)
-- [Chapter 3 — The Impossibility of a Scalar](slides/ch03.html)
-- [Chapter 4 — Evolution vs Transformation](slides/ch04.html)
-- [Chapter 5 — The Transformation Network](slides/ch05.html)
-- [Chapter 6 — The Algebra of Transformations](slides/ch06.html)
-- [Chapter 7 — The Geometry of Transformation](slides/ch07.html)
-- [Chapter 8 — see chapter page](slides/ch08.html)
-- [Chapter 9 — see chapter page](slides/ch09.html)
-- [Chapter 10 — see chapter page](slides/ch10.html)
-- [Chapter 11 — see chapter page](slides/ch11.html)
-- [Chapter 12 — see chapter page](slides/ch12.html)
-- [Chapter 13 — see chapter page](slides/ch13.html)
-- [Chapter 14 — see chapter page](slides/ch14.html)
-- [Chapter 15 — see chapter page](slides/ch15.html)
-- [Chapter 16 — see chapter page](slides/ch16.html)
+| Chapter | Deck |
+|--:|:--|
+| 1 · The Miniature Capital System | [MTC_Ch01_Slides.pptx](slides/MTC_Ch01_Slides.pptx) |
+| 2 · The Aggregation Problem | [MTC_Ch02_Slides.pptx](slides/MTC_Ch02_Slides.pptx) |
+| 3 · The Capital State | [MTC_Ch03_Slides.pptx](slides/MTC_Ch03_Slides.pptx) |
+| 4 · Evolution & Transformation | [MTC_Ch04_Slides.pptx](slides/MTC_Ch04_Slides.pptx) |
+| 5 · The Transformation Network | [MTC_Ch05_Slides.pptx](slides/MTC_Ch05_Slides.pptx) |
+| 6 · The Algebra of Transformations | [MTC_Ch06_Slides.pptx](slides/MTC_Ch06_Slides.pptx) |
+| 7 · The Geometry of Transformation | [MTC_Ch07_Slides.pptx](slides/MTC_Ch07_Slides.pptx) |
+| 8 · Valuation on a Fixed Architecture | [MTC_Ch08_Slides.pptx](slides/MTC_Ch08_Slides.pptx) |
+| 9 · Architecture Value & Separation | [MTC_Ch09_Slides.pptx](slides/MTC_Ch09_Slides.pptx) |
+| 10 · Information, Discovery & Awareness | [MTC_Ch10_Slides.pptx](slides/MTC_Ch10_Slides.pptx) |
+| 11 · Capital Formation | [MTC_Ch11_Slides.pptx](slides/MTC_Ch11_Slides.pptx) |
+| 12 · Measurement & Degeneration | [MTC_Ch12_Slides.pptx](slides/MTC_Ch12_Slides.pptx) |
+| 13 · Crisis | [MTC_Ch13_Slides.pptx](slides/MTC_Ch13_Slides.pptx) |
+| 14 · Institutions & the Design of Gates | [MTC_Ch14_Slides.pptx](slides/MTC_Ch14_Slides.pptx) |
+| 15 · Markets & Intermediaries | [MTC_Ch15_Slides.pptx](slides/MTC_Ch15_Slides.pptx) |
+| 16 · Equilibrium & the Frontier Registry | [MTC_Ch16_Slides.pptx](slides/MTC_Ch16_Slides.pptx) |

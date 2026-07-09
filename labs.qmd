@@ -1,40 +1,36 @@
 ---
-title: "Laboratory"
+title: "Laboratory, Notebooks & Workbooks"
 ---
 
-The Capital Systems Laboratory carries one module per chapter. Each module is driven by a seeded engine that reproduces the book's exact numbers — so the notebook, the workbook, the webapp, and the printed figures all agree by construction.
+## The Laboratory webapp
 
-Every chapter page links its three companion artifacts: a **notebook** (runs the engine), a **workbook** (the same numbers in Excel), and a **slide deck**. The live **Laboratory** (webapp) lets you tune the curated parameters and re-run each experiment.
+Every chapter of the book ends with a **Capital Systems Laboratory** section specifying a module: purpose, inputs, outputs, model assumptions, numerical method, suggested experiments, and validation checks. The laboratory implements those sections one-for-one, with the book's seeds (`2026CCNN`), so the numbers agree by construction.
 
-## Modules by Part
+[**Open the Laboratory →**](https://PLACEHOLDER){.btn-lab}
 
-**Part I — The Problem of Capital**
+## Per-chapter downloads
 
-- [Module 1 — The Miniature Capital System](chapters/ch01.qmd) · state 90, path 100, premium 5.5
-- [Module 2 — The Aggregation Problem](chapters/ch02.qmd) · reswitching at r = 50%, 100%
-- [Module 3 — Representation and Projections](chapters/ch03.qmd) · the tie-chain impossibility witness
+All three companions run the same Python engine — identical seeds, identical numbers. Notebooks are rendered with their charts; workbooks carry live formulas beside engine values; slides are ready-to-teach PowerPoint decks.
 
-**Part II — Transformation**
+| Chapter | Module | Notebook | Workbook | Slides |
+|--:|---|:--:|:--:|:--:|
+| 1 | The Miniature Capital System | [html](downloads/ch01_laboratory.html) | [xlsx](downloads/ch01_miniature.xlsx) | [pptx](slides/MTC_Ch01_Slides.pptx) |
+| 2 | The Aggregation Problem | [html](downloads/ch02_laboratory.html) | [xlsx](downloads/ch02_reswitching.xlsx) | [pptx](slides/MTC_Ch02_Slides.pptx) |
+| 3 | Representation & Projections | [html](downloads/ch03_laboratory.html) | [xlsx](downloads/ch03_tiechain.xlsx) | [pptx](slides/MTC_Ch03_Slides.pptx) |
+| 4 | Evolution vs Transformation | [html](downloads/ch04_laboratory.html) | [xlsx](downloads/ch04_criterion.xlsx) | [pptx](slides/MTC_Ch04_Slides.pptx) |
+| 5 | The Network Explorer | [html](downloads/ch05_laboratory.html) | [xlsx](downloads/ch05_strata.xlsx) | [pptx](slides/MTC_Ch05_Slides.pptx) |
+| 6 | The Program Composer | [html](downloads/ch06_laboratory.html) | [xlsx](downloads/ch06_commutation.xlsx) | [pptx](slides/MTC_Ch06_Slides.pptx) |
+| 7 | The Geometer | [html](downloads/ch07_laboratory.html) | [xlsx](downloads/ch07_distances.xlsx) | [pptx](slides/MTC_Ch07_Slides.pptx) |
+| 8 | The Valuation Bench | [html](downloads/ch08_laboratory.html) | [xlsx](downloads/ch08_freeboundary.xlsx) | [pptx](slides/MTC_Ch08_Slides.pptx) |
+| 9 | The Separation Bench | [html](downloads/ch09_laboratory.html) | [xlsx](downloads/ch09_separation.xlsx) | [pptx](slides/MTC_Ch09_Slides.pptx) |
+| 10 | The Awareness Bench | [html](downloads/ch10_laboratory.html) | [xlsx](downloads/ch10_actuary.xlsx) | [pptx](slides/MTC_Ch10_Slides.pptx) |
+| 11 | The Foundry | [html](downloads/ch11_laboratory.html) | [xlsx](downloads/ch11_foundry.xlsx) | [pptx](slides/MTC_Ch11_Slides.pptx) |
+| 12 | The Observatory | [html](downloads/ch12_laboratory.html) | [xlsx](downloads/ch12_observatory.xlsx) | [pptx](slides/MTC_Ch12_Slides.pptx) |
+| 13 | The Fire Bench | [html](downloads/ch13_laboratory.html) | [xlsx](downloads/ch13_firebench.xlsx) | [pptx](slides/MTC_Ch13_Slides.pptx) |
+| 14 | The Designer's Desk | [html](downloads/ch14_laboratory.html) | [xlsx](downloads/ch14_designer.xlsx) | [pptx](slides/MTC_Ch14_Slides.pptx) |
+| 15 | The Supply Desk | [html](downloads/ch15_laboratory.html) | [xlsx](downloads/ch15_supply.xlsx) | [pptx](slides/MTC_Ch15_Slides.pptx) |
+| 16 | The Cartographer's Commons | [html](downloads/ch16_laboratory.html) | [xlsx](downloads/ch16_cartographer.xlsx) | [pptx](slides/MTC_Ch16_Slides.pptx) |
 
-- [Module 4 — Evolution versus Transformation](chapters/ch04.qmd) · the structural criterion
-- [Module 5 — The Network Explorer](chapters/ch05.qmd) · the signature network, the viability gap
-- [Module 6 — The Program Composer](chapters/ch06.qmd) · commutation failures
-- [Module 7 — The Geometer](chapters/ch07.qmd) · the distance quasi-metric
+## Reproducibility
 
-**Part III — Valuation**
-
-- [Module 8 — The Valuation Bench](chapters/ch08.qmd) · free boundary β=√3, k*≈94.6
-- [Module 9 — The Separation Bench](chapters/ch09.qmd) · premium 5.5, 2ⁿ meta-states
-- [Module 10 — The Awareness Bench](chapters/ch10.qmd) · the Actuary's Theorem
-
-**Part IV — Formation, Degeneration, Crisis**
-
-- [Module 11 — The Foundry](chapters/ch11.qmd) · founding ledger, greedy 1.4×
-- [Module 12 — The Observatory](chapters/ch12.qmd) · the map dies before the money
-- [Module 13 — The Fire Bench](chapters/ch13.qmd) · coupled clearing, gap {B,C}
-
-**Part V — Institutions, Markets, Equilibrium**
-
-- [Module 14 — The Designer's Desk](chapters/ch14.qmd) · optimal gate, Bagehot band
-- [Module 15 — The Supply Desk](chapters/ch15.qmd) · the four keepers
-- [Module 16 — The Cartographer's Commons](chapters/ch16.qmd) · the dynamic frontier, dₙ≈1.585
+Seeds follow the book convention `2026CCNN` and are printed in every output. Each chapter's engine carries a `validation_checks()` function returning a flat `ALL_PASS`; the laboratory's validation endpoint (`/api/chNN/validation`) re-runs each chapter's checks on demand. Every notebook ends by asserting `ALL_PASS`, so a rendered notebook is itself a proof that its numbers match the book.

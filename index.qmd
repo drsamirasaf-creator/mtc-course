@@ -1,26 +1,126 @@
 ---
-title: "Mathematical Theory of Capital"
-subtitle: "Course Companion — Laboratory, Notebooks, and Workbooks"
+title: ""
+pagetitle: "Mathematical Theory of Capital"
+page-layout: full
+toc: false
 ---
 
-Capital represented not as a quantity but as a structured state: the quadruple
+::: {.hero}
+::: {.eyebrow}
+Graduate Finance · Capital as a Structured State
+:::
+# Mathematical Theory of Capital
 
-$$\mathbf{C} = (K,\; \mathcal{G},\; Q,\; \Xi)$$
-
-of productive position $K$, transformation architecture $\mathcal{G}$, information position $Q$, and meta-capacity $\Xi$. This site carries one companion module per chapter — a rendered notebook, an Excel workbook, and a guided laboratory — all driven by a single set of seeded engines, so every number agrees by construction with the book.
-
-::: {.spine}
-<span class="node lit">K</span><span class="arrow">→</span><span class="node lit">𝒢</span><span class="arrow">→</span><span class="node lit">Q</span><span class="arrow">→</span><span class="node lit">Ξ</span>
+::: {.lede}
+Capital represented not as a quantity but as a structured state — the quadruple $\mathbf{C}=(K,\mathcal{G},Q,\Xi)$ of productive position, transformation architecture, information position, and meta-capacity. Sixteen chapters that prove a scalar cannot carry the theory, and build the mathematics that can.
 :::
 
-The **signature network** — a stylized house capital system — is carried through all sixteen chapters: founded in Chapter 5, priced across Parts II–III, killed in Chapter 12, coupled into crisis in Chapter 13, and governed in Part V.
+::: {.spine}
+[K]{.node .lit}[→]{.arrow}[𝒢]{.node .lit}[→]{.arrow}[Q]{.node .lit}[→]{.arrow}[Ξ]{.node .lit}
+:::
 
-[**Open the Laboratory →**](https://PLACEHOLDER)
+::: {.cta-row}
+[Open the Laboratory →](https://PLACEHOLDER){.btn-primary}
+[Browse the Chapters](#chapters){.btn-ghost}
+:::
+:::
 
-## The five parts
+::: {.statband}
+::: {.stat}
+[16]{.num}
+[Chapters]{.lbl}
+:::
+::: {.stat}
+[16]{.num}
+[Lab Engines]{.lbl}
+:::
+::: {.stat}
+[128]{.num}
+[Validation Checks]{.lbl}
+:::
+::: {.stat}
+[3]{.num}
+[Companions]{.lbl}
+:::
+:::
 
-- **Part I — The Problem of Capital and Its Representation** (Ch 1–3)
-- **Part II — Transformation: Dynamics, Networks, Algebra, Geometry** (Ch 4–7)
-- **Part III — Valuation: Position, Architecture, Information** (Ch 8–10)
-- **Part IV — Formation, Degeneration, and Crisis** (Ch 11–13)
-- **Part V — Institutions, Markets, and Equilibrium** (Ch 14–16)
+::: {.section-eyebrow}
+Why this course exists
+:::
+## A scalar cannot measure capital
+
+Capital adequacy, valuation, and allocation as practiced are built on projections of the capital system onto a single number: book value, replacement cost, discounted cash flow, market capitalization, regulatory capital. Each is valid on a restricted domain — and each discards the structure that was the economics. This course develops the replacement: capital as a quadruple, the transformation network as the asset, valuation as geometry, and the meta-capacity to make new pathways as the coordinate a scalar can never see. The through-line is a single **signature network** carried through all sixteen chapters — founded, priced, killed in crisis, and governed — with one set of seeded engines so every number agrees by construction.
+
+::: {.section-eyebrow}
+The Three Companions
+:::
+## One engine, three ways to use it
+
+::: {.companions}
+::: {.companion-card}
+[▦]{.glyph}
+
+### Laboratory Webapp
+
+16 chapter dashboards implementing every Capital Systems Laboratory module of the book — interactive, seeded, and validated.
+
+[Open the Laboratory →](https://PLACEHOLDER)
+:::
+::: {.companion-card}
+[◈]{.glyph}
+
+### Python Notebooks
+
+One rendered notebook per chapter driving the same engine, with charts and the book's validation checks built in.
+
+[Labs & Downloads →](labs.qmd)
+:::
+::: {.companion-card}
+[▤]{.glyph}
+
+### Excel Workbooks
+
+One workbook per chapter — live formulas beside engine values, reproducing the book's numbers.
+
+[Labs & Downloads →](labs.qmd)
+:::
+:::
+
+All three consume the same Python engine with the book's seeds (`2026CCNN`), so the numbers agree by construction — from the miniature's $90+10+5.5$ to the fractal dimension $\log 3/\log 2 \approx 1.585$.
+
+::: {.section-eyebrow}
+What you will build
+:::
+## By the end of the course
+
+- The habit of representing capital as a **structured state**, locating every phenomenon in exactly one coordinate of the quadruple $(K,\mathcal{G},Q,\Xi)$
+- A working command of the book's machinery — the transformation network and its reachability lattice, the algebra and geometry of transformations, valuation on a fixed architecture, architecture value and the Separation Theorem, and the information position
+- Hands-on fluency with the **companion laboratory**: every chapter has a webapp module, a rendered Python notebook, and an Excel workbook, all producing identical numbers on identical seeds
+- Verified computational work: every laboratory module carries the book's validation checks, and passing them (`ALL_PASS`) is part of every assignment
+
+## Chapters {#chapters}
+
+::: {.section-eyebrow}
+The Sixteen Chapters · Five Parts
+:::
+
+```{=html}
+<div class="chapter-grid">
+<a href="chapters/ch01.html" class="chapter-card"><span class="cnum">Chapter 1</span><span class="ctitle">The Problem of Capital</span><span class="cpart">Part I · Representation</span></a>
+<a href="chapters/ch02.html" class="chapter-card"><span class="cnum">Chapter 2</span><span class="ctitle">Theories of Capital</span><span class="cpart">Part I · Representation</span></a>
+<a href="chapters/ch03.html" class="chapter-card"><span class="cnum">Chapter 3</span><span class="ctitle">The Capital State &amp; Scalar Impossibility</span><span class="cpart">Part I · Representation</span></a>
+<a href="chapters/ch04.html" class="chapter-card"><span class="cnum">Chapter 4</span><span class="ctitle">Evolution &amp; Transformation</span><span class="cpart">Part II · Transformation</span></a>
+<a href="chapters/ch05.html" class="chapter-card"><span class="cnum">Chapter 5</span><span class="ctitle">The Transformation Network</span><span class="cpart">Part II · Transformation</span></a>
+<a href="chapters/ch06.html" class="chapter-card"><span class="cnum">Chapter 6</span><span class="ctitle">The Algebra of Transformations</span><span class="cpart">Part II · Transformation</span></a>
+<a href="chapters/ch07.html" class="chapter-card"><span class="cnum">Chapter 7</span><span class="ctitle">The Geometry of Transformation</span><span class="cpart">Part II · Transformation</span></a>
+<a href="chapters/ch08.html" class="chapter-card"><span class="cnum">Chapter 8</span><span class="ctitle">Valuation on a Fixed Architecture</span><span class="cpart">Part III · Valuation</span></a>
+<a href="chapters/ch09.html" class="chapter-card"><span class="cnum">Chapter 9</span><span class="ctitle">Architecture Value &amp; Separation</span><span class="cpart">Part III · Valuation</span></a>
+<a href="chapters/ch10.html" class="chapter-card"><span class="cnum">Chapter 10</span><span class="ctitle">Information, Discovery &amp; Awareness</span><span class="cpart">Part III · Valuation</span></a>
+<a href="chapters/ch11.html" class="chapter-card"><span class="cnum">Chapter 11</span><span class="ctitle">Capital Formation</span><span class="cpart">Part IV · Formation &amp; Crisis</span></a>
+<a href="chapters/ch12.html" class="chapter-card"><span class="cnum">Chapter 12</span><span class="ctitle">Measurement &amp; Degeneration</span><span class="cpart">Part IV · Formation &amp; Crisis</span></a>
+<a href="chapters/ch13.html" class="chapter-card"><span class="cnum">Chapter 13</span><span class="ctitle">Crisis: Coupled Networks</span><span class="cpart">Part IV · Formation &amp; Crisis</span></a>
+<a href="chapters/ch14.html" class="chapter-card"><span class="cnum">Chapter 14</span><span class="ctitle">Institutions &amp; the Design of Gates</span><span class="cpart">Part V · Equilibrium</span></a>
+<a href="chapters/ch15.html" class="chapter-card"><span class="cnum">Chapter 15</span><span class="ctitle">Markets &amp; Intermediaries</span><span class="cpart">Part V · Equilibrium</span></a>
+<a href="chapters/ch16.html" class="chapter-card"><span class="cnum">Chapter 16</span><span class="ctitle">Equilibrium &amp; the Frontier Registry</span><span class="cpart">Part V · Equilibrium</span></a>
+</div>
+```

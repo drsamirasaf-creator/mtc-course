@@ -31,8 +31,8 @@ marches the right endpoint across the gate $\theta = 2$ on coordinate 1 while th
 2. **State why no monotone re-drawing** of the level sets can avoid the crossing.
 3. **License-map explorer** — build a two-gate configuration, identify the cell a firm sits in, and state which scalar readings are licensed and which threshold event expires them.
 
-::: {.artifact-links}
-[📓 Notebook](../downloads/ch03_notebook.py) · [📊 Workbook](../downloads/ch03_tiechain.xlsx) · [🎞 Slides](../slides/ch03.html) · [**Open the Laboratory →**](https://PLACEHOLDER)
+:::{.artifact-links}
+[📓 Notebook](../downloads/ch03_laboratory.html) · [📊 Workbook](../downloads/ch03_tiechain.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch03_Slides.pptx) · [**Open the Laboratory →**](https://PLACEHOLDER)
 :::
 
 <span class="validation-pill">ch03 · 8/8 PASS</span>

@@ -1,42 +1,147 @@
 /*-- scss:defaults --*/
-$font-family-serif: "Spectral", Georgia, serif;
-$font-family-sans-serif: "Inter", -apple-system, sans-serif;
-$font-family-monospace: "JetBrains Mono", monospace;
+// MTC identity: deep red, matching MFAA's layout with its own color signature
+$font-family-serif: "Spectral", Georgia, "Times New Roman", serif;
+$font-family-sans-serif: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+$font-family-monospace: "JetBrains Mono", "SF Mono", Menlo, monospace;
 
-$ink-navy:  #0F1E3D;
-$parchment: #F7F4ED;
-$brass:     #B4884A;
-$slate:     #5A6B82;
+// Deep red palette (MTC signature)
+$mtc-red:      #7A1220;   // deep oxblood red (primary)
+$mtc-red-dark: #4E0B15;   // darker red (headers, footer)
+$mtc-red-lite: #A83244;   // lighter accent red
+$parchment:    #F7F4ED;   // warm parchment background
+$brass:        #B4884A;   // brass accent (shared with sibling books)
+$slate:        #5A6B82;   // slate secondary text
+$ink:          #241012;   // near-black warm ink for body text
 
-$body-bg: $parchment;
-$body-color: $ink-navy;
-$primary: $ink-navy;
-$link-color: $brass;
+$body-bg: #FFFFFF;
+$body-color: $ink;
+$primary: $mtc-red;
+$link-color: $mtc-red;
+$headings-color: $mtc-red-dark;
 $headings-font-family: $font-family-serif;
+$navbar-bg: $mtc-red-dark;
 
 /*-- scss:rules --*/
-@import url('https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
 
-body { font-family: $font-family-sans-serif; }
-h1,h2,h3,h4 { font-family: $font-family-serif; color: $ink-navy; }
+body { font-family: $font-family-sans-serif; color: $ink; line-height: 1.6; }
+h1,h2,h3,h4 { font-family: $font-family-serif; color: $mtc-red-dark; font-weight: 600; }
 code, pre { font-family: $font-family-monospace; }
+a { color: $mtc-red; text-decoration: none; }
+a:hover { color: $mtc-red-lite; text-decoration: underline; }
 
+// Navbar
+.navbar { background: $mtc-red-dark !important; }
+.navbar .navbar-brand, .navbar .nav-link { color: #F7F4ED !important; }
+.navbar .nav-link:hover { color: $brass !important; }
+
+// ===== HERO =====
+.hero {
+  background: linear-gradient(135deg, $mtc-red-dark 0%, $mtc-red 55%, $mtc-red-lite 120%);
+  color: $parchment;
+  padding: 4.5rem 2rem 3.5rem;
+  margin: -1rem -2rem 2.5rem;
+  border-bottom: 4px solid $brass;
+}
+.hero .eyebrow {
+  font-family: $font-family-monospace; font-size: .8rem; letter-spacing: .18em;
+  text-transform: uppercase; color: $brass; margin-bottom: 1rem;
+}
+.hero h1 { color: $parchment !important; font-size: 2.8rem; line-height: 1.1; margin-bottom: 1rem; font-weight: 700; }
+.hero .lede { font-size: 1.2rem; max-width: 46rem; color: rgba(247,244,237,.92); margin-bottom: 1.75rem; }
+.hero .cta-row { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 1rem; }
+.hero .btn-primary {
+  background: $brass; border: none; color: $mtc-red-dark; font-weight: 600;
+  padding: .7rem 1.5rem; border-radius: 6px; font-size: 1rem;
+}
+.hero .btn-primary:hover { background: lighten($brass, 8%); color: $mtc-red-dark; text-decoration: none; }
+.hero .btn-ghost {
+  background: transparent; border: 1.5px solid rgba(247,244,237,.55); color: $parchment;
+  padding: .7rem 1.5rem; border-radius: 6px; font-weight: 500;
+}
+.hero .btn-ghost:hover { border-color: $brass; color: $brass; text-decoration: none; }
+
+// ===== SPINE (MTC signature) =====
 .spine {
-  display: flex; gap: .5rem; align-items: center; flex-wrap: wrap;
-  font-family: $font-family-monospace; font-size: .95rem;
-  padding: .75rem 1rem; margin: 1rem 0;
-  background: $ink-navy; color: $parchment; border-radius: 6px;
+  display: inline-flex; gap: .45rem; align-items: center; flex-wrap: wrap;
+  font-family: $font-family-monospace; font-size: 1rem;
+  padding: .55rem 1rem; margin: 1.25rem 0;
+  background: rgba(255,255,255,.08); border-radius: 8px;
+  border: 1px solid rgba(247,244,237,.2);
 }
-.spine .node {
-  padding: .2rem .6rem; border-radius: 4px; border: 1px solid rgba(247,244,237,.25);
-  opacity: .45;
-}
-.spine .node.lit { opacity: 1; background: $brass; color: $ink-navy; font-weight: 600; }
+.spine .node { padding: .18rem .6rem; border-radius: 5px; border: 1px solid rgba(180,136,74,.4); opacity: .4; }
+.spine .node.lit { opacity: 1; background: $brass; color: $mtc-red-dark; font-weight: 700; border-color: $brass; }
 .spine .arrow { opacity: .5; }
+// chapter-page spine (on white)
+.content .spine { background: $parchment; border-color: rgba(122,18,32,.15); }
+.content .spine .node { color: $slate; border-color: rgba(122,18,32,.2); }
+.content .spine .node.lit { background: $mtc-red; color: #fff; border-color: $mtc-red; }
 
-.validation-pill {
-  display: inline-block; padding: .15rem .6rem; border-radius: 999px;
-  background: #1e7a3d; color: #fff; font-size: .8rem; font-family: $font-family-monospace;
+// ===== STAT BAND =====
+.statband {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px;
+  background: rgba(122,18,32,.12); border-radius: 10px; overflow: hidden;
+  margin: 2.5rem 0; border: 1px solid rgba(122,18,32,.12);
 }
-.knob-note { color: $slate; font-size: .9rem; font-style: italic; }
-.artifact-links a { margin-right: 1rem; font-weight: 500; }
+.statband .stat { background: #fff; padding: 1.6rem 1rem; text-align: center; }
+.statband .stat .num { font-family: $font-family-serif; font-size: 2.2rem; font-weight: 700; color: $mtc-red; line-height: 1; }
+.statband .stat .lbl { font-size: .82rem; color: $slate; text-transform: uppercase; letter-spacing: .08em; margin-top: .4rem; }
+
+// ===== SECTION HEADINGS =====
+.section-eyebrow {
+  font-family: $font-family-monospace; font-size: .78rem; letter-spacing: .16em;
+  text-transform: uppercase; color: $brass; margin-bottom: .3rem;
+}
+
+// ===== COMPANION CARDS =====
+.companions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin: 1.5rem 0 2.5rem; }
+.companion-card {
+  border: 1px solid rgba(122,18,32,.15); border-radius: 10px; padding: 1.5rem;
+  background: #fff; transition: box-shadow .2s, transform .2s;
+}
+.companion-card:hover { box-shadow: 0 8px 24px rgba(122,18,32,.1); transform: translateY(-2px); }
+.companion-card .glyph { font-size: 1.6rem; color: $brass; margin-bottom: .6rem; }
+.companion-card h3 { font-size: 1.15rem; margin-bottom: .5rem; }
+.companion-card p { font-size: .92rem; color: $slate; margin-bottom: .8rem; }
+
+// ===== CHAPTER GRID =====
+.chapter-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: .9rem; margin: 1.5rem 0; }
+.chapter-card {
+  border: 1px solid rgba(122,18,32,.14); border-left: 4px solid $mtc-red; border-radius: 8px;
+  padding: 1rem 1.1rem; background: #fff; transition: box-shadow .2s, border-left-color .2s;
+}
+.chapter-card:hover { box-shadow: 0 6px 18px rgba(122,18,32,.1); border-left-color: $brass; text-decoration: none; }
+.chapter-card .cnum { font-family: $font-family-monospace; font-size: .78rem; color: $brass; font-weight: 500; }
+.chapter-card .ctitle { display: block; font-family: $font-family-serif; font-weight: 600; color: $mtc-red-dark; margin-top: .25rem; font-size: 1rem; line-height: 1.25; }
+.chapter-card .cpart { font-size: .78rem; color: $slate; margin-top: .35rem; }
+
+// ===== chapter-page bits =====
+.validation-pill {
+  display: inline-block; padding: .2rem .7rem; border-radius: 999px;
+  background: #1e7a3d; color: #fff; font-size: .8rem; font-family: $font-family-monospace; font-weight: 500;
+}
+.artifact-links { padding: 1rem 1.2rem; background: $parchment; border-radius: 8px; border-left: 3px solid $brass; margin: 1.5rem 0; }
+.artifact-links a { margin-right: 1.2rem; font-weight: 600; }
+.glance { background: $parchment; border-radius: 10px; padding: 1.4rem 1.6rem; margin: 1rem 0 2rem; border-left: 4px solid $mtc-red; }
+.glance p { margin: 0; }
+
+// buttons on content pages
+.btn-lab {
+  display: inline-block; background: $mtc-red; color: #fff !important; padding: .6rem 1.3rem;
+  border-radius: 6px; font-weight: 600; margin: .5rem 0;
+}
+.btn-lab:hover { background: $mtc-red-lite; text-decoration: none; color: #fff !important; }
+
+// ===== FOOTER =====
+.footer, .nav-footer { background: $mtc-red-dark; color: rgba(247,244,237,.85); }
+.footer a, .nav-footer a { color: $brass; }
+
+// tables
+table { font-size: .95rem; }
+thead th { background: $parchment; color: $mtc-red-dark; }
+
+@media (max-width: 768px) {
+  .statband { grid-template-columns: repeat(2, 1fr); }
+  .companions { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 2rem; }
+}

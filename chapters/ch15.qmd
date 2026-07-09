@@ -36,8 +36,8 @@ The advisor's bound of 3.40 is the conversion value of the auction at the interi
 2. **Move the scope dial** until the efficient configuration's concentration crosses 0.5, and price the planner's preferred allocation.
 3. **Price the four keepers** of the signature network and reproduce their bounds.
 
-::: {.artifact-links}
-[📓 Notebook](../downloads/ch15_notebook.py) · [📊 Workbook](../downloads/ch15_supply.xlsx) · [🎞 Slides](../slides/ch15.html) · [**Open the Laboratory →**](https://PLACEHOLDER)
+:::{.artifact-links}
+[📓 Notebook](../downloads/ch15_laboratory.html) · [📊 Workbook](../downloads/ch15_supply.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch15_Slides.pptx) · [**Open the Laboratory →**](https://PLACEHOLDER)
 :::
 
 <span class="validation-pill">ch15 · 8/8 PASS</span>

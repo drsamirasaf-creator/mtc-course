@@ -34,8 +34,8 @@ dropping to $d_f = 1.000$ after a gate-tightening prunes the branches to a singl
 3. **Drive the formation map** through its period-doubling cascade into chaos, then stabilize it with maintenance friction.
 4. **Find the maintenance rate** that just moves the sandpile's avalanche distribution from scale-free to bounded.
 
-::: {.artifact-links}
-[📓 Notebook](../downloads/ch16_notebook.py) · [📊 Workbook](../downloads/ch16_cartographer.xlsx) · [🎞 Slides](../slides/ch16.html) · [**Open the Laboratory →**](https://PLACEHOLDER)
+:::{.artifact-links}
+[📓 Notebook](../downloads/ch16_laboratory.html) · [📊 Workbook](../downloads/ch16_cartographer.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch16_Slides.pptx) · [**Open the Laboratory →**](https://PLACEHOLDER)
 :::
 
 <span class="validation-pill">ch16 · 8/8 PASS</span>

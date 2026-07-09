@@ -32,8 +32,8 @@ The gap is $\{B,C\}$ — two firms whose fate is an equilibrium selection, not a
 2. **Give a firm two routes sharing an arranger** and show the auditor refusing them disjointness credit.
 3. **Enter the route book into the auditor**, reproduce the tolerated-failure count of one, and find the cheapest addition that raises it to two.
 
-::: {.artifact-links}
-[📓 Notebook](../downloads/ch13_notebook.py) · [📊 Workbook](../downloads/ch13_firebench.xlsx) · [🎞 Slides](../slides/ch13.html) · [**Open the Laboratory →**](https://PLACEHOLDER)
+:::{.artifact-links}
+[📓 Notebook](../downloads/ch13_laboratory.html) · [📊 Workbook](../downloads/ch13_firebench.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch13_Slides.pptx) · [**Open the Laboratory →**](https://PLACEHOLDER)
 :::
 
 <span class="validation-pill">ch13 · 8/8 PASS</span>

@@ -37,8 +37,8 @@ The **viability gap** $\mathfrak{R}_V^+ \setminus \mathfrak{R}_F^- = \{[\text{Se
 3. **Build a two-class bootstrap** with a gap, then destroy it by switching the pledging rule.
 4. **Produce one Type II and one Type III edit** and record the condensations.
 
-::: {.artifact-links}
-[📓 Notebook](../downloads/ch05_notebook.py) · [📊 Workbook](../downloads/ch05_strata.xlsx) · [🎞 Slides](../slides/ch05.html) · [**Open the Laboratory →**](https://PLACEHOLDER)
+:::{.artifact-links}
+[📓 Notebook](../downloads/ch05_laboratory.html) · [📊 Workbook](../downloads/ch05_strata.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch05_Slides.pptx) · [**Open the Laboratory →**](https://PLACEHOLDER)
 :::
 
 <span class="validation-pill">ch05 · 8/8 PASS</span>

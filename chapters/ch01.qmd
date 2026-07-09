@@ -42,8 +42,8 @@ The book's numbers, which the module and every companion artifact reproduce exac
 4. **Premium without current-option value** — find a parameterization in which listing is never exercised yet the premium survives, demonstrating that architecture value does not require current-option value.
 5. **The variants bench** — mint the second pathway of Example 1.10(iii), verify the premia add to **6.5**, then switch on the shared-budget toggle and watch additivity fail (the seed of Exercise 1.13).
 
-::: {.artifact-links}
-[📓 Notebook](../downloads/ch01_notebook.py) · [📊 Workbook](../downloads/ch01_miniature.xlsx) · [🎞 Slides](../slides/ch01.html) · [**Open the Laboratory →**](https://PLACEHOLDER)
+:::{.artifact-links}
+[📓 Notebook](../downloads/ch01_laboratory.html) · [📊 Workbook](../downloads/ch01_miniature.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch01_Slides.pptx) · [**Open the Laboratory →**](https://PLACEHOLDER)
 :::
 
 <span class="validation-pill">ch01 · 8/8 PASS</span> &nbsp; *every artifact reproduces the book numbers by construction.*

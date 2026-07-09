@@ -29,8 +29,8 @@ The **Neutrality Theorem** (14.5): optimal burdens sit at the boundary — an in
 2. **Construct a case where an interior toll beats every boundary scheme**, and name its clause.
 3. **Empty the Bagehot band** by raising the penalty rate, and report the facility's concentration at the new equilibrium.
 
-::: {.artifact-links}
-[📓 Notebook](../downloads/ch14_notebook.py) · [📊 Workbook](../downloads/ch14_designer.xlsx) · [🎞 Slides](../slides/ch14.html) · [**Open the Laboratory →**](https://PLACEHOLDER)
+:::{.artifact-links}
+[📓 Notebook](../downloads/ch14_laboratory.html) · [📊 Workbook](../downloads/ch14_designer.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch14_Slides.pptx) · [**Open the Laboratory →**](https://PLACEHOLDER)
 :::
 
 <span class="validation-pill">ch14 · 8/8 PASS</span>

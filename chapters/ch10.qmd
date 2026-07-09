@@ -31,8 +31,8 @@ For a single system this is an interval, not a price. But a diversified portfoli
 2. **Find the $n$** at which the portfolio premium's standard error falls below $\pi^*/10$, then break stationarity with the regime toggle and report the bias.
 3. **Run the rent table** through all four disclosure/capacity combinations.
 
-::: {.artifact-links}
-[📓 Notebook](../downloads/ch10_notebook.py) · [📊 Workbook](../downloads/ch10_actuary.xlsx) · [🎞 Slides](../slides/ch10.html) · [**Open the Laboratory →**](https://PLACEHOLDER)
+:::{.artifact-links}
+[📓 Notebook](../downloads/ch10_laboratory.html) · [📊 Workbook](../downloads/ch10_actuary.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch10_Slides.pptx) · [**Open the Laboratory →**](https://PLACEHOLDER)
 :::
 
 <span class="validation-pill">ch10 · 8/8 PASS</span>

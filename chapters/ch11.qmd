@@ -34,8 +34,8 @@ Jurisdiction A's laminar menu makes formation exactly solvable and cheap. Jurisd
 2. **Find an instance where greedy pays 1.4× the exact optimum**, then make it laminar and close the gap.
 3. **Execute a three-operation cycle atomically**, then move one gate off-chain and watch deadlock return.
 
-::: {.artifact-links}
-[📓 Notebook](../downloads/ch11_notebook.py) · [📊 Workbook](../downloads/ch11_foundry.xlsx) · [🎞 Slides](../slides/ch11.html) · [**Open the Laboratory →**](https://PLACEHOLDER)
+:::{.artifact-links}
+[📓 Notebook](../downloads/ch11_laboratory.html) · [📊 Workbook](../downloads/ch11_foundry.xlsx) · [🎞 Slides (.pptx)](../slides/MTC_Ch11_Slides.pptx) · [**Open the Laboratory →**](https://PLACEHOLDER)
 :::
 
 <span class="validation-pill">ch11 · 8/8 PASS</span>
